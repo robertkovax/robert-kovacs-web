@@ -46,7 +46,7 @@ h2 { font-size: var(--font-size-section); letter-spacing: -.035em; line-height: 
 .statement-photo img { width: 100%; height: auto; border-radius: 3px; }
 .statement-copy { max-width: 90ch; color: var(--muted); font-size: var(--font-size-body); line-height: 1.65; }
 .statement-copy p { margin: 0 0 1em; }
-.statement-copy p:first-child { color: var(--ink); font-weight: 600; }
+.statement-copy p:first-child { color: var(--ink); font-size: 1.125rem; font-weight: 600; }
 .statement-copy p:last-child { margin-bottom: 0; }
 .paper { display: grid; grid-template-columns: minmax(220px, 38%) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; padding: 28px 0; border-top: 1px solid var(--line); scroll-margin-top: 26px; }
 .paper:last-child { padding-bottom: 0; }
