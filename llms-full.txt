@@ -30,7 +30,7 @@
 - Robotics R&D: LEROSH.
 - Art: ad infinitum and pendulum tuning.
 
-Content imported from the public homepage at https://robertkovax.com/ on 2026-12-06. Only the main page was imported; project subpages remain external links. Original publication numbers are preserved in publications.json, including the source's numbering gap.
+Content imported from the public homepage at https://robertkovax.com/ on 2026-12-06. Only the main page was imported. This is a single-page site; project resources link to external HPI, Microsoft, publisher, and artist pages. Original publication numbers are preserved in publications.json, including the source's numbering gap.
 
 ## News
 
@@ -94,7 +94,7 @@ Trusscillator is an end-to-end system that allows non-engineers to create human-
 
 Award: Best Demo Honorable Mention Award
 
-Project: https://robertkovax.com/Trusscillator-a-System-for-Fabricating-Human-Scale-Human-Powered
+Project: https://hpi.de/baudisch/projects/trusscillator-a-system-for-fabricating-human-scale-human-powered-devices.html
 Publication: https://dl.acm.org/doi/10.1145/3472749.3474807
 Video: https://www.youtube.com/watch?v=g3xVaJlhXsQ
 
@@ -107,7 +107,7 @@ TrussFormer is an integrated end-to-end system that allows users to 3D print lar
 
 Award: Best Visual Communication Award (CHI’19)
 
-Project: https://robertkovax.com/trussformer-3D-printing-large-kinetic-structures
+Project: https://hpi.de/baudisch/projects/trussformer-3d-printing-large-kinetic-structures.html
 Publication: https://dl.acm.org/doi/10.1145/3242587.3242607
 Video: https://www.youtube.com/watch?v=uqOLVrR7FTo
 
@@ -118,7 +118,7 @@ ACM CHI ’17 (full paper)
 
 TrussFab is an integrated end-to-end system that allows users to fabricate large scale structures that are sturdy enough to carry human weight. TrussFab achieves the large scale by complementing 3D print with plastic bottles.
 
-Project: https://robertkovax.com/trussfab-fabricating-sturdy-large-scale-structures-on-desktop-3D
+Project: https://hpi.de/baudisch/projects/trussfab.html
 Publication: https://dl.acm.org/doi/10.1145/3025453.3026016
 Video: https://www.youtube.com/watch?v=aoSzOL9k990
 
@@ -131,7 +131,7 @@ Protopiper is a computer aided, hand-held fabrication device that allows users t
 
 Award: Best Demo Honorable Mention Award
 
-Project: https://robertkovax.com/protopiper-physically-sketching-room-sized-objects-at-actual-scale
+Project: https://hpi.de/baudisch/projects/protopiper.html
 Publication: https://dl.acm.org/doi/10.1145/2807442.2807505
 Video: https://www.youtube.com/watch?v=beRA4sIjxa8
 
@@ -142,7 +142,7 @@ ACM UIST ’20 (full paper)
 
 PIVOT is a wrist-worn haptic device that renders virtual objects into the user’s hand on demand. Its simple design comprises a single actuated joint that pivots a haptic handle into and out of the user’s hand, rendering the haptic sensations of grasping, catching, or throwing an object – anywhere in space.
 
-Project: https://robertkovax.com/Haptic-PIVOT-On-Demand-Handhelds-in-VR
+Project: https://www.microsoft.com/en-us/research/publication/haptic-pivot-on-demand-handhelds-in-vr/
 Publication: https://dl.acm.org/doi/10.1145/3379337.3415854
 Video: https://www.youtube.com/watch?v=kj3RdeJUJos
 US Patent US11003247B1: https://patents.google.com/patent/US11003247B1/en
@@ -229,7 +229,7 @@ ACM TEI ‘19 (full paper)
 
 FormFab is an interactive fabrication system that can change a workpiece’s shape continuously while the user is interacting. This enables users to explore different sizes of a shape with a single interaction rather than in multiple turns. We accomplish this using a process called formative fabrication, which rather than adding or subtracting, reshapes the existing material. In our system, users interactively control a pneumatic air pump that applies either pressure or vacuum to a compliant thermoplastic sheet, thereby pushing the material outwards or pulling it inwards.
 
-Project: https://robertkovax.com/FormFab-Towards-Shape-Exploration-in-Interactive-Fabrication
+Project: https://hpi.de/baudisch/projects/formfab-towards-shape-exploration-in-interactive-fabrication.html
 Publication: https://dl.acm.org/doi/10.1145/3294109.3295620
 
 ### Patching Physical Objects
@@ -239,7 +239,7 @@ ACM UIST ‘15 (full paper)
 
 Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.
 
-Project: https://robertkovax.com/patching-physical-objects
+Project: https://hpi.de/baudisch/projects/patching-physical-objects.html
 Publication: https://dl.acm.org/doi/10.1145/2807442.2807467
 
 ### DualPanto: a Haptic Device That Enables Blind Users to Continuously Interact with Virtual Worlds
@@ -249,7 +249,7 @@ ACM UIST ‘18 (full paper)
 
 DualPanto is a haptic device that enables blind users to continuously track the absolute position of moving objects in spatial virtual environments, as is the case in sports or shooter games.
 
-Project: https://robertkovax.com/dualpanto-a-haptic-device-that-enables-blind-users-to-continuously
+Project: https://hpi.de/baudisch/projects/dualpanto.html
 Publication: https://dl.acm.org/doi/10.1145/3242587.3242604
 US11510817B2: https://patents.google.com/patent/US20200345553A1/en
 ### Linespace: a Sense Making Platform for the Blind
@@ -259,7 +259,7 @@ ACM CHI ‘16 (full paper)
 
 Linespace is a tactile display system for blind users. The foundation of our system is a large 140x100cm display area, on which the system creates raised tactile lines with the help of a 3D printer. The foot switch allows users to enter text and issue commands by talking to the computer.
 
-Project: https://robertkovax.com/linespace-a-sense-making-platform-for-the-blind
+Project: https://hpi.de/baudisch/projects/linespace.html
 Publication: https://dl.acm.org/doi/10.1145/2858036.2858245
 
 ### Level-Ups: Motorized Stilts that Simulate Stair Steps in Virtual Reality
@@ -269,7 +269,7 @@ ACM CHI ‘16 (note paper)
 
 “Level-Ups” are computer-controlled stilts that allow virtual reality users to experience elevation in real-walking environment.
 
-Project: https://robertkovax.com/level-ups-motorized-stilts-that-simulate-stair-steps-in-virtual
+Project: https://hpi.de/baudisch/projects/level-ups.html
 Publication: https://dl.acm.org/doi/10.1145/2702123.2702253
 
 ### TurkDeck: Physical Virtual Reality Based on People
@@ -279,7 +279,7 @@ ACM UIST ‘15 (full paper)
 
 TurkDeck is an immersive virtual reality system that reproduces not only what users see and hear, but also what users feel. TurkDeck creates these physical representations on the fly by making a group of human workers present and operate the props only when and where the user can actually reach them.
 
-Project: https://robertkovax.com/turkdeck-physical-virtual-reality-based-on-people
+Project: https://hpi.de/baudisch/projects/turkdeck.html
 Publication: https://dl.acm.org/doi/10.1145/2807442.2807463
 
 ### PLC Guard: A Practical Defense Against Attacks on Cyber-Physical Systems
@@ -289,7 +289,6 @@ IEEE CNS ‘15 (journal article)
 
 Adversaries can then analyze and modify the code and load it back onto the PLC in order to perform sabotage. This process can be performed online or it can be automated by means of malware that infects engineering workstations, similar to Stuxnet.
 
-Project: https://robertkovax.com/anatomy-of-an-attack
 Publication: https://ieeexplore.ieee.org/abstract/document/7346843
 Video: https://www.youtube.com/watch?v=2XbrghRCWts
 
@@ -316,7 +315,7 @@ Exhibited at:
 - Science Gallery, Dublin, Ireland 2017
 - Natural History Museum, Bern, Switzerland 2016.
 
-Project: https://robertkovax.com/ad-infinitum-a-parasite-that-lives-off-human-energy
+Project: https://hpi.de/baudisch/projects/ad-infinitum.html
 
 ### pendulum tuning
 
@@ -326,4 +325,4 @@ Turcsany Villő - artist · Robert Kovacs - motion system
 The installation makes an attempt to change the personal perception of time.
 Four kinetic sculptures are suspended at the highest point of the temple space, allowing them to make pendulum movement. Their design represents advancement against the physical drag. The pendulums’ paths develop a moving structure and create a rhythm; they are constantly changing and thus re-tuning the space of the viewer.
 
-Project: https://robertkovax.com/pendulum-tuning-art-installation
+Video: https://vimeo.com/54940034

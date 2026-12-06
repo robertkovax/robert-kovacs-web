@@ -23,7 +23,7 @@ for (const paper of [...data.publications, ...data.projects]) {
   assert(ids.includes(paper.id), 'Missing article: ' + paper.id);
   assert(text.includes(paper.description), 'Missing complete description: ' + paper.id);
   assert(paper.authors?.includes('Robert Kovacs') || paper.id === 'lerosh', 'Check authors: ' + paper.id);
-  assert(paper.project, 'Missing project link: ' + paper.id);
+  assert(paper.project || paper.publication || paper.video, 'Missing external resource: ' + paper.id);
   if (paper.number) assert(paper.description.length > 50 && paper.authors.length < 450, 'Check content split: ' + paper.id);
 }
 for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {

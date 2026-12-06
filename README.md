@@ -18,7 +18,7 @@ Then visit `http://127.0.0.1:4173`. No `npm install` is needed; the project has 
 
 - `content/site.json`: profile, news, publication metadata, complete descriptions, external links, and image sources.
 - `assets/styles.css`: typography, desktop and mobile layouts, focus styles, and print styles.
-- `assets/images/`: local optimized images and smaller mobile variants. Eighteen matching project thumbnails come from Patrick’s homepage; other images come from Robert’s main page or its embedded video posters.
+- `assets/images/`: local optimized images and smaller mobile variants. Twenty matching project thumbnails come from Patrick’s homepage and additional papers page; other images come from Robert’s main page or its embedded video posters.
 - `assets/documents/`: the CV and thesis linked from the original homepage.
 - `scripts/build.mjs`: generates the HTML, text views, publication JSON, crawler files, and `dist/` deployment directory.
 
@@ -31,7 +31,7 @@ npm run check
 
 Commit the regenerated `index.html`, `llms.txt`, `llms-full.txt`, `publications.json`, and `robots.txt` with your source changes. The disposable `dist/` output is ignored. Changes made directly to generated files will be overwritten by the next build.
 
-The original publication numbering is retained in the data, including the missing number 21. The homepage contains all 23 numbered source publications, LEROSH, the thesis, both art projects, and the news item. Project pages remain external links. Embedded videos are lightweight poster links, with no third-party player loaded on the homepage. Obvious spelling errors were corrected, and the 5DOF paper’s mismatched ACM link was corrected using Patrick’s homepage.
+The original publication numbering is retained in the data, including the missing number 21. The homepage contains all 23 numbered source publications, LEROSH, the thesis, both art projects, and the news item. This is a single-page website. Matching projects use the external project-page links listed on Patrick’s homepage or additional papers page. Other entries use verified HPI, Microsoft, publisher, or artist resources. No project links point to the former Cargo subpages. Embedded videos are lightweight poster links, with no third-party player loaded on the homepage. Obvious spelling errors were corrected, and the 5DOF paper’s mismatched ACM link was corrected using Patrick’s homepage.
 
 ## Publish on GitHub Pages
 

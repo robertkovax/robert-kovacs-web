@@ -99,7 +99,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/5dof-laser-cutting-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "packer",
@@ -121,7 +122,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/packer-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "airforce",
@@ -145,7 +147,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/airforce-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "airtied",
@@ -169,7 +172,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/airtied-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "trusscillator",
@@ -180,7 +184,7 @@
       "authors": "Robert Kovacs, Lukas Rambold, Lukas Fritzsche, Dominik Meier, Jotaro Shigeyama, Shohei Katakura, Ran Zhang, Patrick Baudisch",
       "description": "Trusscillator is an end-to-end system that allows non-engineers to create human-scale human-powered devices that perform oscillatory movements, such as playground equipment, workout devices, and interactive kinetic installations.",
       "award": "Best Demo Honorable Mention Award",
-      "project": "https://robertkovax.com/Trusscillator-a-System-for-Fabricating-Human-Scale-Human-Powered",
+      "project": "https://hpi.de/baudisch/projects/trusscillator-a-system-for-fabricating-human-scale-human-powered-devices.html",
       "publication": "https://dl.acm.org/doi/10.1145/3472749.3474807",
       "video": "https://www.youtube.com/watch?v=g3xVaJlhXsQ",
       "patents": [],
@@ -193,7 +197,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/trusscillator-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "trussformer",
@@ -204,7 +209,7 @@
       "authors": "Robert Kovacs, Alexandra Ion, Pedro Lopes, Tim Oesterreich, Johannes Filter, Philip Otto, Tobias Arndt, Nico Ring, Melvin Witte, Anton Synytsia, and Patrick Baudisch",
       "description": "TrussFormer is an integrated end-to-end system that allows users to 3D print large-scale kinetic structures, i.e., structures that involve motion and are subject to inertial forces.",
       "award": "Best Visual Communication Award (CHI’19)",
-      "project": "https://robertkovax.com/trussformer-3D-printing-large-kinetic-structures",
+      "project": "https://hpi.de/baudisch/projects/trussformer-3d-printing-large-kinetic-structures.html",
       "publication": "https://dl.acm.org/doi/10.1145/3242587.3242607",
       "video": "https://www.youtube.com/watch?v=uqOLVrR7FTo",
       "patents": [],
@@ -217,7 +222,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/trussformer-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "trussfab",
@@ -228,7 +234,7 @@
       "authors": "Robert Kovacs, Anna Seufert, Ludwig Wall, Hsiang-Ting Chen, Florian Meinel, Willi Müller, Si-jing You, Maximilian Brehm, Jonathan Striebel, Yannis Kommana, Alexander Popiak, Thomas Bläsius, and Patrick Baudisch",
       "description": "TrussFab is an integrated end-to-end system that allows users to fabricate large scale structures that are sturdy enough to carry human weight. TrussFab achieves the large scale by complementing 3D print with plastic bottles.",
       "award": "",
-      "project": "https://robertkovax.com/trussfab-fabricating-sturdy-large-scale-structures-on-desktop-3D",
+      "project": "https://hpi.de/baudisch/projects/trussfab.html",
       "publication": "https://dl.acm.org/doi/10.1145/3025453.3026016",
       "video": "https://www.youtube.com/watch?v=aoSzOL9k990",
       "patents": [],
@@ -241,7 +247,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/trussfab-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "protopiper",
@@ -252,7 +259,7 @@
       "authors": "Harshit Agrawal, Udayan Umapathi, Robert Kovacs, Johannes Frohnhofen, Hsiang-Ting Chen, Stefanie Mueller, Patrick Baudisch",
       "description": "Protopiper is a computer aided, hand-held fabrication device that allows users to sketch room-sized objects at actual scale. The key idea behind protopiper is that it forms adhesive tape into tubes as its main building material, rather than extruded plastic or photopolymer line.",
       "award": "Best Demo Honorable Mention Award",
-      "project": "https://robertkovax.com/protopiper-physically-sketching-room-sized-objects-at-actual-scale",
+      "project": "https://hpi.de/baudisch/projects/protopiper.html",
       "publication": "https://dl.acm.org/doi/10.1145/2807442.2807505",
       "video": "https://www.youtube.com/watch?v=beRA4sIjxa8",
       "patents": [],
@@ -265,7 +272,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/protopiper-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "pivot",
@@ -276,7 +284,7 @@
       "authors": "Robert Kovacs, Eyal Ofek, Mar Gonzalez Franco, Alexa Fay Siu, Sebastian Marwecki, Christian Holz, Mike Sinclair",
       "description": "PIVOT is a wrist-worn haptic device that renders virtual objects into the user’s hand on demand. Its simple design comprises a single actuated joint that pivots a haptic handle into and out of the user’s hand, rendering the haptic sensations of grasping, catching, or throwing an object – anywhere in space.",
       "award": "",
-      "project": "https://robertkovax.com/Haptic-PIVOT-On-Demand-Handhelds-in-VR",
+      "project": "https://www.microsoft.com/en-us/research/publication/haptic-pivot-on-demand-handhelds-in-vr/",
       "publication": "https://dl.acm.org/doi/10.1145/3379337.3415854",
       "video": "https://www.youtube.com/watch?v=kj3RdeJUJos",
       "patents": [
@@ -336,7 +344,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/metamaterial-textures-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "digital-mechanical-metamaterials",
@@ -359,7 +368,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/digital-mechanical-metamaterials-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "metamaterial-mechanisms",
@@ -382,7 +392,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/metamaterial-mechanisms-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "kerfmeter",
@@ -406,7 +417,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/kerfmeter-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "fastforce",
@@ -430,7 +442,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/fastforce-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "kyub",
@@ -453,7 +466,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/kyub-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "formfab",
@@ -464,7 +478,7 @@
       "authors": "Stefanie Mueller, Anna Seufert, Huaishu Peng, Robert Kovacs, Kevin Reuss, François Guimbretière, Patrick Baudisch",
       "description": "FormFab is an interactive fabrication system that can change a workpiece’s shape continuously while the user is interacting. This enables users to explore different sizes of a shape with a single interaction rather than in multiple turns. We accomplish this using a process called formative fabrication, which rather than adding or subtracting, reshapes the existing material. In our system, users interactively control a pneumatic air pump that applies either pressure or vacuum to a compliant thermoplastic sheet, thereby pushing the material outwards or pulling it inwards.",
       "award": "",
-      "project": "https://robertkovax.com/FormFab-Towards-Shape-Exploration-in-Interactive-Fabrication",
+      "project": "https://hpi.de/baudisch/projects/formfab-towards-shape-exploration-in-interactive-fabrication.html",
       "publication": "https://dl.acm.org/doi/10.1145/3294109.3295620",
       "patents": [],
       "image": {
@@ -485,7 +499,7 @@
       "authors": "Alexander Teibrich, Stefanie Mueller, François Guimbretière, Robert Kovacs, Stefan Neubert, and Patrick Baudisch",
       "description": "Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.",
       "award": "",
-      "project": "https://robertkovax.com/patching-physical-objects",
+      "project": "https://hpi.de/baudisch/projects/patching-physical-objects.html",
       "publication": "https://dl.acm.org/doi/10.1145/2807442.2807467",
       "patents": [],
       "image": {
@@ -497,7 +511,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/patching-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "dualpanto",
@@ -508,7 +523,7 @@
       "authors": "Oliver Schneider, Jotaro Shigeyama, Robert Kovacs, Thijs Jan Roumen, Sebastian Marwecki, Nico Boeckhoff, Daniel Amadeus Gloeckner, Jonas Bounama, Patrick Baudisch",
       "description": "DualPanto is a haptic device that enables blind users to continuously track the absolute position of moving objects in spatial virtual environments, as is the case in sports or shooter games.",
       "award": "",
-      "project": "https://robertkovax.com/dualpanto-a-haptic-device-that-enables-blind-users-to-continuously",
+      "project": "https://hpi.de/baudisch/projects/dualpanto.html",
       "publication": "https://dl.acm.org/doi/10.1145/3242587.3242604",
       "patents": [
         {
@@ -525,7 +540,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/dualpanto-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "linespace",
@@ -536,7 +552,7 @@
       "authors": "Saiganesh Swaminathan, Thijs Roumen, Robert Kovacs, David Stangl, Stefanie Mueller, Patrick Baudisch",
       "description": "Linespace is a tactile display system for blind users. The foundation of our system is a large 140x100cm display area, on which the system creates raised tactile lines with the help of a 3D printer. The foot switch allows users to enter text and issue commands by talking to the computer.",
       "award": "",
-      "project": "https://robertkovax.com/linespace-a-sense-making-platform-for-the-blind",
+      "project": "https://hpi.de/baudisch/projects/linespace.html",
       "publication": "https://dl.acm.org/doi/10.1145/2858036.2858245",
       "patents": [],
       "image": {
@@ -548,7 +564,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/linespace-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "level-ups",
@@ -559,17 +576,20 @@
       "authors": "Dominik Schmidt, Robert Kovacs, Vikram Mehta, Udayan Umapathi, Sven Köhler, Lung-Pan Cheng, Patrick Baudisch",
       "description": "“Level-Ups” are computer-controlled stilts that allow virtual reality users to experience elevation in real-walking environment.",
       "award": "",
-      "project": "https://robertkovax.com/level-ups-motorized-stilts-that-simulate-stair-steps-in-virtual",
+      "project": "https://hpi.de/baudisch/projects/level-ups.html",
       "publication": "https://dl.acm.org/doi/10.1145/2702123.2702253",
       "patents": [],
       "image": {
-        "url": "https://freight.cargo.site/t/original/i/31d0a505c0c6b84af2f3f5c3e6c3f136d5eebac7afa66bf99b37f3e7f9062487/split-view-05.png",
-        "width": 1005,
-        "height": 667,
+        "url": "https://patrickbaudisch.com/projects/levelups/teaser.jpg",
+        "width": 1200,
+        "height": 675,
         "local": "assets/images/level-ups.jpg",
         "smallLocal": "assets/images/level-ups-640.jpg",
-        "smallWidth": 640
-      }
+        "smallWidth": 640,
+        "originalUrl": "https://freight.cargo.site/t/original/i/31d0a505c0c6b84af2f3f5c3e6c3f136d5eebac7afa66bf99b37f3e7f9062487/split-view-05.png",
+        "sourcePage": "https://patrickbaudisch.com/additional/"
+      },
+      "projectSource": "https://patrickbaudisch.com/additional/"
     },
     {
       "id": "turkdeck",
@@ -580,7 +600,7 @@
       "authors": "Lung-Pan Cheng, Thijs Roumen, Hannes Rantzsch, Sven Köhler, Patrick Schmidt, Robert Kovacs, Johannes Jasper, Jonas Kemper, and Patrick Baudisch",
       "description": "TurkDeck is an immersive virtual reality system that reproduces not only what users see and hear, but also what users feel. TurkDeck creates these physical representations on the fly by making a group of human workers present and operate the props only when and where the user can actually reach them.",
       "award": "",
-      "project": "https://robertkovax.com/turkdeck-physical-virtual-reality-based-on-people",
+      "project": "https://hpi.de/baudisch/projects/turkdeck.html",
       "publication": "https://dl.acm.org/doi/10.1145/2807442.2807463",
       "patents": [],
       "image": {
@@ -592,7 +612,8 @@
         "sourcePage": "https://patrickbaudisch.com/",
         "smallLocal": "assets/images/turkdeck-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "plc-guard",
@@ -603,7 +624,7 @@
       "authors": "Jan-Ole Malchow, Daniel Marzin, Johannes Klick, Robert Kovacs, and Volker Roth",
       "description": "Adversaries can then analyze and modify the code and load it back onto the PLC in order to perform sabotage. This process can be performed online or it can be automated by means of malware that infects engineering workstations, similar to Stuxnet.",
       "award": "",
-      "project": "https://robertkovax.com/anatomy-of-an-attack",
+      "project": null,
       "publication": "https://ieeexplore.ieee.org/abstract/document/7346843",
       "video": "https://www.youtube.com/watch?v=2XbrghRCWts",
       "patents": [],
@@ -640,15 +661,18 @@
       "venue": "Ars Electronica",
       "authors": "Pedro Lopez, Robert Kovacs, Alexandra Ion, David Lindlbauer, and Patrick Baudisch",
       "description": "Ad infinitum is a parasitical entity which lives untethered and off the grid. This parasite reverses the dominant role that mankind has with respect to technologies: the parasite shifts humans from “users” to “used”.\nExhibited at:\n- World Economic Forum, San Francisco, CA, U.S. 2018\n- Ars Electronica, Linz, Austria 2017\n- Science Gallery, Dublin, Ireland 2017\n- Natural History Museum, Bern, Switzerland 2016.",
-      "project": "https://robertkovax.com/ad-infinitum-a-parasite-that-lives-off-human-energy",
+      "project": "https://hpi.de/baudisch/projects/ad-infinitum.html",
       "image": {
-        "url": "https://freight.cargo.site/t/original/i/c805024f52961c79c45263925749e187b21445bb850844b45b72f8d5052288a9/Ad-Infinitum-a-human-getting-trapped-in-the-cuffs-Arthur-Silber-photographer.jpg",
+        "url": "https://patrickbaudisch.com/projects/adinfinitum/teaser.jpg",
         "width": 1200,
-        "height": 800,
+        "height": 675,
         "local": "assets/images/ad-infinitum.jpg",
         "smallLocal": "assets/images/ad-infinitum-640.jpg",
-        "smallWidth": 640
-      }
+        "smallWidth": 640,
+        "originalUrl": "https://freight.cargo.site/t/original/i/c805024f52961c79c45263925749e187b21445bb850844b45b72f8d5052288a9/Ad-Infinitum-a-human-getting-trapped-in-the-cuffs-Arthur-Silber-photographer.jpg",
+        "sourcePage": "https://patrickbaudisch.com/"
+      },
+      "projectSource": "https://patrickbaudisch.com/"
     },
     {
       "id": "pendulum-tuning",
@@ -656,7 +680,7 @@
       "venue": "Museum Kiscell, Budapest, Hungary",
       "authors": "Turcsany Villő - artist · Robert Kovacs - motion system",
       "description": "The installation makes an attempt to change the personal perception of time.\nFour kinetic sculptures are suspended at the highest point of the temple space, allowing them to make pendulum movement. Their design represents advancement against the physical drag. The pendulums’ paths develop a moving structure and create a rhythm; they are constantly changing and thus re-tuning the space of the viewer.",
-      "project": "https://robertkovax.com/pendulum-tuning-art-installation",
+      "project": null,
       "image": {
         "url": "https://freight.cargo.site/t/original/i/b4830bce3b8aae5bc3486a64581ba9e7c24a1be939d62f41674620643bc11eeb/photo_o.jpg",
         "width": 1200,
@@ -664,7 +688,8 @@
         "local": "assets/images/pendulum-tuning.jpg",
         "smallLocal": "assets/images/pendulum-tuning-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "video": "https://vimeo.com/54940034"
     }
   ]
 }

@@ -30,4 +30,4 @@
 - Robotics R&D: LEROSH.
 - Art: ad infinitum and pendulum tuning.
 
-Content imported from the public homepage at https://robertkovax.com/ on 2026-12-06. Only the main page was imported; project subpages remain external links. Original publication numbers are preserved in publications.json, including the source's numbering gap.
+Content imported from the public homepage at https://robertkovax.com/ on 2026-12-06. Only the main page was imported. This is a single-page site; project resources link to external HPI, Microsoft, publisher, and artist pages. Original publication numbers are preserved in publications.json, including the source's numbering gap.
