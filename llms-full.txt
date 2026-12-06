@@ -49,7 +49,7 @@ ACM CHI ’26 (full paper)
 
 AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100% material reuse. The system introduces three integrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output.
 
-Award: Best Demo Award at UIST ’26 (Detroit, MI, US)
+Award: Best Demo Award at UIST ’26 (Detroit, MI, US) · Best Demo Award ACM SIGGRAPH ASIA 2026
 PDF: https://patrickbaudisch.com/publications/2026-Rambold-CHI26-AirForce.pdf
 Project: https://hpi.de/baudisch/projects/airforce.html
 Publication: https://dl.acm.org/doi/10.1145/3772318.3791706
