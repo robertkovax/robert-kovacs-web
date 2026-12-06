@@ -44,7 +44,8 @@ const statementParagraph = value => escape(value)
 function renderPaper(paper, project = false) {
   const destination = paper.project || paper.publication || paper.video;
   const destinationLabel = paper.project ? 'project page' : paper.publication ? 'publication' : 'video';
-  const links = [[paper.project, 'Project page'], [paper.publication, paper.publication?.includes('ieeexplore') ? 'IEEE' : 'ACM DL'], [paper.video, 'Video'], ...(paper.patents || []).map(p => [p.url, p.label])].filter(([url]) => url);
+  const videoLabel = paper.video?.includes('vimeo.com') ? 'vimeo' : 'youtube';
+  const links = [[paper.pdf, 'PDF'], [paper.video, videoLabel], [paper.publication, paper.publication?.includes('ieeexplore') ? 'IEEE' : 'ACM DL'], [paper.project, 'project page'], ...(paper.patents || []).map(p => [p.url, p.label])].filter(([url]) => url);
   let description = paper.description;
   let exhibitions = '';
   if (description.includes('Exhibited at:')) {
@@ -60,7 +61,7 @@ function renderPaper(paper, project = false) {
     <p class="venue">${escape(paper.venue)}</p>
     ${paragraphs(description)}${exhibitions}
     ${paper.award ? `<p class="award">${escape(paper.award)}</p>` : ''}
-    <nav class="paper-links" aria-label="${escape(paper.title)} resources">${links.map(([url, label]) => link(url, label)).join('\n')}</nav>
+    <nav class="paper-links resource-links" aria-label="${escape(paper.title)} resources">${links.map(([url, label], index) => `<span class="resource-item">${link(url, label)}${index < links.length - 1 ? ' <span class="resource-separator" aria-hidden="true">·</span>' : ''}</span>`).join(' ')}</nav>
   </div>
 </article>`;
 }
@@ -143,6 +144,7 @@ const paperText = paper => [
   '### ' + (Number.isInteger(paper.number) ? '[' + paper.number + '] ' : '') + paper.title,
   '', paper.authors, paper.venue, '', paper.description,
   paper.award ? '\nAward: ' + paper.award : '',
+  paper.pdf ? 'PDF: ' + paper.pdf : '',
   paper.project ? 'Project: ' + paper.project : '',
   paper.publication ? 'Publication: ' + paper.publication : '',
   paper.video ? 'Video: ' + paper.video : '',

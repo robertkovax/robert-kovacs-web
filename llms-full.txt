@@ -50,6 +50,7 @@ ACM CHI ’26 (full paper)
 AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100% material reuse. The system introduces three integrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output.
 
 Award: Best Demo Award at UIST ’26 (Detroit, MI, US)
+PDF: https://patrickbaudisch.com/publications/2026-Rambold-CHI26-AirForce.pdf
 Project: https://hpi.de/baudisch/projects/airforce.html
 Publication: https://dl.acm.org/doi/10.1145/3772318.3791706
 Video: https://youtu.be/NCLVuk_jzOQ
@@ -61,6 +62,7 @@ ACM UIST ’23 (full paper)
 
 AirTied is a device that fabricates truss structures in a fully automatic fashion. AirTied achieves this by unrolling a 20cm-wide inflatable plastic tube and tying nodes into it. AirTied creates nodes by holding onto a segment of tube, stacking additional tube segments on top of it, tying them up, and releasing the result. The resulting structures are material-efficient and light as well as sturdy, as we demonstrate by creating a 6m-tower. Unlike the prior art, AirTied requires no scaffolding and no building blocks, bringing automated truss construction into the reach of personal fabrication.
 
+PDF: https://patrickbaudisch.com/publications/2023-Rambold-UIST23-AirTied.pdf
 Project: https://hpi.de/baudisch/projects/airtied.html
 Publication: https://dl.acm.org/doi/10.1145/3586183.3606820
 Video: https://www.youtube.com/watch?v=old54MtTius
@@ -73,6 +75,7 @@ ACM UIST ’21 (full paper)
 Trusscillator is an end-to-end system that allows non-engineers to create human-scale human-powered devices that perform oscillatory movements, such as playground equipment, workout devices, and interactive kinetic installations.
 
 Award: Best Demo Honorable Mention Award
+PDF: https://patrickbaudisch.com/publications/2021-Kovacs-UIST21-Trusscillator.pdf
 Project: https://hpi.de/baudisch/projects/trusscillator-a-system-for-fabricating-human-scale-human-powered-devices.html
 Publication: https://dl.acm.org/doi/10.1145/3472749.3474807
 Video: https://www.youtube.com/watch?v=g3xVaJlhXsQ
@@ -85,6 +88,7 @@ ACM UIST ’18 (full paper)
 TrussFormer is an integrated end-to-end system that allows users to 3D print large-scale kinetic structures, i.e., structures that involve motion and are subject to inertial forces.
 
 Award: Best Visual Communication Award (CHI’19)
+PDF: https://patrickbaudisch.com/publications/2018-Kovacs-UIST18-TrussFormer.pdf
 Project: https://hpi.de/baudisch/projects/trussformer-3d-printing-large-kinetic-structures.html
 Publication: https://dl.acm.org/doi/10.1145/3242587.3242607
 Video: https://www.youtube.com/watch?v=uqOLVrR7FTo
@@ -96,6 +100,7 @@ ACM CHI ’17 (full paper)
 
 TrussFab is an integrated end-to-end system that allows users to fabricate large scale structures that are sturdy enough to carry human weight. TrussFab achieves the large scale by complementing 3D print with plastic bottles.
 
+PDF: https://patrickbaudisch.com/publications/2017-Kovacs-CHI17-TrussFab.pdf
 Project: https://hpi.de/baudisch/projects/trussfab.html
 Publication: https://dl.acm.org/doi/10.1145/3025453.3026016
 Video: https://www.youtube.com/watch?v=aoSzOL9k990
@@ -108,6 +113,7 @@ ACM UIST ‘15 (full paper)
 Protopiper is a computer aided, hand-held fabrication device that allows users to sketch room-sized objects at actual scale. The key idea behind protopiper is that it forms adhesive tape into tubes as its main building material, rather than extruded plastic or photopolymer line.
 
 Award: Best Demo Honorable Mention Award
+PDF: https://patrickbaudisch.com/publications/2015-Agrawal-UIST15-Protopiper.pdf
 Project: https://hpi.de/baudisch/projects/protopiper.html
 Publication: https://dl.acm.org/doi/10.1145/2807442.2807505
 Video: https://www.youtube.com/watch?v=beRA4sIjxa8
@@ -122,9 +128,10 @@ ACM UIST ’26 (full paper)
 There has been a recent advent of diode-based laser cutters and a significant uptake among makers. In this paper, we reason that this new technology will also lower the bar for making laser cutters capable of tilting their heads, creating the opportunity to bring 5DOF laser cutting to makers. We anticipate this evolution and present a prototype of a diode-based 5DOF laser cutter built on technology available to makers today. Using this prototype, we explore how to embed 5DOF cutting into makers’ existing software ecosystem to ease adoption. We tackle this by starting from a popular toolchain and then, step-by-step, extending every program, file format, and workflow to 5DOF: We present a 5DOF variant of SVG, we extend Adobe Illustrator with a plugin, and we present a converter for 3D models. We then use our prototype and toolchain to explore what future makers might fabricate using such machines, including hidden joints that provide models with a clean look, load-bearing joints that take 5.8x times higher loads, and cut-in-place mechanisms.
 
 Award: Best Demo Honorable Mention Award
+PDF: https://patrickbaudisch.com/publications/2026-Naumann-UIST26-Personal5DOFLaserCutting.pdf
 Project: https://hpi.de/baudisch/projects/the-future-of-5dof-laser-cutting-is-personal.html
 Publication: https://dl.acm.org/doi/10.1145/3830398.3830674
-
+Video: https://www.youtube.com/watch?v=bcIeLUIujQk
 
 ### [16] PÅCKER: Making Large Laser-Cut Objects Easy-to-Store and Transport
 
@@ -133,9 +140,10 @@ ACM UIST ’26(full paper)
 
 PÅCKER is a software tool that makes large, laser-cut 3D objects efficient to pack and ship. Inspired by modern flat-pack furniture, PÅCKER achieves this by decomposing 3D models into multiple 3D components. Components are pre-assembled at the vendor’s site, shipped efficiently (since components tend to be convex, they pack well), and post-assembled IKEA-style at the receiver’s site. PÅCKER users decompose models using our custom split tool, which requires them to specify only where to split the model; the tool then automatically selects the most suitable split plane and connector type.
 
+PDF: https://patrickbaudisch.com/publications/2026-Katakura-UIST26-PACKER.pdf
 Project: https://hpi.de/baudisch/projects/packer.html
-
-
+Publication: https://dl.acm.org/doi/10.1145/3830398.3830605
+Video: https://www.youtube.com/watch?v=EMKwC1vIGPE
 
 ### [15] Kerfmeter: Automatic Kerf Calibration for Laser Cutting
 
@@ -144,6 +152,7 @@ ACM CHI ‘23 (full paper)
 
 Kerfmeter is a hardware + software device that automatically determines how much material the laser cutter burns off, also known as kerf. Its knowledge about kerf allows Kerfmeter to make the joints of laser cut 3D models fit together with just the right tension, i.e., loose enough to allow for comfortable assembly, yet tight enough to hold parts together without glue—all this without user interaction.
 
+PDF: https://patrickbaudisch.com/publications/2023-Katakura-CHI23-Kerfmeter.pdf
 Project: https://hpi.de/baudisch/projects/kerfmeter.html
 Publication: https://dl.acm.org/doi/10.1145/3544548.3580914
 Video: https://www.youtube.com/watch?v=OzHA5NxhfuA
@@ -155,6 +164,7 @@ ACM CHI ‘21 (full paper)
 
 fastForce is a software tool that detects structural flaws in laser cut 3D models and fixes them by introducing additional plates into the model. It fixes structural issues in real-time, while users stay focused on editing their models and without ever becoming aware of any structural issues.
 
+PDF: https://patrickbaudisch.com/publications/2021-Abdullah-CHI21-FastForce.pdf
 Project: https://hpi.de/baudisch/projects/fastforce.html
 Publication: https://dl.acm.org/doi/10.1145/3411764.3445466
 Video: https://www.youtube.com/watch?v=oMBZPJQuwBQ
@@ -166,6 +176,7 @@ ACM UIST ’20 (full paper)
 
 PIVOT is a wrist-worn haptic device that renders virtual objects into the user’s hand on demand. Its simple design comprises a single actuated joint that pivots a haptic handle into and out of the user’s hand, rendering the haptic sensations of grasping, catching, or throwing an object – anywhere in space.
 
+PDF: https://www.microsoft.com/en-us/research/wp-content/uploads/2020/10/PIVOT-on-demand-VR-controller-UIST-2020.pdf
 Project: https://www.microsoft.com/en-us/research/publication/haptic-pivot-on-demand-handhelds-in-vr/
 Publication: https://dl.acm.org/doi/10.1145/3379337.3415854
 Video: https://www.youtube.com/watch?v=kj3RdeJUJos
@@ -179,9 +190,10 @@ ACM CHI ‘20 (full paper)
 How might virtual reality (VR) aid a blind person in familiarization with an unexplored space? Exploring the design of immersive VR experiences accessible to blind people with the goal of facilitating orientation and mobility training.
 
 Award: Best Paper Honorable Mention
+PDF: https://www.microsoft.com/en-us/research/wp-content/uploads/2020/02/Siu-VR_without_vision-CHI2020.pdf
 Project: https://www.microsoft.com/en-us/research/publication/virtual-reality-without-vision-a-haptic-and-auditory-white-cane-to-navigate-complex-virtual-worlds/
 Publication: https://dl.acm.org/doi/10.1145/3313831.3376353
-
+Video: https://www.youtube.com/watch?v=rIuJuRvnOEw
 
 ### [11] Kyub: a 3D Editor for Modeling Laser-Cut Objects
 
@@ -190,9 +202,10 @@ ACM CHI ‘19 (full paper)
 
 Kyub is an interactive editing system for laser cutting. Unlike earlier systems, kyub affords constructing closed box structures by stacking cubic shaped primitives –boxels. This interaction provides the strong affordance and ease of use of a voxel-based editor, while building with boxels ensures the structural stability.
 
+PDF: https://patrickbaudisch.com/publications/2019-Baudisch-CHI19-Kyub.pdf
 Project: https://hpi.de/baudisch/projects/kyub-a-3d-editor-for-modeling-sturdy-laser-cut-objects.html
 Publication: https://dl.acm.org/doi/10.1145/3290605.3300796
-
+Video: https://www.youtube.com/watch?v=7QXbwj9nT9Y
 
 ### [10] FormFab: Continuous Interactive Fabrication
 
@@ -201,9 +214,10 @@ ACM TEI ‘19 (full paper)
 
 FormFab is an interactive fabrication system that can change a workpiece’s shape continuously while the user is interacting. This enables users to explore different sizes of a shape with a single interaction rather than in multiple turns. We accomplish this using a process called formative fabrication, which rather than adding or subtracting, reshapes the existing material. In our system, users interactively control a pneumatic air pump that applies either pressure or vacuum to a compliant thermoplastic sheet, thereby pushing the material outwards or pulling it inwards.
 
+PDF: https://hpi.de/oldsite/fileadmin/user_upload/fachgebiete/baudisch/projects/FormFab/2019-tei-formfab-paper.pdf
 Project: https://hpi.de/baudisch/projects/formfab-towards-shape-exploration-in-interactive-fabrication.html
 Publication: https://dl.acm.org/doi/10.1145/3294109.3295620
-
+Video: https://www.youtube.com/watch?v=DsYxWn8pMG0
 
 ### [9] Metamaterial Textures
 
@@ -212,9 +226,10 @@ ACM CHI ‘18 (full paper)
 
 Metamaterial textures are 3D printed surface geometries that can perform a controlled transition between two or more textures. Metamaterial textures are integrated into 3D printed objects and allow designing how the object interacts with the environment and the user’s tactile sense.
 
+PDF: https://patrickbaudisch.com/publications/2018-Ion-CHI18-MetamaterialTextures.pdf
 Project: https://hpi.de/baudisch/projects/metamaterial-textures.html
 Publication: https://dl.acm.org/doi/10.1145/3173574.3173910
-
+Video: https://www.youtube.com/watch?v=-yF4iqbU4qk
 
 ### [8] DualPanto: a Haptic Device That Enables Blind Users to Continuously Interact with Virtual Worlds
 
@@ -223,9 +238,10 @@ ACM UIST ‘18 (full paper)
 
 DualPanto is a haptic device that enables blind users to continuously track the absolute position of moving objects in spatial virtual environments, as is the case in sports or shooter games.
 
+PDF: https://patrickbaudisch.com/publications/2018-Schneider-UIST18-DualPanto.pdf
 Project: https://hpi.de/baudisch/projects/dualpanto.html
 Publication: https://dl.acm.org/doi/10.1145/3242587.3242604
-
+Video: https://www.youtube.com/watch?v=J09lE9Xz_Vg
 US11510817B2: https://patents.google.com/patent/US20200345553A1/en
 
 ### [7] Digital Mechanical Metamaterials
@@ -235,9 +251,10 @@ ACM CHI ‘17 (full paper)
 
 In this paper, we explore how to embody mechanical computation into 3D printed objects, i.e., without electronic sensors, actuators, or controllers typically used for this purpose.
 
+PDF: https://patrickbaudisch.com/publications/2017-Ion-CHI17-DigitalMechanicalMetamaterials.pdf
 Project: https://hpi.de/baudisch/projects/digital-mechanical-metamaterials.html
 Publication: https://dl.acm.org/doi/10.1145/3025453.3025624
-
+Video: https://www.youtube.com/watch?v=Jx5-Kb4_VKU
 
 ### [6] Metamaterial Mechanisms
 
@@ -247,9 +264,10 @@ ACM UIST ‘16 (full paper)
 So far, metamaterials were understood as materials—we want to think of them as machines. We demonstrate metamaterial objects that perform a mechanical function.
 
 Award: Best Paper Honorable Mention
+PDF: https://patrickbaudisch.com/publications/2016-Ion-UIST16-MetamaterialMechanisms.pdf
 Project: https://hpi.de/baudisch/projects/metamaterial-mechanisms.html
 Publication: https://dl.acm.org/doi/10.1145/2984511.2984540
-
+Video: https://www.youtube.com/watch?v=lsTiWYSfPck
 
 ### [5] Linespace: a Sense Making Platform for the Blind
 
@@ -258,9 +276,10 @@ ACM CHI ‘16 (full paper)
 
 Linespace is a tactile display system for blind users. The foundation of our system is a large 140x100cm display area, on which the system creates raised tactile lines with the help of a 3D printer. The foot switch allows users to enter text and issue commands by talking to the computer.
 
+PDF: https://patrickbaudisch.com/publications/2016-Swaminathan-CHI16-Linespace.pdf
 Project: https://hpi.de/baudisch/projects/linespace.html
 Publication: https://dl.acm.org/doi/10.1145/2858036.2858245
-
+Video: https://www.youtube.com/watch?v=3S65lRE5rg8
 
 ### [4] Patching Physical Objects
 
@@ -269,9 +288,10 @@ ACM UIST ‘15 (full paper)
 
 Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.
 
+PDF: https://patrickbaudisch.com/publications/2015-Teibrich-UIST15-PatchingPhysicalObjects.pdf
 Project: https://hpi.de/baudisch/projects/patching-physical-objects.html
 Publication: https://dl.acm.org/doi/10.1145/2807442.2807467
-
+Video: https://www.youtube.com/watch?v=dO6FaZ38vF8
 
 ### [3] Level-Ups: Motorized Stilts that Simulate Stair Steps in Virtual Reality
 
@@ -280,9 +300,10 @@ ACM CHI ‘15 (note paper)
 
 “Level-Ups” are computer-controlled stilts that allow virtual reality users to experience elevation in real-walking environment.
 
+PDF: https://patrickbaudisch.com/publications/2015-Schmidt-CHI15-LevelUps.pdf
 Project: https://hpi.de/baudisch/projects/level-ups.html
 Publication: https://dl.acm.org/doi/10.1145/2702123.2702253
-
+Video: https://www.youtube.com/watch?v=K2Mjy8aIcQo
 
 ### [2] TurkDeck: Physical Virtual Reality Based on People
 
@@ -291,9 +312,10 @@ ACM UIST ‘15 (full paper)
 
 TurkDeck is an immersive virtual reality system that reproduces not only what users see and hear, but also what users feel. TurkDeck creates these physical representations on the fly by making a group of human workers present and operate the props only when and where the user can actually reach them.
 
+PDF: https://patrickbaudisch.com/publications/2015-Cheng-UIST15-TurkDeck.pdf
 Project: https://hpi.de/baudisch/projects/turkdeck.html
 Publication: https://dl.acm.org/doi/10.1145/2807442.2807463
-
+Video: https://www.youtube.com/watch?v=8ZaC_kyF6wo
 
 ### [1] PLC Guard: A Practical Defense Against Attacks on Cyber-Physical Systems
 
@@ -302,6 +324,7 @@ IEEE CNS ‘15 (journal article)
 
 Adversaries can then analyze and modify the code and load it back onto the PLC in order to perform sabotage. This process can be performed online or it can be automated by means of malware that infects engineering workstations, similar to Stuxnet.
 
+PDF: https://www.inf.fu-berlin.de/groups/ag-si/pub/plc_guard_paper.pdf
 
 Publication: https://ieeexplore.ieee.org/abstract/document/7346843
 Video: https://www.youtube.com/watch?v=2XbrghRCWts
@@ -314,6 +337,7 @@ Video: https://www.youtube.com/watch?v=2XbrghRCWts
 Industry research at Interactive-Scape & werk5
 
 The Lerosh project is about exploring how machine learning can help artisans to work with collaborative robots on unique artifacts. In particular, training robots with the "master's movements" that can be later generalized to any object, geometry, or material. The key challenge here is to extract the high-level skills from the craftsman's demonstration and to replicate the fine-motoric movements using multi-sensory feedback loops.
+
 
 Project: https://lerosh.de/en/learning-robot-grinding-technology-for-the-craft/
 
@@ -333,9 +357,10 @@ Exhibited at:
 - Science Gallery, Dublin, Ireland 2017
 - Natural History Museum, Bern, Switzerland 2016.
 
+
 Project: https://hpi.de/baudisch/projects/ad-infinitum.html
 
-
+Video: https://www.youtube.com/watch?v=Dge_-Oki8a4
 
 ### pendulum tuning
 
@@ -344,6 +369,7 @@ Museum Kiscell, Budapest, Hungary
 
 The installation makes an attempt to change the personal perception of time.
 Four kinetic sculptures are suspended at the highest point of the temple space, allowing them to make pendulum movement. Their design represents advancement against the physical drag. The pendulums’ paths develop a moving structure and create a rhythm; they are constantly changing and thus re-tuning the space of the viewer.
+
 
 
 

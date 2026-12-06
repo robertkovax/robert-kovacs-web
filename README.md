@@ -36,6 +36,8 @@ The homepage contains all 23 source publications, LEROSH, the thesis, and both a
 
 Paper numbers descend continuously from `[23]` to `[1]` in page order. LEROSH and art projects are unnumbered. The original source numbers remain in `content/site.json`; the generated `publications.json` includes both the displayed `number` and the original `sourceNumber`.
 
+Each project has a compact resource row in the order `PDF · youtube · ACM DL · project page`, followed by any patent links. Only available resources appear; Vimeo and IEEE links keep their own labels. All 23 papers have direct author-hosted PDFs and publisher links. Most resources come from Patrick’s site, with additional links from the official Microsoft, HPI, MIT, and Freie Universität Berlin pages. Edit the `pdf`, `video`, `publication`, and `project` fields in `content/site.json` to maintain these links.
+
 This is a single-page website. Matching projects use the external project-page links listed on Patrick’s homepage or additional papers page. Other entries use verified HPI, Microsoft, publisher, or artist resources. No project links point to the former Cargo subpages. Embedded videos are lightweight poster links, with no third-party player loaded on the homepage. Obvious spelling errors were corrected, and the 5DOF paper’s mismatched ACM link was corrected using Patrick’s homepage.
 
 ## Publish on GitHub Pages

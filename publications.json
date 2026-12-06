@@ -27,6 +27,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2026-Rambold-CHI26-AirForce.pdf",
       "sourceNumber": 22
     },
     {
@@ -53,6 +54,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2023-Rambold-UIST23-AirTied.pdf",
       "sourceNumber": 20
     },
     {
@@ -79,6 +81,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2021-Kovacs-UIST21-Trusscillator.pdf",
       "sourceNumber": 19
     },
     {
@@ -105,6 +108,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2018-Kovacs-UIST18-TrussFormer.pdf",
       "sourceNumber": 18
     },
     {
@@ -131,6 +135,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2017-Kovacs-CHI17-TrussFab.pdf",
       "sourceNumber": 17
     },
     {
@@ -157,6 +162,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Agrawal-UIST15-Protopiper.pdf",
       "sourceNumber": 16
     },
     {
@@ -182,6 +188,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2026-Naumann-UIST26-Personal5DOFLaserCutting.pdf",
+      "video": "https://www.youtube.com/watch?v=bcIeLUIujQk",
       "sourceNumber": 24
     },
     {
@@ -206,6 +214,9 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2026-Katakura-UIST26-PACKER.pdf",
+      "video": "https://www.youtube.com/watch?v=EMKwC1vIGPE",
+      "publication": "https://dl.acm.org/doi/10.1145/3830398.3830605",
       "sourceNumber": 23
     },
     {
@@ -232,6 +243,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2023-Katakura-CHI23-Kerfmeter.pdf",
       "sourceNumber": 10
     },
     {
@@ -258,6 +270,7 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2021-Abdullah-CHI21-FastForce.pdf",
       "sourceNumber": 9
     },
     {
@@ -286,6 +299,7 @@
         "smallLocal": "assets/images/pivot-640.jpg",
         "smallWidth": 480
       },
+      "pdf": "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/10/PIVOT-on-demand-VR-controller-UIST-2020.pdf",
       "sourceNumber": 15
     },
     {
@@ -308,6 +322,8 @@
         "smallLocal": "assets/images/vr-without-vision-640.jpg",
         "smallWidth": 640
       },
+      "pdf": "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/02/Siu-VR_without_vision-CHI2020.pdf",
+      "video": "https://www.youtube.com/watch?v=rIuJuRvnOEw",
       "sourceNumber": 14
     },
     {
@@ -333,6 +349,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2019-Baudisch-CHI19-Kyub.pdf",
+      "video": "https://www.youtube.com/watch?v=7QXbwj9nT9Y",
       "sourceNumber": 8
     },
     {
@@ -355,6 +373,8 @@
         "smallLocal": "assets/images/formfab-640.jpg",
         "smallWidth": 640
       },
+      "pdf": "https://hpi.de/oldsite/fileadmin/user_upload/fachgebiete/baudisch/projects/FormFab/2019-tei-formfab-paper.pdf",
+      "video": "https://www.youtube.com/watch?v=DsYxWn8pMG0",
       "sourceNumber": 7
     },
     {
@@ -380,6 +400,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2018-Ion-CHI18-MetamaterialTextures.pdf",
+      "video": "https://www.youtube.com/watch?v=-yF4iqbU4qk",
       "sourceNumber": 13
     },
     {
@@ -410,6 +432,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2018-Schneider-UIST18-DualPanto.pdf",
+      "video": "https://www.youtube.com/watch?v=J09lE9Xz_Vg",
       "sourceNumber": 5
     },
     {
@@ -435,6 +459,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2017-Ion-CHI17-DigitalMechanicalMetamaterials.pdf",
+      "video": "https://www.youtube.com/watch?v=Jx5-Kb4_VKU",
       "sourceNumber": 12
     },
     {
@@ -460,6 +486,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2016-Ion-UIST16-MetamaterialMechanisms.pdf",
+      "video": "https://www.youtube.com/watch?v=lsTiWYSfPck",
       "sourceNumber": 11
     },
     {
@@ -485,6 +513,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2016-Swaminathan-CHI16-Linespace.pdf",
+      "video": "https://www.youtube.com/watch?v=3S65lRE5rg8",
       "sourceNumber": 4
     },
     {
@@ -510,6 +540,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Teibrich-UIST15-PatchingPhysicalObjects.pdf",
+      "video": "https://www.youtube.com/watch?v=dO6FaZ38vF8",
       "sourceNumber": 6
     },
     {
@@ -535,6 +567,8 @@
         "sourcePage": "https://patrickbaudisch.com/additional/"
       },
       "projectSource": "https://patrickbaudisch.com/additional/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Schmidt-CHI15-LevelUps.pdf",
+      "video": "https://www.youtube.com/watch?v=K2Mjy8aIcQo",
       "sourceNumber": 3
     },
     {
@@ -560,6 +594,8 @@
         "smallWidth": 640
       },
       "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Cheng-UIST15-TurkDeck.pdf",
+      "video": "https://www.youtube.com/watch?v=8ZaC_kyF6wo",
       "sourceNumber": 2
     },
     {
@@ -583,6 +619,7 @@
         "smallLocal": "assets/images/plc-guard-640.jpg",
         "smallWidth": 480
       },
+      "pdf": "https://www.inf.fu-berlin.de/groups/ag-si/pub/plc_guard_paper.pdf",
       "sourceNumber": 1
     }
   ]

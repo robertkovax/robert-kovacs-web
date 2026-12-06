@@ -57,6 +57,9 @@ h2 { font-size: clamp(28px, 3.2vw, 43px); letter-spacing: -.035em; line-height: 
 .abstract { margin-bottom: 12px; color: #474747; font-size: 16px; line-height: 1.65; }
 .paper-links { display: flex; flex-wrap: wrap; column-gap: 18px; row-gap: 2px; font-size: 14px; }
 .paper-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.paper-links.resource-links { column-gap: .6em; row-gap: 0; }
+.resource-item { display: inline-flex; align-items: center; gap: .6em; white-space: nowrap; }
+.resource-separator { color: var(--muted); }
 .award { font-size: 14px; color: var(--accent); font-weight: 600; margin: 9px 0 4px; }
 .thesis { border-left: 3px solid var(--accent); padding-left: 20px; margin: 24px 0 28px; }
 .thesis h3 { font-size: 21px; line-height: 1.35; letter-spacing: -.015em; margin: 0 0 6px; }

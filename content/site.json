@@ -93,7 +93,9 @@
         "smallLocal": "assets/images/5dof-laser-cutting-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2026-Naumann-UIST26-Personal5DOFLaserCutting.pdf",
+      "video": "https://www.youtube.com/watch?v=bcIeLUIujQk"
     },
     {
       "id": "packer",
@@ -116,7 +118,10 @@
         "smallLocal": "assets/images/packer-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2026-Katakura-UIST26-PACKER.pdf",
+      "video": "https://www.youtube.com/watch?v=EMKwC1vIGPE",
+      "publication": "https://dl.acm.org/doi/10.1145/3830398.3830605"
     },
     {
       "id": "airforce",
@@ -141,7 +146,8 @@
         "smallLocal": "assets/images/airforce-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2026-Rambold-CHI26-AirForce.pdf"
     },
     {
       "id": "airtied",
@@ -166,7 +172,8 @@
         "smallLocal": "assets/images/airtied-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2023-Rambold-UIST23-AirTied.pdf"
     },
     {
       "id": "trusscillator",
@@ -191,7 +198,8 @@
         "smallLocal": "assets/images/trusscillator-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2021-Kovacs-UIST21-Trusscillator.pdf"
     },
     {
       "id": "trussformer",
@@ -216,7 +224,8 @@
         "smallLocal": "assets/images/trussformer-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2018-Kovacs-UIST18-TrussFormer.pdf"
     },
     {
       "id": "trussfab",
@@ -241,7 +250,8 @@
         "smallLocal": "assets/images/trussfab-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2017-Kovacs-CHI17-TrussFab.pdf"
     },
     {
       "id": "protopiper",
@@ -266,7 +276,8 @@
         "smallLocal": "assets/images/protopiper-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Agrawal-UIST15-Protopiper.pdf"
     },
     {
       "id": "pivot",
@@ -293,7 +304,8 @@
         "local": "assets/images/pivot.jpg",
         "smallLocal": "assets/images/pivot-640.jpg",
         "smallWidth": 480
-      }
+      },
+      "pdf": "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/10/PIVOT-on-demand-VR-controller-UIST-2020.pdf"
     },
     {
       "id": "vr-without-vision",
@@ -314,7 +326,9 @@
         "local": "assets/images/vr-without-vision.jpg",
         "smallLocal": "assets/images/vr-without-vision-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "pdf": "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/02/Siu-VR_without_vision-CHI2020.pdf",
+      "video": "https://www.youtube.com/watch?v=rIuJuRvnOEw"
     },
     {
       "id": "metamaterial-textures",
@@ -338,7 +352,9 @@
         "smallLocal": "assets/images/metamaterial-textures-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2018-Ion-CHI18-MetamaterialTextures.pdf",
+      "video": "https://www.youtube.com/watch?v=-yF4iqbU4qk"
     },
     {
       "id": "digital-mechanical-metamaterials",
@@ -362,7 +378,9 @@
         "smallLocal": "assets/images/digital-mechanical-metamaterials-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2017-Ion-CHI17-DigitalMechanicalMetamaterials.pdf",
+      "video": "https://www.youtube.com/watch?v=Jx5-Kb4_VKU"
     },
     {
       "id": "metamaterial-mechanisms",
@@ -386,7 +404,9 @@
         "smallLocal": "assets/images/metamaterial-mechanisms-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2016-Ion-UIST16-MetamaterialMechanisms.pdf",
+      "video": "https://www.youtube.com/watch?v=lsTiWYSfPck"
     },
     {
       "id": "kerfmeter",
@@ -411,7 +431,8 @@
         "smallLocal": "assets/images/kerfmeter-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2023-Katakura-CHI23-Kerfmeter.pdf"
     },
     {
       "id": "fastforce",
@@ -436,7 +457,8 @@
         "smallLocal": "assets/images/fastforce-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2021-Abdullah-CHI21-FastForce.pdf"
     },
     {
       "id": "kyub",
@@ -460,7 +482,9 @@
         "smallLocal": "assets/images/kyub-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2019-Baudisch-CHI19-Kyub.pdf",
+      "video": "https://www.youtube.com/watch?v=7QXbwj9nT9Y"
     },
     {
       "id": "formfab",
@@ -481,7 +505,9 @@
         "local": "assets/images/formfab.jpg",
         "smallLocal": "assets/images/formfab-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "pdf": "https://hpi.de/oldsite/fileadmin/user_upload/fachgebiete/baudisch/projects/FormFab/2019-tei-formfab-paper.pdf",
+      "video": "https://www.youtube.com/watch?v=DsYxWn8pMG0"
     },
     {
       "id": "patching",
@@ -505,7 +531,9 @@
         "smallLocal": "assets/images/patching-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Teibrich-UIST15-PatchingPhysicalObjects.pdf",
+      "video": "https://www.youtube.com/watch?v=dO6FaZ38vF8"
     },
     {
       "id": "dualpanto",
@@ -534,7 +562,9 @@
         "smallLocal": "assets/images/dualpanto-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2018-Schneider-UIST18-DualPanto.pdf",
+      "video": "https://www.youtube.com/watch?v=J09lE9Xz_Vg"
     },
     {
       "id": "linespace",
@@ -558,7 +588,9 @@
         "smallLocal": "assets/images/linespace-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2016-Swaminathan-CHI16-Linespace.pdf",
+      "video": "https://www.youtube.com/watch?v=3S65lRE5rg8"
     },
     {
       "id": "level-ups",
@@ -582,7 +614,9 @@
         "originalUrl": "https://freight.cargo.site/t/original/i/31d0a505c0c6b84af2f3f5c3e6c3f136d5eebac7afa66bf99b37f3e7f9062487/split-view-05.png",
         "sourcePage": "https://patrickbaudisch.com/additional/"
       },
-      "projectSource": "https://patrickbaudisch.com/additional/"
+      "projectSource": "https://patrickbaudisch.com/additional/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Schmidt-CHI15-LevelUps.pdf",
+      "video": "https://www.youtube.com/watch?v=K2Mjy8aIcQo"
     },
     {
       "id": "turkdeck",
@@ -606,7 +640,9 @@
         "smallLocal": "assets/images/turkdeck-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "pdf": "https://patrickbaudisch.com/publications/2015-Cheng-UIST15-TurkDeck.pdf",
+      "video": "https://www.youtube.com/watch?v=8ZaC_kyF6wo"
     },
     {
       "id": "plc-guard",
@@ -628,7 +664,8 @@
         "local": "assets/images/plc-guard.jpg",
         "smallLocal": "assets/images/plc-guard-640.jpg",
         "smallWidth": 480
-      }
+      },
+      "pdf": "https://www.inf.fu-berlin.de/groups/ag-si/pub/plc_guard_paper.pdf"
     }
   ],
   "projects": [
@@ -665,7 +702,8 @@
         "originalUrl": "https://freight.cargo.site/t/original/i/c805024f52961c79c45263925749e187b21445bb850844b45b72f8d5052288a9/Ad-Infinitum-a-human-getting-trapped-in-the-cuffs-Arthur-Silber-photographer.jpg",
         "sourcePage": "https://patrickbaudisch.com/"
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "video": "https://www.youtube.com/watch?v=Dge_-Oki8a4"
     },
     {
       "id": "pendulum-tuning",
