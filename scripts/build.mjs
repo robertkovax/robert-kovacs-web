@@ -75,7 +75,8 @@ const html = `<!doctype html>
   <meta name="twitter:title" content="Robert Kovacs">
   <meta name="twitter:description" content="${escape(description)}">
   ${siteUrl ? `<meta name="twitter:image" content="${escape(absolute(person.portrait.local))}">` : ''}
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/x-icon" sizes="32x32" href="assets/favicon.ico">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/favicon-adaptive.svg">
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" type="text/plain" title="AI-readable overview" href="llms.txt">
   <link rel="alternate" type="application/json" title="Publication data" href="publications.json">
