@@ -61,7 +61,7 @@ function renderPaper(paper, project = false) {
     ${paper.authors ? `<p class="authors">${authors(paper.authors)}</p>` : ''}
     <p class="venue">${escape(paper.venue)}</p>
     ${paragraphs(description)}${exhibitions}
-    ${paper.award ? `<p class="award">${escape(paper.award)}</p>` : ''}
+    ${paper.award ? `<p class="award">${escape(paper.award).replace(/\n/g, '<br>')}</p>` : ''}
     <nav class="paper-links resource-links" aria-label="${escape(paper.title)} resources">${links.map(([url, label], index) => `<span class="resource-item">${link(url, label)}${index < links.length - 1 ? ' <span class="resource-separator" aria-hidden="true">·</span>' : ''}</span>`).join(' ')}</nav>
   </div>
 </article>`;
@@ -119,7 +119,7 @@ const html = `<!doctype html>
   </header>
   <nav class="section-nav" aria-label="On this page">${[['#research-statement', 'Research statement'], ['#research', 'Large scale fabrication'], ['#other-papers', 'Other papers'], ['#robotics', 'Robotics R&D'], ['#art', 'Art projects']].map(([href, label]) => link(href, label)).join('\n')}</nav>
   <section id="research-statement" aria-labelledby="research-statement-title">
-    <h2 id="research-statement-title">${escape(data.researchStatement.title.toLowerCase())}</h2>
+    <h2 id="research-statement-title">${escape(data.researchStatement.title)}</h2>
     <div class="statement-layout">
       <figure class="statement-photo">${img(data.researchStatement.image, data.researchStatement.image.alt)}</figure>
       <div class="statement-copy">${data.researchStatement.paragraphs.map(p => `<p>${statementParagraph(p)}</p>`).join('\n')}</div>
@@ -131,7 +131,7 @@ const html = `<!doctype html>
     <aside class="thesis" id="thesis" aria-labelledby="thesis-title"><p class="fact-label">PhD thesis</p><h3 id="thesis-title">${escape(data.thesis.title)}</h3><p>Four full papers. Advised by ${link('https://patrickbaudisch.com/', data.thesis.advisor)} at the ${link('https://hpi.de/baudisch/', 'Hasso Plattner Institute, Human Computer Interaction Lab')}.</p><nav class="paper-links" aria-label="Thesis resources">${link(thesis, 'Thesis (PDF)')}${link(data.thesis.doi, 'DOI: 10.25932/publishup-55539')}</nav></aside>
     ${largeScalePapers.slice(2).map(paper => renderPaper(paper)).join('\n')}
   </section>
-  <section id="other-papers" aria-labelledby="other-papers-title"><h2 id="other-papers-title">Other fullpapers at ACM CHI and ACM UIST</h2>${otherPapers.map(paper => renderPaper(paper)).join('\n')}</section>
+  <section id="other-papers" aria-labelledby="other-papers-title"><h2 id="other-papers-title">Other full papers at ACM CHI and ACM UIST</h2>${otherPapers.map(paper => renderPaper(paper)).join('\n')}</section>
   <section id="robotics" aria-labelledby="robotics-title"><h2 id="robotics-title">Robotics R&amp;D</h2>${renderPaper(data.projects[0], true)}</section>
   <section id="art" aria-labelledby="art-title"><h2 id="art-title">art projects</h2>${data.projects.slice(1).map(p => renderPaper(p, true)).join('\n')}</section>
 </main>
@@ -153,7 +153,7 @@ const paperText = paper => [
 ].join('\n');
 const fullText = overview
   + '\n## Large scale fabrication\n\n' + largeScalePapers.map(paperText).join('\n')
-  + '\n## Other fullpapers at ACM CHI and ACM UIST\n\n' + otherPapers.map(paperText).join('\n')
+  + '\n## Other full papers at ACM CHI and ACM UIST\n\n' + otherPapers.map(paperText).join('\n')
   + '\n## Robotics R&D\n\n' + paperText(data.projects[0])
   + '\n## Art projects\n\n' + data.projects.slice(1).map(paperText).join('\n');
 const publicationData = { name: person.name, source: data.source, imported: data.imported, publications };

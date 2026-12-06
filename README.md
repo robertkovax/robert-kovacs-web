@@ -32,7 +32,7 @@ npm run check
 
 Commit the regenerated `index.html`, `llms.txt`, `llms-full.txt`, `publications.json`, and `robots.txt` with your source changes. The disposable `dist/` output is ignored. Changes made directly to generated files will be overwritten by the next build.
 
-The homepage contains all 23 source publications, LEROSH, the thesis, and both art projects. Papers are organized into two sections: **Large scale fabrication** (AirForce, AirTied, then the four PhD papers) and **Other fullpapers at ACM CHI and ACM UIST** (the remaining papers, newest year first). Original venue and paper-type labels remain visible, including the TEI paper, IEEE paper, and CHI note. Level-Ups is dated CHI 2015, as listed on Patrick’s additional papers page. The AirForce demo award appears within its paper entry, without a separate news section or award photos.
+The homepage contains all 23 source publications, LEROSH, the thesis, and both art projects. Papers are organized into two sections: **Large scale fabrication** (AirForce, AirTied, then the four PhD papers) and **Other full papers at ACM CHI and ACM UIST** (the remaining papers, newest year first). Original venue and paper-type labels remain visible, including the TEI paper, IEEE paper, and CHI note. Level-Ups is dated CHI 2015, as listed on Patrick’s additional papers page. The AirForce demo awards appear on separate lines within its paper entry, without a separate news section or award photos.
 
 Paper numbers descend continuously from `[23]` to `[1]` in page order. LEROSH and art projects are unnumbered. The original source numbers remain in `content/site.json`; the generated `publications.json` includes both the displayed `number` and the original `sourceNumber`.
 
