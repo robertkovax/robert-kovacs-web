@@ -10,7 +10,8 @@ const siteUrl = configuredUrl ? new URL(configuredUrl).href.replace(/\/?$/, '/')
 if (siteUrl && !/^https?:\/\//.test(siteUrl)) throw new Error('SITE_URL must be an HTTP(S) URL.');
 const absolute = value => siteUrl ? new URL(value, siteUrl).href : value;
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
-const link = (href, label, attrs = '') => `<a href="${escape(href)}"${attrs ? ' ' + attrs : ''}>${escape(label)}</a>`;
+const linkTarget = href => href.startsWith('#') || /^mailto:/i.test(href) ? '' : ' target="_blank" rel="noopener"';
+const link = (href, label, attrs = '') => `<a href="${escape(href)}"${linkTarget(href)}${attrs ? ' ' + attrs : ''}>${escape(label)}</a>`;
 const person = data.person;
 const bio = escape(person.bio)
   .replace('Freie Universität Berlin', link(person.affiliationUrl, 'Freie Universität Berlin'))
@@ -54,7 +55,7 @@ function renderPaper(paper, project = false) {
     exhibitions = `<ul class="exhibitions">${list.split(/\n- /).map(s => s.trim().replace(/^- /, '')).filter(Boolean).map(s => `<li>${escape(s)}</li>`).join('')}</ul>`;
   }
   return `<article class="paper${project ? ' project' : ''}" id="${paper.id}" aria-labelledby="${paper.id}-title">
-  <a class="paper-image" href="${escape(destination)}" aria-label="${escape(paper.title)} — ${destinationLabel}">${img(paper.image, paper.title)}</a>
+  <a class="paper-image" href="${escape(destination)}"${linkTarget(destination)} aria-label="${escape(paper.title)} — ${destinationLabel}">${img(paper.image, paper.title)}</a>
   <div class="paper-text">
     <h3 id="${paper.id}-title">${Number.isInteger(paper.number) ? `<span class="paper-number">[${paper.number}]</span>` : ''}${link(destination, paper.title)}</h3>
     ${paper.authors ? `<p class="authors">${authors(paper.authors)}</p>` : ''}
