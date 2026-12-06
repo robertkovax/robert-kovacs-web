@@ -1,0 +1,670 @@
+{
+  "source": "https://robertkovax.com/",
+  "imported": "2026-12-06",
+  "siteUrl": "",
+  "person": {
+    "name": "Robert Kovacs",
+    "honorific": "Dr.-Ing.",
+    "email": "mail@robertkovacs.de",
+    "role": "Postdoctoral researcher",
+    "affiliation": "Freie Universität Berlin",
+    "affiliationUrl": "https://www.mi.fu-berlin.de/inf/groups/ag-si/members/kovacs.html",
+    "topics": [
+      "HCI",
+      "Robotics",
+      "Fabrication",
+      "Haptics"
+    ],
+    "profiles": [
+      {
+        "label": "CV",
+        "url": "https://files.cargocollective.com/c326169/CV_robert_kovacs_2026.pdf"
+      },
+      {
+        "label": "scholar",
+        "url": "https://scholar.google.de/citations?user=_fbToAsAAAAJ&hl=en"
+      },
+      {
+        "label": "acm_dl",
+        "url": "https://dl.acm.org/author_page.cfm?id=99658696163"
+      },
+      {
+        "label": "linkedin",
+        "url": "https://www.linkedin.com/in/robertkovax/"
+      },
+      {
+        "label": "orcid",
+        "url": "https://orcid.org/0000-0002-9427-2861"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/robertkovax"
+      }
+    ],
+    "portrait": {
+      "url": "https://freight.cargo.site/t/original/i/023f6a5636f8f139a73979e40e13c52b94af466e9c709aa9c4a4738998972153/robert_kovacs_round_bw.png",
+      "local": "assets/images/robert-kovacs.png",
+      "width": 399,
+      "height": 399
+    }
+  },
+  "news": {
+    "date": "2026-11-06",
+    "title": "Best Demo Award",
+    "description": "AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube",
+    "venue": "UIST ’26 · Detroit, MI, US",
+    "image": {
+      "url": "https://freight.cargo.site/t/original/i/54d0ad80b9f62e0e2811389c9afaf3c3ed06e7511ebb2da725dc5feb8d5da06a/AirForce_demo_1.jpg",
+      "local": "assets/images/airforce-demo.jpg",
+      "width": 799,
+      "height": 533,
+      "smallLocal": "assets/images/airforce-demo-640.jpg",
+      "smallWidth": 640
+    },
+    "certificate": {
+      "url": "https://freight.cargo.site/t/original/i/e032b813870295526a3b4d67e65cf9d6851196fde17e2d420077808ffcc3c232/Airforce_best_demo_award.png",
+      "local": "assets/images/airforce-award.jpg",
+      "width": 1096,
+      "height": 1418,
+      "smallLocal": "assets/images/airforce-award-640.jpg",
+      "smallWidth": 640
+    }
+  },
+  "thesis": {
+    "title": "Human-Scale Personal Fabrication",
+    "subtitle": "Four full papers · Hasso Plattner Institute",
+    "advisor": "Patrick Baudisch",
+    "pdf": "https://files.cargocollective.com/c326169/kovacs_robert_diss_auth_copy.pdf",
+    "doi": "https://doi.org/10.25932/publishup-55539"
+  },
+  "publications": [
+    {
+      "id": "5dof-laser-cutting",
+      "number": 24,
+      "title": "The Future of 5DOF Laser Cutting Is Personal",
+      "venue": "ACM UIST ’26 (full paper)",
+      "year": 2026,
+      "authors": "Antonius Naumann, Chiao Fang, Lukas Rambold, Martin Taraz, Tom Haas, Jonas Baron, Katharina Posegga, Edgar Bennemann, Corvin Kögler, Leonard Hinrich del Federico, Julian Arnold, Gustav Ahlgrimm, Shohei Katakura, Muhammad Abdullah, Robert Kovacs, Patrick Baudisch",
+      "description": "There has been a recent advent of diode-based laser cutters and a significant uptake among makers. In this paper, we reason that this new technology will also lower the bar for making laser cutters capable of tilting their heads, creating the opportunity to bring 5DOF laser cutting to makers. We anticipate this evolution and present a prototype of a diode-based 5DOF laser cutter built on technology available to makers today. Using this prototype, we explore how to embed 5DOF cutting into makers’ existing software ecosystem to ease adoption. We tackle this by starting from a popular toolchain and then, step-by-step, extending every program, file format, and workflow to 5DOF: We present a 5DOF variant of SVG, we extend Adobe Illustrator with a plugin, and we present a converter for 3D models. We then use our prototype and toolchain to explore what future makers might fabricate using such machines, including hidden joints that provide models with a clean look, load-bearing joints that take 5.8x times higher loads, and cut-in-place mechanisms.",
+      "award": "Best Demo Honorable Mention Award",
+      "project": "https://hpi.de/baudisch/projects/the-future-of-5dof-laser-cutting-is-personal.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3830398.3830674",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/5dof/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/5dof-laser-cutting.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/32b479b0e29863c581defea41b6958952be4d6ac7d1e9d809bf41759cc54dea8/5dof.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/5dof-laser-cutting-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "packer",
+      "number": 23,
+      "title": "PÅCKER: Making Large Laser-Cut Objects Easy-to-Store and Transport",
+      "venue": "ACM UIST ’26(full paper)",
+      "year": 2026,
+      "authors": "Shohei Katakura, Chiao Fang, Lukas Rambold, Martin Taraz, Lino Hellige, Robert Kovacs, Muhammad Abdullah, Patrick Baudisch",
+      "description": "PÅCKER is a software tool that makes large, laser-cut 3D objects efficient to pack and ship. Inspired by modern flat-pack furniture, PÅCKER achieves this by decomposing 3D models into multiple 3D components. Components are pre-assembled at the vendor’s site, shipped efficiently (since components tend to be convex, they pack well), and post-assembled IKEA-style at the receiver’s site. PÅCKER users decompose models using our custom split tool, which requires them to specify only where to split the model; the tool then automatically selects the most suitable split plane and connector type.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/packer.html",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/packer/teaser.jpg",
+        "width": 1200,
+        "height": 676,
+        "local": "assets/images/packer.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/386b718f850bc07c6c76c35c976f27bbb6a90d921b0d737b1639ae81f576a19e/packer3.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/packer-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "airforce",
+      "number": 22,
+      "title": "AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube",
+      "venue": "ACM CHI ’26 (full paper)",
+      "year": 2026,
+      "authors": "Lukas Rambold, Robert Kovacs, Min Deng, Antonius Naumann, Konrad Gerlach, Horatio Montero Hamkins, Helena Lendowski, Chiao Fang, Shohei Katakura, Conrad Lempert, Muhammad Abdullah, Patrick Baudisch",
+      "description": "AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100% material reuse. The system introduces three integrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output.",
+      "award": "Best Demo Award (@UIST ‘26)",
+      "project": "https://hpi.de/baudisch/projects/airforce.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3772318.3791706",
+      "video": "https://youtu.be/NCLVuk_jzOQ",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/airforce/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/airforce.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/3e4b25476be0f47aca0b08fddedf2eb7fa364d6763f646cda6d75e8f919d06d0/FigAirForce1.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/airforce-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "airtied",
+      "number": 20,
+      "title": "AirTied: Automatic Personal Fabrication of Truss Structures",
+      "venue": "ACM UIST ’23 (full paper)",
+      "year": 2023,
+      "authors": "Lukas Rambold, Robert Kovacs, Conrad Lempert, Muhammad Abdullah, Helena Lendowski, Lukas Fritzsche, Martin Taraz, and Patrick Baudisch",
+      "description": "AirTied is a device that fabricates truss structures in a fully automatic fashion. AirTied achieves this by unrolling a 20cm-wide inflatable plastic tube and tying nodes into it. AirTied creates nodes by holding onto a segment of tube, stacking additional tube segments on top of it, tying them up, and releasing the result. The resulting structures are material-efficient and light as well as sturdy, as we demonstrate by creating a 6m-tower. Unlike the prior art, AirTied requires no scaffolding and no building blocks, bringing automated truss construction into the reach of personal fabrication.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/airtied.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3586183.3606820",
+      "video": "https://www.youtube.com/watch?v=old54MtTius",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/airtied/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/airtied.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/df0fb848fdddb2aa9b16b2545f0a34f78e300aa99c80a8e5c1cc85ef85ad6d4c/airtied_device_youtube.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/airtied-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "trusscillator",
+      "number": 19,
+      "title": "Trusscillator: a System for Fabricating Human-Scale Human-Powered Oscillating Devices",
+      "venue": "ACM UIST ’21 (full paper)",
+      "year": 2021,
+      "authors": "Robert Kovacs, Lukas Rambold, Lukas Fritzsche, Dominik Meier, Jotaro Shigeyama, Shohei Katakura, Ran Zhang, Patrick Baudisch",
+      "description": "Trusscillator is an end-to-end system that allows non-engineers to create human-scale human-powered devices that perform oscillatory movements, such as playground equipment, workout devices, and interactive kinetic installations.",
+      "award": "Best Demo Honorable Mention Award",
+      "project": "https://robertkovax.com/Trusscillator-a-System-for-Fabricating-Human-Scale-Human-Powered",
+      "publication": "https://dl.acm.org/doi/10.1145/3472749.3474807",
+      "video": "https://www.youtube.com/watch?v=g3xVaJlhXsQ",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/trusscillator/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/trusscillator.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/269f5edaa283ca54d41e21c94663d128db279ee60d3325423997501ba2272322/30s_preview_optimized.gif",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/trusscillator-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "trussformer",
+      "number": 18,
+      "title": "TrussFormer: 3D Printing Large Kinetic Structures",
+      "venue": "ACM UIST ’18 (full paper)",
+      "year": 2018,
+      "authors": "Robert Kovacs, Alexandra Ion, Pedro Lopes, Tim Oesterreich, Johannes Filter, Philip Otto, Tobias Arndt, Nico Ring, Melvin Witte, Anton Synytsia, and Patrick Baudisch",
+      "description": "TrussFormer is an integrated end-to-end system that allows users to 3D print large-scale kinetic structures, i.e., structures that involve motion and are subject to inertial forces.",
+      "award": "Best Visual Communication Award (CHI’19)",
+      "project": "https://robertkovax.com/trussformer-3D-printing-large-kinetic-structures",
+      "publication": "https://dl.acm.org/doi/10.1145/3242587.3242607",
+      "video": "https://www.youtube.com/watch?v=uqOLVrR7FTo",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/trussformer/teaser.jpg",
+        "width": 1200,
+        "height": 676,
+        "local": "assets/images/trussformer.jpg",
+        "originalUrl": "https://i.ytimg.com/vi/uqOLVrR7FTo/hqdefault.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/trussformer-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "trussfab",
+      "number": 17,
+      "title": "TrussFab: Fabricating Sturdy Large-Scale Structures on Desktop 3D Printers",
+      "venue": "ACM CHI ’17 (full paper)",
+      "year": 2017,
+      "authors": "Robert Kovacs, Anna Seufert, Ludwig Wall, Hsiang-Ting Chen, Florian Meinel, Willi Müller, Si-jing You, Maximilian Brehm, Jonathan Striebel, Yannis Kommana, Alexander Popiak, Thomas Bläsius, and Patrick Baudisch",
+      "description": "TrussFab is an integrated end-to-end system that allows users to fabricate large scale structures that are sturdy enough to carry human weight. TrussFab achieves the large scale by complementing 3D print with plastic bottles.",
+      "award": "",
+      "project": "https://robertkovax.com/trussfab-fabricating-sturdy-large-scale-structures-on-desktop-3D",
+      "publication": "https://dl.acm.org/doi/10.1145/3025453.3026016",
+      "video": "https://www.youtube.com/watch?v=aoSzOL9k990",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/trussfab/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/trussfab.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/0eae54cd533e34e993e65765818d80c2dc0a4ab49412e4a557497b3c916f54b3/IMG_0331rp_res_crop.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/trussfab-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "protopiper",
+      "number": 16,
+      "title": "Protopiper: Physically Sketching Room-Sized Objects at Actual Scale",
+      "venue": "ACM UIST ‘15 (full paper)",
+      "year": 2015,
+      "authors": "Harshit Agrawal, Udayan Umapathi, Robert Kovacs, Johannes Frohnhofen, Hsiang-Ting Chen, Stefanie Mueller, Patrick Baudisch",
+      "description": "Protopiper is a computer aided, hand-held fabrication device that allows users to sketch room-sized objects at actual scale. The key idea behind protopiper is that it forms adhesive tape into tubes as its main building material, rather than extruded plastic or photopolymer line.",
+      "award": "Best Demo Honorable Mention Award",
+      "project": "https://robertkovax.com/protopiper-physically-sketching-room-sized-objects-at-actual-scale",
+      "publication": "https://dl.acm.org/doi/10.1145/2807442.2807505",
+      "video": "https://www.youtube.com/watch?v=beRA4sIjxa8",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/protopiper/teaser.jpg",
+        "width": 1179,
+        "height": 665,
+        "local": "assets/images/protopiper.jpg",
+        "originalUrl": "https://i.ytimg.com/vi/beRA4sIjxa8/hqdefault.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/protopiper-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "pivot",
+      "number": 15,
+      "title": "Haptic PIVOT: On-Demand Handhelds in VR",
+      "venue": "ACM UIST ’20 (full paper)",
+      "year": 2020,
+      "authors": "Robert Kovacs, Eyal Ofek, Mar Gonzalez Franco, Alexa Fay Siu, Sebastian Marwecki, Christian Holz, Mike Sinclair",
+      "description": "PIVOT is a wrist-worn haptic device that renders virtual objects into the user’s hand on demand. Its simple design comprises a single actuated joint that pivots a haptic handle into and out of the user’s hand, rendering the haptic sensations of grasping, catching, or throwing an object – anywhere in space.",
+      "award": "",
+      "project": "https://robertkovax.com/Haptic-PIVOT-On-Demand-Handhelds-in-VR",
+      "publication": "https://dl.acm.org/doi/10.1145/3379337.3415854",
+      "video": "https://www.youtube.com/watch?v=kj3RdeJUJos",
+      "patents": [
+        {
+          "label": "US Patent US11003247B1",
+          "url": "https://patents.google.com/patent/US11003247B1/en"
+        }
+      ],
+      "image": {
+        "url": "https://freight.cargo.site/t/original/i/e6942b98e780df00774c03d15f9b50308b33ee8f2b0de3ac277a3903ab7e5594/Pivot-GIF.gif",
+        "width": 480,
+        "height": 270,
+        "local": "assets/images/pivot.jpg",
+        "smallLocal": "assets/images/pivot-640.jpg",
+        "smallWidth": 480
+      }
+    },
+    {
+      "id": "vr-without-vision",
+      "number": 14,
+      "title": "Virtual Reality Without Vision: A Haptic and Auditory White Cane to Navigate Complex Virtual Worlds",
+      "venue": "ACM CHI ‘20 (full paper)",
+      "year": 2020,
+      "authors": "Alexa F. Siu, Mike Sinclair, Robert Kovacs, Eyal Ofek, Christian Holz, Ed Cutrell",
+      "description": "How might virtual reality (VR) aid a blind person in familiarization with an unexplored space? Exploring the design of immersive VR experiences accessible to blind people with the goal of facilitating orientation and mobility training.",
+      "award": "Best Paper Honorable Mention",
+      "project": "https://www.microsoft.com/en-us/research/publication/virtual-reality-without-vision-a-haptic-and-auditory-white-cane-to-navigate-complex-virtual-worlds/",
+      "publication": "https://dl.acm.org/doi/10.1145/3313831.3376353",
+      "patents": [],
+      "image": {
+        "url": "https://freight.cargo.site/t/original/i/ea76af654dc0754aedcbd5f92aefcf6651466099ed2b284ddac98bdef156da3c/cane1.png",
+        "width": 1004,
+        "height": 652,
+        "local": "assets/images/vr-without-vision.jpg",
+        "smallLocal": "assets/images/vr-without-vision-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "metamaterial-textures",
+      "number": 13,
+      "title": "Metamaterial Textures",
+      "venue": "ACM CHI ‘18 (full paper)",
+      "year": 2018,
+      "authors": "Alexandra Ion, Robert Kovacs, Oliver S. Schneider, Pedro Lopes, and Patrick Baudisch",
+      "description": "Metamaterial textures are 3D printed surface geometries that can perform a controlled transition between two or more textures. Metamaterial textures are integrated into 3D printed objects and allow designing how the object interacts with the environment and the user’s tactile sense.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/metamaterial-textures.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3173574.3173910",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/metamaterialtextures/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/metamaterial-textures.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/fc2d823261e8c704995b04b7cbc42621d2ad4b61e2e8ba2f688d30bd1e67f75a/texture.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/metamaterial-textures-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "digital-mechanical-metamaterials",
+      "number": 12,
+      "title": "Digital Mechanical Metamaterials",
+      "venue": "ACM CHI ‘17 (full paper)",
+      "year": 2017,
+      "authors": "Alexandra Ion, Ludwig Wall, Robert Kovacs, and Patrick Baudisch",
+      "description": "In this paper, we explore how to embody mechanical computation into 3D printed objects, i.e., without electronic sensors, actuators, or controllers typically used for this purpose.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/digital-mechanical-metamaterials.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3025453.3025624",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/digitalmetamaterials/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/digital-mechanical-metamaterials.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/1eda626b0b45e82312e2e9bc5802353f532e7f6781a28971eec2410660ceaa12/digital.JPG",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/digital-mechanical-metamaterials-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "metamaterial-mechanisms",
+      "number": 11,
+      "title": "Metamaterial Mechanisms",
+      "venue": "ACM UIST ‘16 (full paper)",
+      "year": 2016,
+      "authors": "Alexandra Ion, Johannes Frohnhofen, Ludwig Wall, Robert Kovacs, Mirela Alistar, Jack Lindsay, Pedro Lopes, Hsiang-Ting Chen, and Patrick Baudisch",
+      "description": "So far, metamaterials were understood as materials—we want to think of them as machines. We demonstrate metamaterial objects that perform a mechanical function.",
+      "award": "Best Paper Honorable Mention",
+      "project": "https://hpi.de/baudisch/projects/metamaterial-mechanisms.html",
+      "publication": "https://dl.acm.org/doi/10.1145/2984511.2984540",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/metamaterialmechanisms/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/metamaterial-mechanisms.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/a56b2e64d88d0b23ea441374f3f1f4518ef9c094e72906cc8ac6dcfd95e95595/mechanism.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/metamaterial-mechanisms-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "kerfmeter",
+      "number": 10,
+      "title": "Kerfmeter: Automatic Kerf Calibration for Laser Cutting",
+      "venue": "ACM CHI ‘23 (full paper)",
+      "year": 2023,
+      "authors": "Shohei Katakura, Martin Taraz, Muhammad Abdullah, Paul Methfessel, Lukas Rambold, Robert Kovacs, and Patrick Baudisch",
+      "description": "Kerfmeter is a hardware + software device that automatically determines how much material the laser cutter burns off, also known as kerf. Its knowledge about kerf allows Kerfmeter to make the joints of laser cut 3D models fit together with just the right tension, i.e., loose enough to allow for comfortable assembly, yet tight enough to hold parts together without glue—all this without user interaction.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/kerfmeter.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3544548.3580914",
+      "video": "https://www.youtube.com/watch?v=OzHA5NxhfuA",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/kerfmeter/teaser.jpg",
+        "width": 1200,
+        "height": 676,
+        "local": "assets/images/kerfmeter.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/bcace5031104dfcd3073331683e2736aa317f960033a88daf1854fb4f089f93c/kerfmeter1.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/kerfmeter-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "fastforce",
+      "number": 9,
+      "title": "Fastforce: Real-Time Reinforcement of Laser-Cut Structures",
+      "venue": "ACM CHI ‘21 (full paper)",
+      "year": 2021,
+      "authors": "Muhammad Abdullah, Martin Taraz, Yannis Kommana, Shohei Katakura, Robert Kovacs, Jotaro Shigeyama, Thijs Roumen, and Patrick Baudisch",
+      "description": "fastForce is a software tool that detects structural flaws in laser cut 3D models and fixes them by introducing additional plates into the model. It fixes structural issues in real-time, while users stay focused on editing their models and without ever becoming aware of any structural issues.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/fastforce.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3411764.3445466",
+      "video": "https://www.youtube.com/watch?v=oMBZPJQuwBQ",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/fastforce/teaser.jpg",
+        "width": 1028,
+        "height": 579,
+        "local": "assets/images/fastforce.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/8b44be6558eda2a5a9ddfa5a577d0fd659235617016e15f4680c9fa2c6cd87f3/youtube_thumb.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/fastforce-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "kyub",
+      "number": 8,
+      "title": "Kyub: a 3D Editor for Modeling Laser-Cut Objects",
+      "venue": "ACM CHI ‘19 (full paper)",
+      "year": 2019,
+      "authors": "Patrick Baudisch , Arthur Silber, Yannis Kommana, Milan Gruner, Ludwig Wall, Kevin Reuss, Lukas Heilman, Robert Kovacs, Daniel Rechlitz, and Thijs Roumen",
+      "description": "Kyub is an interactive editing system for laser cutting. Unlike earlier systems, kyub affords constructing closed box structures by stacking cubic shaped primitives –boxels. This interaction provides the strong affordance and ease of use of a voxel-based editor, while building with boxels ensures the structural stability.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/kyub-a-3d-editor-for-modeling-sturdy-laser-cut-objects.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3290605.3300796",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/kyub/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/kyub.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/b9dc9b83a9f5bb39725a37f500d4c8c09f8ff424677255f4cbf518d02c00c90d/kyub.JPG",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/kyub-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "formfab",
+      "number": 7,
+      "title": "FormFab: Continuous Interactive Fabrication",
+      "venue": "ACM TEI ‘19 (full paper)",
+      "year": 2019,
+      "authors": "Stefanie Mueller, Anna Seufert, Huaishu Peng, Robert Kovacs, Kevin Reuss, François Guimbretière, Patrick Baudisch",
+      "description": "FormFab is an interactive fabrication system that can change a workpiece’s shape continuously while the user is interacting. This enables users to explore different sizes of a shape with a single interaction rather than in multiple turns. We accomplish this using a process called formative fabrication, which rather than adding or subtracting, reshapes the existing material. In our system, users interactively control a pneumatic air pump that applies either pressure or vacuum to a compliant thermoplastic sheet, thereby pushing the material outwards or pulling it inwards.",
+      "award": "",
+      "project": "https://robertkovax.com/FormFab-Towards-Shape-Exploration-in-Interactive-Fabrication",
+      "publication": "https://dl.acm.org/doi/10.1145/3294109.3295620",
+      "patents": [],
+      "image": {
+        "url": "https://freight.cargo.site/t/original/i/29ca9d45f426f4b76df4a2e7ae5836ab2cfb5e42461acaa428c755730c99900b/IMG_0200.jpg",
+        "width": 1200,
+        "height": 958,
+        "local": "assets/images/formfab.jpg",
+        "smallLocal": "assets/images/formfab-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "patching",
+      "number": 6,
+      "title": "Patching Physical Objects",
+      "venue": "ACM UIST ‘15 (full paper)",
+      "year": 2015,
+      "authors": "Alexander Teibrich, Stefanie Mueller, François Guimbretière, Robert Kovacs, Stefan Neubert, and Patrick Baudisch",
+      "description": "Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.",
+      "award": "",
+      "project": "https://robertkovax.com/patching-physical-objects",
+      "publication": "https://dl.acm.org/doi/10.1145/2807442.2807467",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/patching/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/patching.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/cfd90eb1c25d2d69bf16af501d20e344e970ec79d4ce48d4720d0118a7def16a/patching.PNG",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/patching-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "dualpanto",
+      "number": 5,
+      "title": "DualPanto: a Haptic Device That Enables Blind Users to Continuously Interact with Virtual Worlds",
+      "venue": "ACM UIST ‘18 (full paper)",
+      "year": 2018,
+      "authors": "Oliver Schneider, Jotaro Shigeyama, Robert Kovacs, Thijs Jan Roumen, Sebastian Marwecki, Nico Boeckhoff, Daniel Amadeus Gloeckner, Jonas Bounama, Patrick Baudisch",
+      "description": "DualPanto is a haptic device that enables blind users to continuously track the absolute position of moving objects in spatial virtual environments, as is the case in sports or shooter games.",
+      "award": "",
+      "project": "https://robertkovax.com/dualpanto-a-haptic-device-that-enables-blind-users-to-continuously",
+      "publication": "https://dl.acm.org/doi/10.1145/3242587.3242604",
+      "patents": [
+        {
+          "label": "US11510817B2",
+          "url": "https://patents.google.com/patent/US20200345553A1/en"
+        }
+      ],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/dualpanto/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/dualpanto.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/b3c5be098f5729bfba61b4e188a77efdcd6885adbffa828df4ccba236df4dd84/figure1-a-soccer-01.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/dualpanto-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "linespace",
+      "number": 4,
+      "title": "Linespace: a Sense Making Platform for the Blind",
+      "venue": "ACM CHI ‘16 (full paper)",
+      "year": 2016,
+      "authors": "Saiganesh Swaminathan, Thijs Roumen, Robert Kovacs, David Stangl, Stefanie Mueller, Patrick Baudisch",
+      "description": "Linespace is a tactile display system for blind users. The foundation of our system is a large 140x100cm display area, on which the system creates raised tactile lines with the help of a 3D printer. The foot switch allows users to enter text and issue commands by talking to the computer.",
+      "award": "",
+      "project": "https://robertkovax.com/linespace-a-sense-making-platform-for-the-blind",
+      "publication": "https://dl.acm.org/doi/10.1145/2858036.2858245",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/linespace/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/linespace.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/c82a0909b8e456a4d6f7eae6cc17d91ab6bf517530d74804bb5473b54c4d6ebf/linespace.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/linespace-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "level-ups",
+      "number": 3,
+      "title": "Level-Ups: Motorized Stilts that Simulate Stair Steps in Virtual Reality",
+      "venue": "ACM CHI ‘16 (note paper)",
+      "year": 2016,
+      "authors": "Dominik Schmidt, Robert Kovacs, Vikram Mehta, Udayan Umapathi, Sven Köhler, Lung-Pan Cheng, Patrick Baudisch",
+      "description": "“Level-Ups” are computer-controlled stilts that allow virtual reality users to experience elevation in real-walking environment.",
+      "award": "",
+      "project": "https://robertkovax.com/level-ups-motorized-stilts-that-simulate-stair-steps-in-virtual",
+      "publication": "https://dl.acm.org/doi/10.1145/2702123.2702253",
+      "patents": [],
+      "image": {
+        "url": "https://freight.cargo.site/t/original/i/31d0a505c0c6b84af2f3f5c3e6c3f136d5eebac7afa66bf99b37f3e7f9062487/split-view-05.png",
+        "width": 1005,
+        "height": 667,
+        "local": "assets/images/level-ups.jpg",
+        "smallLocal": "assets/images/level-ups-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "turkdeck",
+      "number": 2,
+      "title": "TurkDeck: Physical Virtual Reality Based on People",
+      "venue": "ACM UIST ‘15 (full paper)",
+      "year": 2015,
+      "authors": "Lung-Pan Cheng, Thijs Roumen, Hannes Rantzsch, Sven Köhler, Patrick Schmidt, Robert Kovacs, Johannes Jasper, Jonas Kemper, and Patrick Baudisch",
+      "description": "TurkDeck is an immersive virtual reality system that reproduces not only what users see and hear, but also what users feel. TurkDeck creates these physical representations on the fly by making a group of human workers present and operate the props only when and where the user can actually reach them.",
+      "award": "",
+      "project": "https://robertkovax.com/turkdeck-physical-virtual-reality-based-on-people",
+      "publication": "https://dl.acm.org/doi/10.1145/2807442.2807463",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/turkdeck/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/turkdeck.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/de730858cb60c4ba3b7dbeeaf6b0254f7238a3ba5bbed3fb36f9b05839813f45/csm_figure_11_6c2077550f.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/turkdeck-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "plc-guard",
+      "number": 1,
+      "title": "PLC Guard: A Practical Defense Against Attacks on Cyber-Physical Systems",
+      "venue": "IEEE CNS ‘15 (journal article)",
+      "year": 2015,
+      "authors": "Jan-Ole Malchow, Daniel Marzin, Johannes Klick, Robert Kovacs, and Volker Roth",
+      "description": "Adversaries can then analyze and modify the code and load it back onto the PLC in order to perform sabotage. This process can be performed online or it can be automated by means of malware that infects engineering workstations, similar to Stuxnet.",
+      "award": "",
+      "project": "https://robertkovax.com/anatomy-of-an-attack",
+      "publication": "https://ieeexplore.ieee.org/abstract/document/7346843",
+      "video": "https://www.youtube.com/watch?v=2XbrghRCWts",
+      "patents": [],
+      "image": {
+        "url": "https://i.ytimg.com/vi/2XbrghRCWts/hqdefault.jpg",
+        "width": 480,
+        "height": 360,
+        "local": "assets/images/plc-guard.jpg",
+        "smallLocal": "assets/images/plc-guard-640.jpg",
+        "smallWidth": 480
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "lerosh",
+      "title": "LEROSH: training robots for crafts",
+      "venue": "Industry research at Interactive-Scape & werk5",
+      "authors": "",
+      "description": "The Lerosh project is about exploring how machine learning can help artisans to work with collaborative robots on unique artifacts. In particular, training robots with the \"master's movements\" that can be later generalized to any object, geometry, or material. The key challenge here is to extract the high-level skills from the craftsman's demonstration and to replicate the fine-motoric movements using multi-sensory feedback loops.",
+      "project": "https://lerosh.de/en/learning-robot-grinding-technology-for-the-craft/",
+      "image": {
+        "url": "https://freight.cargo.site/t/original/i/c7786d8a9cfbae9ec53712f3f752c1991f01cc06862eeaaab41f9807d534da32/lerosh_mirka2_crop.jpg",
+        "width": 1200,
+        "height": 890,
+        "local": "assets/images/lerosh.jpg",
+        "smallLocal": "assets/images/lerosh-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "ad-infinitum",
+      "title": "ad infinitum: a parasite that lives off human energy",
+      "venue": "Ars Electronica",
+      "authors": "Pedro Lopez, Robert Kovacs, Alexandra Ion, David Lindlbauer, and Patrick Baudisch",
+      "description": "Ad infinitum is a parasitical entity which lives untethered and off the grid. This parasite reverses the dominant role that mankind has with respect to technologies: the parasite shifts humans from “users” to “used”.\nExhibited at:\n- World Economic Forum, San Francisco, CA, U.S. 2018\n- Ars Electronica, Linz, Austria 2017\n- Science Gallery, Dublin, Ireland 2017\n- Natural History Museum, Bern, Switzerland 2016.",
+      "project": "https://robertkovax.com/ad-infinitum-a-parasite-that-lives-off-human-energy",
+      "image": {
+        "url": "https://freight.cargo.site/t/original/i/c805024f52961c79c45263925749e187b21445bb850844b45b72f8d5052288a9/Ad-Infinitum-a-human-getting-trapped-in-the-cuffs-Arthur-Silber-photographer.jpg",
+        "width": 1200,
+        "height": 800,
+        "local": "assets/images/ad-infinitum.jpg",
+        "smallLocal": "assets/images/ad-infinitum-640.jpg",
+        "smallWidth": 640
+      }
+    },
+    {
+      "id": "pendulum-tuning",
+      "title": "pendulum tuning",
+      "venue": "Museum Kiscell, Budapest, Hungary",
+      "authors": "Turcsany Villő - artist · Robert Kovacs - motion system",
+      "description": "The installation makes an attempt to change the personal perception of time.\nFour kinetic sculptures are suspended at the highest point of the temple space, allowing them to make pendulum movement. Their design represents advancement against the physical drag. The pendulums’ paths develop a moving structure and create a rhythm; they are constantly changing and thus re-tuning the space of the viewer.",
+      "project": "https://robertkovax.com/pendulum-tuning-art-installation",
+      "image": {
+        "url": "https://freight.cargo.site/t/original/i/b4830bce3b8aae5bc3486a64581ba9e7c24a1be939d62f41674620643bc11eeb/photo_o.jpg",
+        "width": 1200,
+        "height": 797,
+        "local": "assets/images/pendulum-tuning.jpg",
+        "smallLocal": "assets/images/pendulum-tuning-640.jpg",
+        "smallWidth": 640
+      }
+    }
+  ]
+}

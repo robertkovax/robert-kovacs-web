@@ -1,0 +1,33 @@
+# Robert Kovacs
+
+> Dr.-Ing. Robert Kovacs is a postdoctoral researcher at Freie Universität Berlin working in HCI, robotics, personal fabrication, and haptics.
+
+## Contact and background
+
+- Email: mail@robertkovacs.de
+- Affiliation: https://www.mi.fu-berlin.de/inf/groups/ag-si/members/kovacs.html
+- PhD: Hasso Plattner Institute, Human Computer Interaction Lab; advised by Patrick Baudisch.
+- Industry experience: Microsoft Research intern, Interactive-Scape GmbH, nFrontier GmbH.
+- [CV](assets/documents/cv-robert-kovacs-2026.pdf)
+- [scholar](https://scholar.google.de/citations?user=_fbToAsAAAAJ&hl=en)
+- [acm_dl](https://dl.acm.org/author_page.cfm?id=99658696163)
+- [linkedin](https://www.linkedin.com/in/robertkovax/)
+- [orcid](https://orcid.org/0000-0002-9427-2861)
+- [github](https://github.com/robertkovax)
+
+## Resources
+
+- [Complete homepage content](llms-full.txt): Full project descriptions, authors, venues, awards, and links.
+- [Publications JSON](publications.json): Structured publication metadata.
+- [Thesis](assets/documents/human-scale-personal-fabrication.pdf): Human-Scale Personal Fabrication. DOI: https://doi.org/10.25932/publishup-55539
+
+## Research topics
+
+- Inflatables: AirForce and AirTied.
+- Human-scale personal fabrication: Trusscillator, TrussFormer, TrussFab, and Protopiper.
+- Haptics and accessible virtual reality: PIVOT, Virtual Reality Without Vision, DualPanto, Linespace, Level-Ups, and TurkDeck.
+- Metamaterials, laser cutting, interactive fabrication, and cyber security.
+- Robotics R&D: LEROSH.
+- Art: ad infinitum and pendulum tuning.
+
+Content imported from the public homepage at https://robertkovax.com/ on 2026-12-06. Only the main page was imported; project subpages remain external links. Original publication numbers are preserved in publications.json, including the source's numbering gap.

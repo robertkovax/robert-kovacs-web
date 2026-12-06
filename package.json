@@ -1,0 +1,13 @@
+{
+  "name": "robert-kovacs-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Robert Kovacs — static academic homepage",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
