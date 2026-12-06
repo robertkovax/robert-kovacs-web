@@ -19,7 +19,7 @@ Then visit `http://127.0.0.1:4173`. No `npm install` is needed; the project has 
 - `content/site.json`: profile, research statement, publication metadata, complete descriptions, external links, and image sources.
 - `assets/styles.css`: typography, desktop and mobile layouts, focus styles, and print styles.
 - `assets/images/`: local optimized images and optional smaller variants. Twenty matching project thumbnails come from Patrick’s homepage and additional papers page; other images come from Robert’s main page or its embedded video posters. The homepage uses direct image sources and loads them immediately for compatibility with local HTML and editor previews; CSS adapts their size for desktop and mobile.
-- `assets/documents/`: the CV and thesis linked from the original homepage.
+- `assets/documents/`: local copies of the CV and thesis. `assets/documents/papers/` contains all 23 paper PDFs, named by year and project.
 - `assets/favicon-adaptive.svg`: the original favicon design, with its original blue in light mode and light blue in dark mode. It follows the browser’s `prefers-color-scheme` preference. `assets/favicon.ico` preserves the original icon as a fallback.
 - `scripts/build.mjs`: generates the HTML, text views, publication JSON, crawler files, and `dist/` deployment directory.
 
@@ -36,7 +36,7 @@ The homepage contains all 23 source publications, LEROSH, the thesis, and both a
 
 Paper numbers descend continuously from `[23]` to `[1]` in page order. LEROSH and art projects are unnumbered. The original source numbers remain in `content/site.json`; the generated `publications.json` includes both the displayed `number` and the original `sourceNumber`.
 
-Each project has a compact resource row in the order `PDF · youtube · ACM DL · project page`, followed by any patent links. Only available resources appear; Vimeo and IEEE links keep their own labels. All 23 papers have direct author-hosted PDFs and publisher links. Most resources come from Patrick’s site, with additional links from the official Microsoft, HPI, MIT, and Freie Universität Berlin pages. Edit the `pdf`, `video`, `publication`, and `project` fields in `content/site.json` to maintain these links.
+Each project has a compact resource row in the order `PDF · youtube · ACM DL · project page`, followed by any patent links. Only available resources appear; Vimeo and IEEE links keep their own labels. All 23 paper PDFs are stored in the repository and served by this website, alongside links to their publisher records. The original PDF download URLs remain in `pdfSource` for provenance; visitors and builds use the local `pdf` paths without fetching those sources. Other resource links come from Patrick’s site and the official Microsoft, HPI, MIT, and Freie Universität Berlin pages. Edit the `pdf`, `video`, `publication`, and `project` fields in `content/site.json` to maintain these links.
 
 This is a single-page website. Matching projects use the external project-page links listed on Patrick’s homepage or additional papers page. Other entries use verified HPI, Microsoft, publisher, or artist resources. No project links point to the former Cargo subpages. Embedded videos are lightweight poster links, with no third-party player loaded on the homepage. Obvious spelling errors were corrected, and the 5DOF paper’s mismatched ACM link was corrected using Patrick’s homepage.
 

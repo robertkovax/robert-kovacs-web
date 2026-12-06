@@ -145,7 +145,7 @@ const paperText = paper => [
   '### ' + (Number.isInteger(paper.number) ? '[' + paper.number + '] ' : '') + paper.title,
   '', paper.authors, paper.venue, '', paper.description,
   paper.award ? '\nAward: ' + paper.award : '',
-  paper.pdf ? 'PDF: ' + paper.pdf : '',
+  paper.pdf ? 'PDF: ' + absolute(paper.pdf) : '',
   paper.project ? 'Project: ' + paper.project : '',
   paper.publication ? 'Publication: ' + paper.publication : '',
   paper.video ? 'Video: ' + paper.video : '',
