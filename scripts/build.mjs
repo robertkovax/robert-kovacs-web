@@ -107,7 +107,10 @@ const html = `<!doctype html>
   <nav class="section-nav" aria-label="On this page">${[['#research-statement', 'Research statement'], ['#news', 'News'], ['#research', 'Research'], ['#robotics', 'Robotics R&D'], ['#thesis', 'PhD thesis'], ['#art', 'Art projects']].map(([href, label]) => link(href, label)).join('\n')}</nav>
   <section id="research-statement" aria-labelledby="research-statement-title">
     <h2 id="research-statement-title">${escape(data.researchStatement.title.toLowerCase())}</h2>
-    <div class="statement-copy">${data.researchStatement.paragraphs.map(p => `<p>${statementParagraph(p)}</p>`).join('\n')}</div>
+    <div class="statement-layout">
+      <figure class="statement-photo">${img(data.researchStatement.image, data.researchStatement.image.alt)}</figure>
+      <div class="statement-copy">${data.researchStatement.paragraphs.map(p => `<p>${statementParagraph(p)}</p>`).join('\n')}</div>
+    </div>
   </section>
   <section id="news" aria-labelledby="news-title">
     <h2 id="news-title">news</h2>

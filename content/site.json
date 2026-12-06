@@ -50,6 +50,12 @@
   },
   "researchStatement": {
     "title": "Research statement",
+    "image": {
+      "local": "assets/images/robert-kovacs-humanoid.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Robert Kovacs working with a humanoid robot in a robotics laboratory."
+    },
     "paragraphs": [
       "In my research, I create the technology for human-scale, load-bearing animatronic structures.",
       "I started by developing tools for building *static* structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses (full paper at CHI '17). We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied, full paper at UIST '23).",
