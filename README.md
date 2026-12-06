@@ -18,7 +18,7 @@ Then visit `http://127.0.0.1:4173`. No `npm install` is needed; the project has 
 
 - `content/site.json`: profile, news, publication metadata, complete descriptions, external links, and image sources.
 - `assets/styles.css`: typography, desktop and mobile layouts, focus styles, and print styles.
-- `assets/images/`: local optimized images and smaller mobile variants. Twenty matching project thumbnails come from Patrick’s homepage and additional papers page; other images come from Robert’s main page or its embedded video posters.
+- `assets/images/`: local optimized images and optional smaller variants. Twenty matching project thumbnails come from Patrick’s homepage and additional papers page; other images come from Robert’s main page or its embedded video posters. The homepage uses direct image sources and loads them immediately for compatibility with local HTML and editor previews; CSS adapts their size for desktop and mobile.
 - `assets/documents/`: the CV and thesis linked from the original homepage.
 - `scripts/build.mjs`: generates the HTML, text views, publication JSON, crawler files, and `dist/` deployment directory.
 

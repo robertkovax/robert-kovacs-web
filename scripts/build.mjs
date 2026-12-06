@@ -15,7 +15,9 @@ const person = data.person;
 const cv = 'assets/documents/cv-robert-kovacs-2026.pdf';
 const thesis = 'assets/documents/human-scale-personal-fabrication.pdf';
 const authors = value => escape(value).replace(/Robert Kovacs/g, '<strong>Robert Kovacs</strong>');
-const img = (image, alt, priority = false) => `<img src="${escape(image.local)}"${image.smallLocal && image.smallWidth < image.width ? ` srcset="${escape(image.smallLocal)} ${image.smallWidth}w, ${escape(image.local)} ${image.width}w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 36vw, 460px"` : ''} width="${image.width}" height="${image.height}" alt="${escape(alt)}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+// Direct, eager image sources also work in local HTML and editor previews.
+// CSS handles responsive sizing without requiring srcset URL rewriting.
+const img = (image, alt, priority = false) => `<img src="${escape(image.local)}" width="${image.width}" height="${image.height}" alt="${escape(alt)}" loading="eager"${priority ? ' fetchpriority="high"' : ''} decoding="async">`;
 const byNumber = number => data.publications.find(paper => paper.number === number);
 const paragraphs = value => value.split(/\n+/).filter(Boolean).map(p => `<p class="abstract">${escape(p)}</p>`).join('\n');
 
