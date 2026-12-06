@@ -16,7 +16,7 @@ Then visit `http://127.0.0.1:4173`. No `npm install` is needed; the project has 
 
 ## Edit the content
 
-- `content/site.json`: profile, research statement, news, publication metadata, complete descriptions, external links, and image sources.
+- `content/site.json`: profile, research statement, publication metadata, complete descriptions, external links, and image sources.
 - `assets/styles.css`: typography, desktop and mobile layouts, focus styles, and print styles.
 - `assets/images/`: local optimized images and optional smaller variants. Twenty matching project thumbnails come from Patrick’s homepage and additional papers page; other images come from Robert’s main page or its embedded video posters. The homepage uses direct image sources and loads them immediately for compatibility with local HTML and editor previews; CSS adapts their size for desktop and mobile.
 - `assets/documents/`: the CV and thesis linked from the original homepage.
@@ -32,7 +32,11 @@ npm run check
 
 Commit the regenerated `index.html`, `llms.txt`, `llms-full.txt`, `publications.json`, and `robots.txt` with your source changes. The disposable `dist/` output is ignored. Changes made directly to generated files will be overwritten by the next build.
 
-The original publication numbering is retained in the data, including the missing number 21. The homepage contains all 23 numbered source publications, LEROSH, the thesis, both art projects, and the news item. This is a single-page website. Matching projects use the external project-page links listed on Patrick’s homepage or additional papers page. Other entries use verified HPI, Microsoft, publisher, or artist resources. No project links point to the former Cargo subpages. Embedded videos are lightweight poster links, with no third-party player loaded on the homepage. Obvious spelling errors were corrected, and the 5DOF paper’s mismatched ACM link was corrected using Patrick’s homepage.
+The homepage contains all 23 source publications, LEROSH, the thesis, and both art projects. Papers are organized into two sections: **Large scale fabrication** (AirForce, AirTied, then the four PhD papers) and **Other fullpapers at ACM CHI and ACM UIST** (the remaining papers, newest year first). Original venue and paper-type labels remain visible, including the TEI paper, IEEE paper, and CHI note. Level-Ups is dated CHI 2015, as listed on Patrick’s additional papers page. The AirForce demo award appears within its paper entry, without a separate news section or award photos.
+
+Paper numbers descend continuously from `[23]` to `[1]` in page order. LEROSH and art projects are unnumbered. The original source numbers remain in `content/site.json`; the generated `publications.json` includes both the displayed `number` and the original `sourceNumber`.
+
+This is a single-page website. Matching projects use the external project-page links listed on Patrick’s homepage or additional papers page. Other entries use verified HPI, Microsoft, publisher, or artist resources. No project links point to the former Cargo subpages. Embedded videos are lightweight poster links, with no third-party player loaded on the homepage. Obvious spelling errors were corrected, and the 5DOF paper’s mismatched ACM link was corrected using Patrick’s homepage.
 
 ## Publish on GitHub Pages
 
@@ -47,7 +51,7 @@ The original publication numbering is retained in the data, including the missin
 3. In the GitHub repository, open **Settings → Pages**, and select **GitHub Actions** as the build and deployment source.
 4. Run the **Deploy static homepage to GitHub Pages** workflow in **Actions**, or push a change to `main`.
 
-The workflow builds and checks the site, then publishes only `dist/`. It uses the URL returned by GitHub Pages to generate the correct canonical URL, social preview URLs, and sitemap. Relative asset paths work for both `USERNAME.github.io` sites and `USERNAME.github.io/REPOSITORY/` project sites. A GitHub remote and live deployment have not been created as part of this local setup.
+The workflow builds and checks the site, then publishes only `dist/`. It uses the URL returned by GitHub Pages to generate the correct canonical URL, social preview URLs, and sitemap. Relative asset paths work for both `USERNAME.github.io` sites and `USERNAME.github.io/REPOSITORY/` project sites.
 
 For other hosting, set `siteUrl` in `content/site.json` to your public URL, including any repository subpath, and run the build. You can also override it with `SITE_URL`:
 

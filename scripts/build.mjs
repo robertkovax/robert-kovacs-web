@@ -18,7 +18,19 @@ const authors = value => escape(value).replace(/Robert Kovacs/g, '<strong>Robert
 // Direct, eager image sources also work in local HTML and editor previews.
 // CSS handles responsive sizing without requiring srcset URL rewriting.
 const img = (image, alt, priority = false) => `<img src="${escape(image.local)}" width="${image.width}" height="${image.height}" alt="${escape(alt)}" loading="eager"${priority ? ' fetchpriority="high"' : ''} decoding="async">`;
-const byNumber = number => data.publications.find(paper => paper.number === number);
+const largeScaleIds = ['airforce', 'airtied', 'trusscillator', 'trussformer', 'trussfab', 'protopiper'];
+const largeScaleSources = largeScaleIds.map(id => {
+  const paper = data.publications.find(paper => paper.id === id);
+  if (!paper) throw new Error('Missing large-scale fabrication paper: ' + id);
+  return paper;
+});
+const otherSources = data.publications.filter(paper => !largeScaleIds.includes(paper.id))
+  .sort((a, b) => b.year - a.year || b.number - a.number);
+const publications = [...largeScaleSources, ...otherSources].map((paper, index) => ({
+  ...paper, sourceNumber: paper.number, number: data.publications.length - index
+}));
+const largeScalePapers = publications.slice(0, largeScaleIds.length);
+const otherPapers = publications.slice(largeScaleIds.length);
 const paragraphs = value => value.split(/\n+/).filter(Boolean).map(p => `<p class="abstract">${escape(p)}</p>`).join('\n');
 const researchStatementText = data.researchStatement.paragraphs.join('\n\n').replace(/\*([^*]+)\*/g, '$1');
 const statementParagraph = value => escape(value)
@@ -39,7 +51,7 @@ function renderPaper(paper, project = false) {
   return `<article class="paper${project ? ' project' : ''}" id="${paper.id}" aria-labelledby="${paper.id}-title">
   <a class="paper-image" href="${escape(destination)}" aria-label="${escape(paper.title)} — ${destinationLabel}">${img(paper.image, paper.title)}</a>
   <div class="paper-text">
-    <${project ? 'h3' : 'h4'} id="${paper.id}-title">${link(destination, paper.title)}</${project ? 'h3' : 'h4'}>
+    <h3 id="${paper.id}-title">${Number.isInteger(paper.number) ? `<span class="paper-number">[${paper.number}]</span>` : ''}${link(destination, paper.title)}</h3>
     ${paper.authors ? `<p class="authors">${authors(paper.authors)}</p>` : ''}
     <p class="venue">${escape(paper.venue)}</p>
     ${paragraphs(description)}${exhibitions}
@@ -48,13 +60,12 @@ function renderPaper(paper, project = false) {
   </div>
 </article>`;
 }
-const group = (id, title, numbers) => `<div class="research-group" id="${id}"><div class="research-heading"><h3>${title}</h3></div>${numbers.map(n => renderPaper(byNumber(n))).join('\n')}</div>`;
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'Person', '@id': absolute('#robert-kovacs'), name: person.name, honorificPrefix: person.honorific, alternateName: 'Róbert Kovács', description: researchStatementText, ...(siteUrl ? { url: siteUrl } : {}), image: absolute(person.portrait.local), email: 'mailto:' + person.email, jobTitle: person.role, worksFor: { '@type': 'CollegeOrUniversity', name: person.affiliation, url: 'https://www.fu-berlin.de/' }, alumniOf: { '@type': 'CollegeOrUniversity', name: 'Hasso Plattner Institute' }, knowsAbout: ['Human-computer interaction', 'Robotics', 'Personal fabrication', 'Haptics'], sameAs: person.profiles.filter(p => p.label !== 'CV').map(p => p.url) },
-    { '@type': 'ProfilePage', '@id': absolute('#website'), ...(siteUrl ? { url: siteUrl } : {}), name: 'Robert Kovacs — HCI, Robotics, Fabrication & Haptics', inLanguage: 'en', mainEntity: { '@id': absolute('#robert-kovacs') }, hasPart: data.publications.map(p => ({ '@id': absolute('#' + p.id) })) },
-    ...data.publications.map(p => ({ '@type': 'ScholarlyArticle', '@id': absolute('#' + p.id), headline: p.title, name: p.title, datePublished: String(p.year), author: p.authors.split(/,\s*(?:and\s+)?/).map(name => ({ '@type': 'Person', name: name.replace(/^and /, '').trim() })), abstract: p.description, url: p.publication || p.project, isPartOf: { '@type': 'CreativeWork', name: p.venue }, ...(p.publication?.includes('/doi/') ? { identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: p.publication.split('/doi/')[1] } } : {}), ...(p.award ? { award: p.award } : {}) })),
+    { '@type': 'ProfilePage', '@id': absolute('#website'), ...(siteUrl ? { url: siteUrl } : {}), name: 'Robert Kovacs — HCI, Robotics, Fabrication & Haptics', inLanguage: 'en', mainEntity: { '@id': absolute('#robert-kovacs') }, hasPart: publications.map(p => ({ '@id': absolute('#' + p.id) })) },
+    ...publications.map(p => ({ '@type': 'ScholarlyArticle', '@id': absolute('#' + p.id), headline: p.title, name: p.title, datePublished: String(p.year), author: p.authors.split(/,\s*(?:and\s+)?/).map(name => ({ '@type': 'Person', name: name.replace(/^and /, '').trim() })), abstract: p.description, url: p.publication || p.project, isPartOf: { '@type': 'CreativeWork', name: p.venue }, ...(p.publication?.includes('/doi/') ? { identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: p.publication.split('/doi/')[1] } } : {}), ...(p.award ? { award: p.award } : {}) })),
     { '@type': 'Thesis', name: data.thesis.title, author: { '@id': absolute('#robert-kovacs') }, url: data.thesis.doi, encoding: { '@type': 'MediaObject', contentUrl: absolute(thesis), encodingFormat: 'application/pdf' } }
   ]
 };
@@ -104,7 +115,7 @@ const html = `<!doctype html>
     <div><p class="fact-label">PhD</p><p class="fact-text">Hasso Plattner Institute, Human Computer Interaction Lab.<br>Advised by ${link('https://patrickbaudisch.com/', 'Patrick Baudisch')}.</p></div>
     <div><p class="fact-label">Industry experience</p><p class="fact-text">Microsoft Research (intern), Interactive-Scape GmbH,<br>nFrontier GmbH.</p></div>
   </div>
-  <nav class="section-nav" aria-label="On this page">${[['#research-statement', 'Research statement'], ['#news', 'News'], ['#research', 'Research'], ['#robotics', 'Robotics R&D'], ['#thesis', 'PhD thesis'], ['#art', 'Art projects']].map(([href, label]) => link(href, label)).join('\n')}</nav>
+  <nav class="section-nav" aria-label="On this page">${[['#research-statement', 'Research statement'], ['#research', 'Large scale fabrication'], ['#other-papers', 'Other papers'], ['#robotics', 'Robotics R&D'], ['#art', 'Art projects']].map(([href, label]) => link(href, label)).join('\n')}</nav>
   <section id="research-statement" aria-labelledby="research-statement-title">
     <h2 id="research-statement-title">${escape(data.researchStatement.title.toLowerCase())}</h2>
     <div class="statement-layout">
@@ -112,30 +123,14 @@ const html = `<!doctype html>
       <div class="statement-copy">${data.researchStatement.paragraphs.map(p => `<p>${statementParagraph(p)}</p>`).join('\n')}</div>
     </div>
   </section>
-  <section id="news" aria-labelledby="news-title">
-    <h2 id="news-title">news</h2>
-    <div class="news-layout">
-      <div class="news-images"><a href="#airforce" aria-label="Read about AirForce">${img(data.news.image, 'AirForce demonstration at UIST 2026')}</a><a href="${data.news.certificate.local}" aria-label="View the UIST 2026 Best Demo Award certificate">${img(data.news.certificate, 'UIST 2026 Best Demo Award certificate for AirForce')}</a></div>
-      <div><p class="date"><time datetime="${data.news.date}">6 November 2026</time></p><h3 class="news-title">${escape(data.news.title)}</h3><p class="news-description">${link('#airforce', data.news.description)}</p><p class="news-venue">${escape(data.news.venue)}</p></div>
-    </div>
-  </section>
   <section id="research" aria-labelledby="research-title">
-    <h2 id="research-title">research &amp; publications</h2>
-    <p class="section-intro">Human-computer interaction, robotics, fabrication, and haptics.</p>
-    ${group('recent-work', 'Recent papers', [24, 23])}
-    ${group('inflatables', 'Inflatables', [22, 20])}
-    <div class="research-group" id="robotics"><div class="research-heading"><h3>Robotics R&amp;D</h3></div>${renderPaper(data.projects[0])}</div>
-    <div class="research-group" id="human-scale"><div class="research-heading"><h3>Human-scale personal fabrication</h3></div>
-      <aside class="thesis" id="thesis" aria-labelledby="thesis-title"><p class="fact-label">PhD thesis</p><h3 id="thesis-title">${escape(data.thesis.title)}</h3><p>Four full papers. Advised by ${link('https://patrickbaudisch.com/', data.thesis.advisor)} at the ${link('https://hpi.de/baudisch/', 'Hasso Plattner Institute, Human Computer Interaction Lab')}.</p><nav class="paper-links" aria-label="Thesis resources">${link(thesis, 'Thesis (PDF)')}${link(data.thesis.doi, 'DOI: 10.25932/publishup-55539')}</nav></aside>
-      ${[19, 18, 17, 16].map(n => renderPaper(byNumber(n))).join('\n')}
-    </div>
-    ${group('microsoft-research', 'Internship at Microsoft Research', [15, 14])}
-    ${group('metamaterials', 'Metamaterial mechanisms', [13, 12, 11])}
-    ${group('laser-cutting', 'Laser cutting &amp; fabrication', [10, 9, 8, 7, 6])}
-    ${group('accessible-haptics', 'Haptic interfaces for blind users', [5, 4])}
-    ${group('virtual-reality', 'Haptic feedback in virtual reality', [3, 2])}
-    ${group('cyber-security', 'Cyber security', [1])}
+    <h2 id="research-title">Large scale fabrication</h2>
+    ${largeScalePapers.slice(0, 2).map(paper => renderPaper(paper)).join('\n')}
+    <aside class="thesis" id="thesis" aria-labelledby="thesis-title"><p class="fact-label">PhD thesis</p><h3 id="thesis-title">${escape(data.thesis.title)}</h3><p>Four full papers. Advised by ${link('https://patrickbaudisch.com/', data.thesis.advisor)} at the ${link('https://hpi.de/baudisch/', 'Hasso Plattner Institute, Human Computer Interaction Lab')}.</p><nav class="paper-links" aria-label="Thesis resources">${link(thesis, 'Thesis (PDF)')}${link(data.thesis.doi, 'DOI: 10.25932/publishup-55539')}</nav></aside>
+    ${largeScalePapers.slice(2).map(paper => renderPaper(paper)).join('\n')}
   </section>
+  <section id="other-papers" aria-labelledby="other-papers-title"><h2 id="other-papers-title">Other fullpapers at ACM CHI and ACM UIST</h2>${otherPapers.map(paper => renderPaper(paper)).join('\n')}</section>
+  <section id="robotics" aria-labelledby="robotics-title"><h2 id="robotics-title">Robotics R&amp;D</h2>${renderPaper(data.projects[0], true)}</section>
   <section id="art" aria-labelledby="art-title"><h2 id="art-title">art projects</h2>${data.projects.slice(1).map(p => renderPaper(p, true)).join('\n')}</section>
 </main>
 <footer class="site-footer"><div class="footer-inner"><p>© 2026 Robert Kovacs</p><nav class="footer-links" aria-label="Footer">${link('mailto:' + person.email, 'Contact')}${link('llms.txt', 'Text overview')}${link('#top', 'Back to top')}</nav></div></footer>
@@ -143,9 +138,23 @@ const html = `<!doctype html>
 </html>
 `.replace(/[\t ]+$/gm, '');
 
-const overview = `# Robert Kovacs\n\n> ${person.honorific} Robert Kovacs is a postdoctoral researcher at Freie Universität Berlin working in HCI, robotics, personal fabrication, and haptics.\n\n## Contact and background\n\n- Email: ${person.email}\n- Affiliation: ${person.affiliationUrl}\n- PhD: Hasso Plattner Institute, Human Computer Interaction Lab; advised by Patrick Baudisch.\n- Industry experience: Microsoft Research intern, Interactive-Scape GmbH, nFrontier GmbH.\n${person.profiles.map(p => '- [' + p.label + '](' + (p.label === 'CV' ? absolute(cv) : p.url) + ')').join('\n')}\n\n## Research statement\n\n${researchStatementText}\n\n## Resources\n\n- [Complete homepage content](${absolute('llms-full.txt')}): Full project descriptions, authors, venues, awards, and links.\n- [Publications JSON](${absolute('publications.json')}): Structured publication metadata.\n- [Thesis](${absolute(thesis)}): Human-Scale Personal Fabrication. DOI: ${data.thesis.doi}\n\n## Research topics\n\n- Inflatables: AirForce and AirTied.\n- Human-scale personal fabrication: Trusscillator, TrussFormer, TrussFab, and Protopiper.\n- Haptics and accessible virtual reality: PIVOT, Virtual Reality Without Vision, DualPanto, Linespace, Level-Ups, and TurkDeck.\n- Metamaterials, laser cutting, interactive fabrication, and cyber security.\n- Robotics R&D: LEROSH.\n- Art: ad infinitum and pendulum tuning.\n\nContent imported from the public homepage at ${data.source} on ${data.imported}. Only the main page was imported. This is a single-page site; project resources link to external HPI, Microsoft, publisher, and artist pages. Original publication numbers are preserved in publications.json, including the source's numbering gap.\n`;
-const fullText = overview + '\n## News\n\n' + data.news.date + ' — ' + data.news.title + '\n' + data.news.description + '\n' + data.news.venue + '\n\n## Publications\n\n' + data.publications.map(p => `### ${p.title}\n\n${p.authors}\n${p.venue}\n\n${p.description}\n${p.award ? '\nAward: ' + p.award + '\n' : ''}\n${p.project ? 'Project: ' + p.project + '\n' : ''}${p.publication ? 'Publication: ' + p.publication + '\n' : ''}${p.video ? 'Video: ' + p.video + '\n' : ''}${(p.patents || []).map(t => t.label + ': ' + t.url).join('\n')}`).join('\n') + '\n## Other projects\n\n' + data.projects.map(p => `### ${p.title}\n\n${p.venue}\n${p.authors}\n\n${p.description}\n\n${p.project ? 'Project: ' + p.project + '\n' : ''}${p.video ? 'Video: ' + p.video + '\n' : ''}`).join('\n');
-const publicationData = { name: person.name, source: data.source, imported: data.imported, publications: data.publications };
+const overview = `# Robert Kovacs\n\n> ${person.honorific} Robert Kovacs is a postdoctoral researcher at Freie Universität Berlin working in HCI, robotics, personal fabrication, and haptics.\n\n## Contact and background\n\n- Email: ${person.email}\n- Affiliation: ${person.affiliationUrl}\n- PhD: Hasso Plattner Institute, Human Computer Interaction Lab; advised by Patrick Baudisch.\n- Industry experience: Microsoft Research intern, Interactive-Scape GmbH, nFrontier GmbH.\n${person.profiles.map(p => '- [' + p.label + '](' + (p.label === 'CV' ? absolute(cv) : p.url) + ')').join('\n')}\n\n## Research statement\n\n${researchStatementText}\n\n## Resources\n\n- [Complete homepage content](${absolute('llms-full.txt')}): Full project descriptions, authors, venues, awards, and links.\n- [Publications JSON](${absolute('publications.json')}): Structured publication metadata.\n- [Thesis](${absolute(thesis)}): Human-Scale Personal Fabrication. DOI: ${data.thesis.doi}\n\n## Research topics\n\n- Inflatables: AirForce and AirTied.\n- Human-scale personal fabrication: Trusscillator, TrussFormer, TrussFab, and Protopiper.\n- Haptics and accessible virtual reality: PIVOT, Virtual Reality Without Vision, DualPanto, Linespace, Level-Ups, and TurkDeck.\n- Metamaterials, laser cutting, interactive fabrication, and cyber security.\n- Robotics R&D: LEROSH.\n- Art: ad infinitum and pendulum tuning.\n\nContent imported from the public homepage at ${data.source} on ${data.imported}. Only the main page was imported. This is a single-page site; project resources link to external HPI, Microsoft, publisher, and artist pages. Paper numbers descend from ${publications.length} to 1 in page order. Original source numbers are retained as sourceNumber in publications.json.\n`;
+const paperText = paper => [
+  '### ' + (Number.isInteger(paper.number) ? '[' + paper.number + '] ' : '') + paper.title,
+  '', paper.authors, paper.venue, '', paper.description,
+  paper.award ? '\nAward: ' + paper.award : '',
+  paper.project ? 'Project: ' + paper.project : '',
+  paper.publication ? 'Publication: ' + paper.publication : '',
+  paper.video ? 'Video: ' + paper.video : '',
+  ...(paper.patents || []).map(p => p.label + ': ' + p.url), ''
+].join('\n');
+const fullText = overview
+  + '\n## Large scale fabrication\n\n' + largeScalePapers.map(paperText).join('\n')
+  + '\n## Other fullpapers at ACM CHI and ACM UIST\n\n' + otherPapers.map(paperText).join('\n')
+  + '\n## Robotics R&D\n\n' + paperText(data.projects[0])
+  + '\n## Art projects\n\n' + data.projects.slice(1).map(paperText).join('\n');
+const publicationData = { name: person.name, source: data.source, imported: data.imported, publications };
+
 const files = { 'index.html': html, 'llms.txt': overview, 'llms-full.txt': fullText.trimEnd() + '\n', 'publications.json': JSON.stringify(publicationData, null, 2) + '\n', 'robots.txt': 'User-agent: *\nAllow: /\n' + (siteUrl ? '\nSitemap: ' + absolute('sitemap.xml') + '\n' : '') };
 if (siteUrl) files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${escape(siteUrl)}</loc></url></urlset>\n`;
 // Clear only this generator's named output when switching back to an unconfigured URL.

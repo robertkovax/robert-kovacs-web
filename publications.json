@@ -4,61 +4,14 @@
   "imported": "2026-12-06",
   "publications": [
     {
-      "id": "5dof-laser-cutting",
-      "number": 24,
-      "title": "The Future of 5DOF Laser Cutting Is Personal",
-      "venue": "ACM UIST ’26 (full paper)",
-      "year": 2026,
-      "authors": "Antonius Naumann, Chiao Fang, Lukas Rambold, Martin Taraz, Tom Haas, Jonas Baron, Katharina Posegga, Edgar Bennemann, Corvin Kögler, Leonard Hinrich del Federico, Julian Arnold, Gustav Ahlgrimm, Shohei Katakura, Muhammad Abdullah, Robert Kovacs, Patrick Baudisch",
-      "description": "There has been a recent advent of diode-based laser cutters and a significant uptake among makers. In this paper, we reason that this new technology will also lower the bar for making laser cutters capable of tilting their heads, creating the opportunity to bring 5DOF laser cutting to makers. We anticipate this evolution and present a prototype of a diode-based 5DOF laser cutter built on technology available to makers today. Using this prototype, we explore how to embed 5DOF cutting into makers’ existing software ecosystem to ease adoption. We tackle this by starting from a popular toolchain and then, step-by-step, extending every program, file format, and workflow to 5DOF: We present a 5DOF variant of SVG, we extend Adobe Illustrator with a plugin, and we present a converter for 3D models. We then use our prototype and toolchain to explore what future makers might fabricate using such machines, including hidden joints that provide models with a clean look, load-bearing joints that take 5.8x times higher loads, and cut-in-place mechanisms.",
-      "award": "Best Demo Honorable Mention Award",
-      "project": "https://hpi.de/baudisch/projects/the-future-of-5dof-laser-cutting-is-personal.html",
-      "publication": "https://dl.acm.org/doi/10.1145/3830398.3830674",
-      "patents": [],
-      "image": {
-        "url": "https://patrickbaudisch.com/projects/5dof/teaser.jpg",
-        "width": 1200,
-        "height": 675,
-        "local": "assets/images/5dof-laser-cutting.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/32b479b0e29863c581defea41b6958952be4d6ac7d1e9d809bf41759cc54dea8/5dof.png",
-        "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/5dof-laser-cutting-640.jpg",
-        "smallWidth": 640
-      },
-      "projectSource": "https://patrickbaudisch.com/"
-    },
-    {
-      "id": "packer",
-      "number": 23,
-      "title": "PÅCKER: Making Large Laser-Cut Objects Easy-to-Store and Transport",
-      "venue": "ACM UIST ’26(full paper)",
-      "year": 2026,
-      "authors": "Shohei Katakura, Chiao Fang, Lukas Rambold, Martin Taraz, Lino Hellige, Robert Kovacs, Muhammad Abdullah, Patrick Baudisch",
-      "description": "PÅCKER is a software tool that makes large, laser-cut 3D objects efficient to pack and ship. Inspired by modern flat-pack furniture, PÅCKER achieves this by decomposing 3D models into multiple 3D components. Components are pre-assembled at the vendor’s site, shipped efficiently (since components tend to be convex, they pack well), and post-assembled IKEA-style at the receiver’s site. PÅCKER users decompose models using our custom split tool, which requires them to specify only where to split the model; the tool then automatically selects the most suitable split plane and connector type.",
-      "award": "",
-      "project": "https://hpi.de/baudisch/projects/packer.html",
-      "patents": [],
-      "image": {
-        "url": "https://patrickbaudisch.com/projects/packer/teaser.jpg",
-        "width": 1200,
-        "height": 676,
-        "local": "assets/images/packer.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/386b718f850bc07c6c76c35c976f27bbb6a90d921b0d737b1639ae81f576a19e/packer3.png",
-        "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/packer-640.jpg",
-        "smallWidth": 640
-      },
-      "projectSource": "https://patrickbaudisch.com/"
-    },
-    {
       "id": "airforce",
-      "number": 22,
+      "number": 23,
       "title": "AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube",
       "venue": "ACM CHI ’26 (full paper)",
       "year": 2026,
       "authors": "Lukas Rambold, Robert Kovacs, Min Deng, Antonius Naumann, Konrad Gerlach, Horatio Montero Hamkins, Helena Lendowski, Chiao Fang, Shohei Katakura, Conrad Lempert, Muhammad Abdullah, Patrick Baudisch",
       "description": "AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100% material reuse. The system introduces three integrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output.",
-      "award": "Best Demo Award (@UIST ‘26)",
+      "award": "Best Demo Award at UIST ’26 (Detroit, MI, US)",
       "project": "https://hpi.de/baudisch/projects/airforce.html",
       "publication": "https://dl.acm.org/doi/10.1145/3772318.3791706",
       "video": "https://youtu.be/NCLVuk_jzOQ",
@@ -73,11 +26,12 @@
         "smallLocal": "assets/images/airforce-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 22
     },
     {
       "id": "airtied",
-      "number": 20,
+      "number": 22,
       "title": "AirTied: Automatic Personal Fabrication of Truss Structures",
       "venue": "ACM UIST ’23 (full paper)",
       "year": 2023,
@@ -98,11 +52,12 @@
         "smallLocal": "assets/images/airtied-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 20
     },
     {
       "id": "trusscillator",
-      "number": 19,
+      "number": 21,
       "title": "Trusscillator: a System for Fabricating Human-Scale Human-Powered Oscillating Devices",
       "venue": "ACM UIST ’21 (full paper)",
       "year": 2021,
@@ -123,11 +78,12 @@
         "smallLocal": "assets/images/trusscillator-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 19
     },
     {
       "id": "trussformer",
-      "number": 18,
+      "number": 20,
       "title": "TrussFormer: 3D Printing Large Kinetic Structures",
       "venue": "ACM UIST ’18 (full paper)",
       "year": 2018,
@@ -148,11 +104,12 @@
         "smallLocal": "assets/images/trussformer-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 18
     },
     {
       "id": "trussfab",
-      "number": 17,
+      "number": 19,
       "title": "TrussFab: Fabricating Sturdy Large-Scale Structures on Desktop 3D Printers",
       "venue": "ACM CHI ’17 (full paper)",
       "year": 2017,
@@ -173,11 +130,12 @@
         "smallLocal": "assets/images/trussfab-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 17
     },
     {
       "id": "protopiper",
-      "number": 16,
+      "number": 18,
       "title": "Protopiper: Physically Sketching Room-Sized Objects at Actual Scale",
       "venue": "ACM UIST ‘15 (full paper)",
       "year": 2015,
@@ -198,11 +156,113 @@
         "smallLocal": "assets/images/protopiper-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 16
+    },
+    {
+      "id": "5dof-laser-cutting",
+      "number": 17,
+      "title": "The Future of 5DOF Laser Cutting Is Personal",
+      "venue": "ACM UIST ’26 (full paper)",
+      "year": 2026,
+      "authors": "Antonius Naumann, Chiao Fang, Lukas Rambold, Martin Taraz, Tom Haas, Jonas Baron, Katharina Posegga, Edgar Bennemann, Corvin Kögler, Leonard Hinrich del Federico, Julian Arnold, Gustav Ahlgrimm, Shohei Katakura, Muhammad Abdullah, Robert Kovacs, Patrick Baudisch",
+      "description": "There has been a recent advent of diode-based laser cutters and a significant uptake among makers. In this paper, we reason that this new technology will also lower the bar for making laser cutters capable of tilting their heads, creating the opportunity to bring 5DOF laser cutting to makers. We anticipate this evolution and present a prototype of a diode-based 5DOF laser cutter built on technology available to makers today. Using this prototype, we explore how to embed 5DOF cutting into makers’ existing software ecosystem to ease adoption. We tackle this by starting from a popular toolchain and then, step-by-step, extending every program, file format, and workflow to 5DOF: We present a 5DOF variant of SVG, we extend Adobe Illustrator with a plugin, and we present a converter for 3D models. We then use our prototype and toolchain to explore what future makers might fabricate using such machines, including hidden joints that provide models with a clean look, load-bearing joints that take 5.8x times higher loads, and cut-in-place mechanisms.",
+      "award": "Best Demo Honorable Mention Award",
+      "project": "https://hpi.de/baudisch/projects/the-future-of-5dof-laser-cutting-is-personal.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3830398.3830674",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/5dof/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/5dof-laser-cutting.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/32b479b0e29863c581defea41b6958952be4d6ac7d1e9d809bf41759cc54dea8/5dof.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/5dof-laser-cutting-640.jpg",
+        "smallWidth": 640
+      },
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 24
+    },
+    {
+      "id": "packer",
+      "number": 16,
+      "title": "PÅCKER: Making Large Laser-Cut Objects Easy-to-Store and Transport",
+      "venue": "ACM UIST ’26(full paper)",
+      "year": 2026,
+      "authors": "Shohei Katakura, Chiao Fang, Lukas Rambold, Martin Taraz, Lino Hellige, Robert Kovacs, Muhammad Abdullah, Patrick Baudisch",
+      "description": "PÅCKER is a software tool that makes large, laser-cut 3D objects efficient to pack and ship. Inspired by modern flat-pack furniture, PÅCKER achieves this by decomposing 3D models into multiple 3D components. Components are pre-assembled at the vendor’s site, shipped efficiently (since components tend to be convex, they pack well), and post-assembled IKEA-style at the receiver’s site. PÅCKER users decompose models using our custom split tool, which requires them to specify only where to split the model; the tool then automatically selects the most suitable split plane and connector type.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/packer.html",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/packer/teaser.jpg",
+        "width": 1200,
+        "height": 676,
+        "local": "assets/images/packer.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/386b718f850bc07c6c76c35c976f27bbb6a90d921b0d737b1639ae81f576a19e/packer3.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/packer-640.jpg",
+        "smallWidth": 640
+      },
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 23
+    },
+    {
+      "id": "kerfmeter",
+      "number": 15,
+      "title": "Kerfmeter: Automatic Kerf Calibration for Laser Cutting",
+      "venue": "ACM CHI ‘23 (full paper)",
+      "year": 2023,
+      "authors": "Shohei Katakura, Martin Taraz, Muhammad Abdullah, Paul Methfessel, Lukas Rambold, Robert Kovacs, and Patrick Baudisch",
+      "description": "Kerfmeter is a hardware + software device that automatically determines how much material the laser cutter burns off, also known as kerf. Its knowledge about kerf allows Kerfmeter to make the joints of laser cut 3D models fit together with just the right tension, i.e., loose enough to allow for comfortable assembly, yet tight enough to hold parts together without glue—all this without user interaction.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/kerfmeter.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3544548.3580914",
+      "video": "https://www.youtube.com/watch?v=OzHA5NxhfuA",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/kerfmeter/teaser.jpg",
+        "width": 1200,
+        "height": 676,
+        "local": "assets/images/kerfmeter.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/bcace5031104dfcd3073331683e2736aa317f960033a88daf1854fb4f089f93c/kerfmeter1.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/kerfmeter-640.jpg",
+        "smallWidth": 640
+      },
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 10
+    },
+    {
+      "id": "fastforce",
+      "number": 14,
+      "title": "Fastforce: Real-Time Reinforcement of Laser-Cut Structures",
+      "venue": "ACM CHI ‘21 (full paper)",
+      "year": 2021,
+      "authors": "Muhammad Abdullah, Martin Taraz, Yannis Kommana, Shohei Katakura, Robert Kovacs, Jotaro Shigeyama, Thijs Roumen, and Patrick Baudisch",
+      "description": "fastForce is a software tool that detects structural flaws in laser cut 3D models and fixes them by introducing additional plates into the model. It fixes structural issues in real-time, while users stay focused on editing their models and without ever becoming aware of any structural issues.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/fastforce.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3411764.3445466",
+      "video": "https://www.youtube.com/watch?v=oMBZPJQuwBQ",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/fastforce/teaser.jpg",
+        "width": 1028,
+        "height": 579,
+        "local": "assets/images/fastforce.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/8b44be6558eda2a5a9ddfa5a577d0fd659235617016e15f4680c9fa2c6cd87f3/youtube_thumb.png",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/fastforce-640.jpg",
+        "smallWidth": 640
+      },
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 9
     },
     {
       "id": "pivot",
-      "number": 15,
+      "number": 13,
       "title": "Haptic PIVOT: On-Demand Handhelds in VR",
       "venue": "ACM UIST ’20 (full paper)",
       "year": 2020,
@@ -225,11 +285,12 @@
         "local": "assets/images/pivot.jpg",
         "smallLocal": "assets/images/pivot-640.jpg",
         "smallWidth": 480
-      }
+      },
+      "sourceNumber": 15
     },
     {
       "id": "vr-without-vision",
-      "number": 14,
+      "number": 12,
       "title": "Virtual Reality Without Vision: A Haptic and Auditory White Cane to Navigate Complex Virtual Worlds",
       "venue": "ACM CHI ‘20 (full paper)",
       "year": 2020,
@@ -246,133 +307,12 @@
         "local": "assets/images/vr-without-vision.jpg",
         "smallLocal": "assets/images/vr-without-vision-640.jpg",
         "smallWidth": 640
-      }
-    },
-    {
-      "id": "metamaterial-textures",
-      "number": 13,
-      "title": "Metamaterial Textures",
-      "venue": "ACM CHI ‘18 (full paper)",
-      "year": 2018,
-      "authors": "Alexandra Ion, Robert Kovacs, Oliver S. Schneider, Pedro Lopes, and Patrick Baudisch",
-      "description": "Metamaterial textures are 3D printed surface geometries that can perform a controlled transition between two or more textures. Metamaterial textures are integrated into 3D printed objects and allow designing how the object interacts with the environment and the user’s tactile sense.",
-      "award": "",
-      "project": "https://hpi.de/baudisch/projects/metamaterial-textures.html",
-      "publication": "https://dl.acm.org/doi/10.1145/3173574.3173910",
-      "patents": [],
-      "image": {
-        "url": "https://patrickbaudisch.com/projects/metamaterialtextures/teaser.jpg",
-        "width": 1200,
-        "height": 675,
-        "local": "assets/images/metamaterial-textures.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/fc2d823261e8c704995b04b7cbc42621d2ad4b61e2e8ba2f688d30bd1e67f75a/texture.png",
-        "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/metamaterial-textures-640.jpg",
-        "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
-    },
-    {
-      "id": "digital-mechanical-metamaterials",
-      "number": 12,
-      "title": "Digital Mechanical Metamaterials",
-      "venue": "ACM CHI ‘17 (full paper)",
-      "year": 2017,
-      "authors": "Alexandra Ion, Ludwig Wall, Robert Kovacs, and Patrick Baudisch",
-      "description": "In this paper, we explore how to embody mechanical computation into 3D printed objects, i.e., without electronic sensors, actuators, or controllers typically used for this purpose.",
-      "award": "",
-      "project": "https://hpi.de/baudisch/projects/digital-mechanical-metamaterials.html",
-      "publication": "https://dl.acm.org/doi/10.1145/3025453.3025624",
-      "patents": [],
-      "image": {
-        "url": "https://patrickbaudisch.com/projects/digitalmetamaterials/teaser.jpg",
-        "width": 1200,
-        "height": 675,
-        "local": "assets/images/digital-mechanical-metamaterials.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/1eda626b0b45e82312e2e9bc5802353f532e7f6781a28971eec2410660ceaa12/digital.JPG",
-        "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/digital-mechanical-metamaterials-640.jpg",
-        "smallWidth": 640
-      },
-      "projectSource": "https://patrickbaudisch.com/"
-    },
-    {
-      "id": "metamaterial-mechanisms",
-      "number": 11,
-      "title": "Metamaterial Mechanisms",
-      "venue": "ACM UIST ‘16 (full paper)",
-      "year": 2016,
-      "authors": "Alexandra Ion, Johannes Frohnhofen, Ludwig Wall, Robert Kovacs, Mirela Alistar, Jack Lindsay, Pedro Lopes, Hsiang-Ting Chen, and Patrick Baudisch",
-      "description": "So far, metamaterials were understood as materials—we want to think of them as machines. We demonstrate metamaterial objects that perform a mechanical function.",
-      "award": "Best Paper Honorable Mention",
-      "project": "https://hpi.de/baudisch/projects/metamaterial-mechanisms.html",
-      "publication": "https://dl.acm.org/doi/10.1145/2984511.2984540",
-      "patents": [],
-      "image": {
-        "url": "https://patrickbaudisch.com/projects/metamaterialmechanisms/teaser.jpg",
-        "width": 1200,
-        "height": 675,
-        "local": "assets/images/metamaterial-mechanisms.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/a56b2e64d88d0b23ea441374f3f1f4518ef9c094e72906cc8ac6dcfd95e95595/mechanism.jpg",
-        "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/metamaterial-mechanisms-640.jpg",
-        "smallWidth": 640
-      },
-      "projectSource": "https://patrickbaudisch.com/"
-    },
-    {
-      "id": "kerfmeter",
-      "number": 10,
-      "title": "Kerfmeter: Automatic Kerf Calibration for Laser Cutting",
-      "venue": "ACM CHI ‘23 (full paper)",
-      "year": 2023,
-      "authors": "Shohei Katakura, Martin Taraz, Muhammad Abdullah, Paul Methfessel, Lukas Rambold, Robert Kovacs, and Patrick Baudisch",
-      "description": "Kerfmeter is a hardware + software device that automatically determines how much material the laser cutter burns off, also known as kerf. Its knowledge about kerf allows Kerfmeter to make the joints of laser cut 3D models fit together with just the right tension, i.e., loose enough to allow for comfortable assembly, yet tight enough to hold parts together without glue—all this without user interaction.",
-      "award": "",
-      "project": "https://hpi.de/baudisch/projects/kerfmeter.html",
-      "publication": "https://dl.acm.org/doi/10.1145/3544548.3580914",
-      "video": "https://www.youtube.com/watch?v=OzHA5NxhfuA",
-      "patents": [],
-      "image": {
-        "url": "https://patrickbaudisch.com/projects/kerfmeter/teaser.jpg",
-        "width": 1200,
-        "height": 676,
-        "local": "assets/images/kerfmeter.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/bcace5031104dfcd3073331683e2736aa317f960033a88daf1854fb4f089f93c/kerfmeter1.png",
-        "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/kerfmeter-640.jpg",
-        "smallWidth": 640
-      },
-      "projectSource": "https://patrickbaudisch.com/"
-    },
-    {
-      "id": "fastforce",
-      "number": 9,
-      "title": "Fastforce: Real-Time Reinforcement of Laser-Cut Structures",
-      "venue": "ACM CHI ‘21 (full paper)",
-      "year": 2021,
-      "authors": "Muhammad Abdullah, Martin Taraz, Yannis Kommana, Shohei Katakura, Robert Kovacs, Jotaro Shigeyama, Thijs Roumen, and Patrick Baudisch",
-      "description": "fastForce is a software tool that detects structural flaws in laser cut 3D models and fixes them by introducing additional plates into the model. It fixes structural issues in real-time, while users stay focused on editing their models and without ever becoming aware of any structural issues.",
-      "award": "",
-      "project": "https://hpi.de/baudisch/projects/fastforce.html",
-      "publication": "https://dl.acm.org/doi/10.1145/3411764.3445466",
-      "video": "https://www.youtube.com/watch?v=oMBZPJQuwBQ",
-      "patents": [],
-      "image": {
-        "url": "https://patrickbaudisch.com/projects/fastforce/teaser.jpg",
-        "width": 1028,
-        "height": 579,
-        "local": "assets/images/fastforce.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/8b44be6558eda2a5a9ddfa5a577d0fd659235617016e15f4680c9fa2c6cd87f3/youtube_thumb.png",
-        "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/fastforce-640.jpg",
-        "smallWidth": 640
-      },
-      "projectSource": "https://patrickbaudisch.com/"
+      "sourceNumber": 14
     },
     {
       "id": "kyub",
-      "number": 8,
+      "number": 11,
       "title": "Kyub: a 3D Editor for Modeling Laser-Cut Objects",
       "venue": "ACM CHI ‘19 (full paper)",
       "year": 2019,
@@ -392,11 +332,12 @@
         "smallLocal": "assets/images/kyub-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 8
     },
     {
       "id": "formfab",
-      "number": 7,
+      "number": 10,
       "title": "FormFab: Continuous Interactive Fabrication",
       "venue": "ACM TEI ‘19 (full paper)",
       "year": 2019,
@@ -413,35 +354,37 @@
         "local": "assets/images/formfab.jpg",
         "smallLocal": "assets/images/formfab-640.jpg",
         "smallWidth": 640
-      }
+      },
+      "sourceNumber": 7
     },
     {
-      "id": "patching",
-      "number": 6,
-      "title": "Patching Physical Objects",
-      "venue": "ACM UIST ‘15 (full paper)",
-      "year": 2015,
-      "authors": "Alexander Teibrich, Stefanie Mueller, François Guimbretière, Robert Kovacs, Stefan Neubert, and Patrick Baudisch",
-      "description": "Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.",
+      "id": "metamaterial-textures",
+      "number": 9,
+      "title": "Metamaterial Textures",
+      "venue": "ACM CHI ‘18 (full paper)",
+      "year": 2018,
+      "authors": "Alexandra Ion, Robert Kovacs, Oliver S. Schneider, Pedro Lopes, and Patrick Baudisch",
+      "description": "Metamaterial textures are 3D printed surface geometries that can perform a controlled transition between two or more textures. Metamaterial textures are integrated into 3D printed objects and allow designing how the object interacts with the environment and the user’s tactile sense.",
       "award": "",
-      "project": "https://hpi.de/baudisch/projects/patching-physical-objects.html",
-      "publication": "https://dl.acm.org/doi/10.1145/2807442.2807467",
+      "project": "https://hpi.de/baudisch/projects/metamaterial-textures.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3173574.3173910",
       "patents": [],
       "image": {
-        "url": "https://patrickbaudisch.com/projects/patching/teaser.jpg",
+        "url": "https://patrickbaudisch.com/projects/metamaterialtextures/teaser.jpg",
         "width": 1200,
         "height": 675,
-        "local": "assets/images/patching.jpg",
-        "originalUrl": "https://freight.cargo.site/t/original/i/cfd90eb1c25d2d69bf16af501d20e344e970ec79d4ce48d4720d0118a7def16a/patching.PNG",
+        "local": "assets/images/metamaterial-textures.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/fc2d823261e8c704995b04b7cbc42621d2ad4b61e2e8ba2f688d30bd1e67f75a/texture.png",
         "sourcePage": "https://patrickbaudisch.com/",
-        "smallLocal": "assets/images/patching-640.jpg",
+        "smallLocal": "assets/images/metamaterial-textures-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 13
     },
     {
       "id": "dualpanto",
-      "number": 5,
+      "number": 8,
       "title": "DualPanto: a Haptic Device That Enables Blind Users to Continuously Interact with Virtual Worlds",
       "venue": "ACM UIST ‘18 (full paper)",
       "year": 2018,
@@ -466,11 +409,62 @@
         "smallLocal": "assets/images/dualpanto-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 5
+    },
+    {
+      "id": "digital-mechanical-metamaterials",
+      "number": 7,
+      "title": "Digital Mechanical Metamaterials",
+      "venue": "ACM CHI ‘17 (full paper)",
+      "year": 2017,
+      "authors": "Alexandra Ion, Ludwig Wall, Robert Kovacs, and Patrick Baudisch",
+      "description": "In this paper, we explore how to embody mechanical computation into 3D printed objects, i.e., without electronic sensors, actuators, or controllers typically used for this purpose.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/digital-mechanical-metamaterials.html",
+      "publication": "https://dl.acm.org/doi/10.1145/3025453.3025624",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/digitalmetamaterials/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/digital-mechanical-metamaterials.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/1eda626b0b45e82312e2e9bc5802353f532e7f6781a28971eec2410660ceaa12/digital.JPG",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/digital-mechanical-metamaterials-640.jpg",
+        "smallWidth": 640
+      },
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 12
+    },
+    {
+      "id": "metamaterial-mechanisms",
+      "number": 6,
+      "title": "Metamaterial Mechanisms",
+      "venue": "ACM UIST ‘16 (full paper)",
+      "year": 2016,
+      "authors": "Alexandra Ion, Johannes Frohnhofen, Ludwig Wall, Robert Kovacs, Mirela Alistar, Jack Lindsay, Pedro Lopes, Hsiang-Ting Chen, and Patrick Baudisch",
+      "description": "So far, metamaterials were understood as materials—we want to think of them as machines. We demonstrate metamaterial objects that perform a mechanical function.",
+      "award": "Best Paper Honorable Mention",
+      "project": "https://hpi.de/baudisch/projects/metamaterial-mechanisms.html",
+      "publication": "https://dl.acm.org/doi/10.1145/2984511.2984540",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/metamaterialmechanisms/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/metamaterial-mechanisms.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/a56b2e64d88d0b23ea441374f3f1f4518ef9c094e72906cc8ac6dcfd95e95595/mechanism.jpg",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/metamaterial-mechanisms-640.jpg",
+        "smallWidth": 640
+      },
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 11
     },
     {
       "id": "linespace",
-      "number": 4,
+      "number": 5,
       "title": "Linespace: a Sense Making Platform for the Blind",
       "venue": "ACM CHI ‘16 (full paper)",
       "year": 2016,
@@ -490,14 +484,40 @@
         "smallLocal": "assets/images/linespace-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 4
+    },
+    {
+      "id": "patching",
+      "number": 4,
+      "title": "Patching Physical Objects",
+      "venue": "ACM UIST ‘15 (full paper)",
+      "year": 2015,
+      "authors": "Alexander Teibrich, Stefanie Mueller, François Guimbretière, Robert Kovacs, Stefan Neubert, and Patrick Baudisch",
+      "description": "Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.",
+      "award": "",
+      "project": "https://hpi.de/baudisch/projects/patching-physical-objects.html",
+      "publication": "https://dl.acm.org/doi/10.1145/2807442.2807467",
+      "patents": [],
+      "image": {
+        "url": "https://patrickbaudisch.com/projects/patching/teaser.jpg",
+        "width": 1200,
+        "height": 675,
+        "local": "assets/images/patching.jpg",
+        "originalUrl": "https://freight.cargo.site/t/original/i/cfd90eb1c25d2d69bf16af501d20e344e970ec79d4ce48d4720d0118a7def16a/patching.PNG",
+        "sourcePage": "https://patrickbaudisch.com/",
+        "smallLocal": "assets/images/patching-640.jpg",
+        "smallWidth": 640
+      },
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 6
     },
     {
       "id": "level-ups",
       "number": 3,
       "title": "Level-Ups: Motorized Stilts that Simulate Stair Steps in Virtual Reality",
-      "venue": "ACM CHI ‘16 (note paper)",
-      "year": 2016,
+      "venue": "ACM CHI ‘15 (note paper)",
+      "year": 2015,
       "authors": "Dominik Schmidt, Robert Kovacs, Vikram Mehta, Udayan Umapathi, Sven Köhler, Lung-Pan Cheng, Patrick Baudisch",
       "description": "“Level-Ups” are computer-controlled stilts that allow virtual reality users to experience elevation in real-walking environment.",
       "award": "",
@@ -514,7 +534,8 @@
         "originalUrl": "https://freight.cargo.site/t/original/i/31d0a505c0c6b84af2f3f5c3e6c3f136d5eebac7afa66bf99b37f3e7f9062487/split-view-05.png",
         "sourcePage": "https://patrickbaudisch.com/additional/"
       },
-      "projectSource": "https://patrickbaudisch.com/additional/"
+      "projectSource": "https://patrickbaudisch.com/additional/",
+      "sourceNumber": 3
     },
     {
       "id": "turkdeck",
@@ -538,7 +559,8 @@
         "smallLocal": "assets/images/turkdeck-640.jpg",
         "smallWidth": 640
       },
-      "projectSource": "https://patrickbaudisch.com/"
+      "projectSource": "https://patrickbaudisch.com/",
+      "sourceNumber": 2
     },
     {
       "id": "plc-guard",
@@ -560,7 +582,8 @@
         "local": "assets/images/plc-guard.jpg",
         "smallLocal": "assets/images/plc-guard-640.jpg",
         "smallWidth": 480
-      }
+      },
+      "sourceNumber": 1
     }
   ]
 }
