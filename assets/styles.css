@@ -26,14 +26,12 @@ main, .footer-inner { width: min(1280px, calc(100% - 96px)); margin-inline: auto
 .eyebrow { margin: 0 0 10px; color: var(--muted); font-size: 15px; letter-spacing: .07em; }
 h1 { margin: 0 0 16px; font-size: clamp(42px, 5.4vw, 76px); line-height: 1.05; letter-spacing: -.045em; font-weight: 650; text-transform: lowercase; }
 .topics { margin-bottom: 14px; font-size: clamp(18px, 1.65vw, 22px); color: var(--muted); letter-spacing: -.01em; }
-.role { margin-bottom: 18px; font-size: 18px; line-height: 1.6; }
-.role a { text-decoration-thickness: 1px; }
+.profile-bio { max-width: 65ch; margin: 0 0 16px; font-size: 17px; line-height: 1.65; color: var(--muted); }
+.profile-bio a { color: var(--ink); text-decoration-thickness: 1px; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 5px 20px; align-items: center; font-size: 15px; }
 .profile-links a { min-height: 36px; display: inline-flex; align-items: center; }
 .email { margin: 15px 0 0; font-size: 16px; color: var(--muted); }
-.about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 26px 0 28px; border-top: 1px solid var(--line); }
 .fact-label { font-size: 14px; font-weight: 600; color: var(--muted); margin: 0 0 5px; }
-.fact-text { margin: 0; font-size: 16px; max-width: 60ch; }
 .section-nav { display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; }
 .section-nav a { display: flex; align-items: center; min-height: 32px; text-decoration: none; }
 section { padding: 42px 0; border-bottom: 1px solid var(--line); }
@@ -76,7 +74,6 @@ h2 { font-size: clamp(28px, 3.2vw, 43px); letter-spacing: -.035em; line-height: 
   main, .footer-inner { width: calc(100% - 48px); }
   .profile { gap: 32px; padding-top: 44px; }
   .profile-links { column-gap: 16px; }
-  .about { gap: 28px; }
   .statement-layout { gap: 28px; }
   .paper { gap: 28px; grid-template-columns: 36% minmax(0, 1fr); }
 }
@@ -87,11 +84,10 @@ h2 { font-size: clamp(28px, 3.2vw, 43px); letter-spacing: -.035em; line-height: 
   h1 { font-size: clamp(40px, 11vw, 60px); }
   .eyebrow { margin-bottom: 8px; }
   .topics { font-size: 18px; }
-  .role { font-size: 17px; margin-bottom: 12px; }
+  .profile-bio { margin-bottom: 12px; }
   .profile-links { gap: 0 20px; }
   .profile-links a, .paper-links a, .footer-links a { min-height: 44px; }
   .email { margin-top: 6px; overflow-wrap: anywhere; }
-  .about { grid-template-columns: 1fr; gap: 22px; padding: 24px 0; }
   .section-nav { gap: 0 22px; padding: 10px 0; }
   .section-nav a { min-height: 44px; }
   section { padding: 32px 0; }

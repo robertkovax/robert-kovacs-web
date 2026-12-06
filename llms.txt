@@ -4,10 +4,10 @@
 
 ## Contact and background
 
+I am a postdoctoral researcher at Freie Universität Berlin and completed my PhD at the Hasso Plattner Institute’s HCI Lab, advised by Patrick Baudisch. My industry experience includes Microsoft Research (intern), Interactive-Scape GmbH, and nFrontier GmbH.
+
 - Email: mail@robertkovacs.de
 - Affiliation: https://www.mi.fu-berlin.de/inf/groups/ag-si/members/kovacs.html
-- PhD: Hasso Plattner Institute, Human Computer Interaction Lab; advised by Patrick Baudisch.
-- Industry experience: Microsoft Research intern, Interactive-Scape GmbH, nFrontier GmbH.
 - [CV](assets/documents/cv-robert-kovacs-2026.pdf)
 - [scholar](https://scholar.google.de/citations?user=_fbToAsAAAAJ&hl=en)
 - [acm_dl](https://dl.acm.org/author_page.cfm?id=99658696163)

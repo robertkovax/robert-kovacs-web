@@ -12,6 +12,10 @@ const absolute = value => siteUrl ? new URL(value, siteUrl).href : value;
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const link = (href, label, attrs = '') => `<a href="${escape(href)}"${attrs ? ' ' + attrs : ''}>${escape(label)}</a>`;
 const person = data.person;
+const bio = escape(person.bio)
+  .replace('Freie Universität Berlin', link(person.affiliationUrl, 'Freie Universität Berlin'))
+  .replace('Hasso Plattner Institute', link('https://hpi.de/baudisch/', 'Hasso Plattner Institute'))
+  .replace('Patrick Baudisch', link('https://patrickbaudisch.com/', 'Patrick Baudisch'));
 const cv = 'assets/documents/cv-robert-kovacs-2026.pdf';
 const thesis = 'assets/documents/human-scale-personal-fabrication.pdf';
 const authors = value => escape(value).replace(/Robert Kovacs/g, '<strong>Robert Kovacs</strong>');
@@ -106,15 +110,11 @@ const html = `<!doctype html>
       <p class="eyebrow">${escape(person.honorific)}</p>
       <h1>Robert Kovacs</h1>
       <p class="topics">HCI · Robotics · Fabrication · Haptics</p>
-      <p class="role">Postdoctoral researcher at<br>${link(person.affiliationUrl, person.affiliation)}</p>
+      <p class="profile-bio">${bio}</p>
       <nav class="profile-links" aria-label="Professional profiles">${profiles.join('\n')}</nav>
       <p class="email">${link('mailto:' + person.email, person.email)}</p>
     </div>
   </header>
-  <div class="about" aria-label="Background">
-    <div><p class="fact-label">PhD</p><p class="fact-text">Hasso Plattner Institute, Human Computer Interaction Lab.<br>Advised by ${link('https://patrickbaudisch.com/', 'Patrick Baudisch')}.</p></div>
-    <div><p class="fact-label">Industry experience</p><p class="fact-text">Microsoft Research (intern), Interactive-Scape GmbH,<br>nFrontier GmbH.</p></div>
-  </div>
   <nav class="section-nav" aria-label="On this page">${[['#research-statement', 'Research statement'], ['#research', 'Large scale fabrication'], ['#other-papers', 'Other papers'], ['#robotics', 'Robotics R&D'], ['#art', 'Art projects']].map(([href, label]) => link(href, label)).join('\n')}</nav>
   <section id="research-statement" aria-labelledby="research-statement-title">
     <h2 id="research-statement-title">${escape(data.researchStatement.title.toLowerCase())}</h2>
@@ -138,7 +138,7 @@ const html = `<!doctype html>
 </html>
 `.replace(/[\t ]+$/gm, '');
 
-const overview = `# Robert Kovacs\n\n> ${person.honorific} Robert Kovacs is a postdoctoral researcher at Freie Universität Berlin working in HCI, robotics, personal fabrication, and haptics.\n\n## Contact and background\n\n- Email: ${person.email}\n- Affiliation: ${person.affiliationUrl}\n- PhD: Hasso Plattner Institute, Human Computer Interaction Lab; advised by Patrick Baudisch.\n- Industry experience: Microsoft Research intern, Interactive-Scape GmbH, nFrontier GmbH.\n${person.profiles.map(p => '- [' + p.label + '](' + (p.label === 'CV' ? absolute(cv) : p.url) + ')').join('\n')}\n\n## Research statement\n\n${researchStatementText}\n\n## Resources\n\n- [Complete homepage content](${absolute('llms-full.txt')}): Full project descriptions, authors, venues, awards, and links.\n- [Publications JSON](${absolute('publications.json')}): Structured publication metadata.\n- [Thesis](${absolute(thesis)}): Human-Scale Personal Fabrication. DOI: ${data.thesis.doi}\n\n## Research topics\n\n- Inflatables: AirForce and AirTied.\n- Human-scale personal fabrication: Trusscillator, TrussFormer, TrussFab, and Protopiper.\n- Haptics and accessible virtual reality: PIVOT, Virtual Reality Without Vision, DualPanto, Linespace, Level-Ups, and TurkDeck.\n- Metamaterials, laser cutting, interactive fabrication, and cyber security.\n- Robotics R&D: LEROSH.\n- Art: ad infinitum and pendulum tuning.\n\nContent imported from the public homepage at ${data.source} on ${data.imported}. Only the main page was imported. This is a single-page site; project resources link to external HPI, Microsoft, publisher, and artist pages. Paper numbers descend from ${publications.length} to 1 in page order. Original source numbers are retained as sourceNumber in publications.json.\n`;
+const overview = `# Robert Kovacs\n\n> ${person.honorific} Robert Kovacs is a postdoctoral researcher at Freie Universität Berlin working in HCI, robotics, personal fabrication, and haptics.\n\n## Contact and background\n\n${person.bio}\n\n- Email: ${person.email}\n- Affiliation: ${person.affiliationUrl}\n${person.profiles.map(p => '- [' + p.label + '](' + (p.label === 'CV' ? absolute(cv) : p.url) + ')').join('\n')}\n\n## Research statement\n\n${researchStatementText}\n\n## Resources\n\n- [Complete homepage content](${absolute('llms-full.txt')}): Full project descriptions, authors, venues, awards, and links.\n- [Publications JSON](${absolute('publications.json')}): Structured publication metadata.\n- [Thesis](${absolute(thesis)}): Human-Scale Personal Fabrication. DOI: ${data.thesis.doi}\n\n## Research topics\n\n- Inflatables: AirForce and AirTied.\n- Human-scale personal fabrication: Trusscillator, TrussFormer, TrussFab, and Protopiper.\n- Haptics and accessible virtual reality: PIVOT, Virtual Reality Without Vision, DualPanto, Linespace, Level-Ups, and TurkDeck.\n- Metamaterials, laser cutting, interactive fabrication, and cyber security.\n- Robotics R&D: LEROSH.\n- Art: ad infinitum and pendulum tuning.\n\nContent imported from the public homepage at ${data.source} on ${data.imported}. Only the main page was imported. This is a single-page site; project resources link to external HPI, Microsoft, publisher, and artist pages. Paper numbers descend from ${publications.length} to 1 in page order. Original source numbers are retained as sourceNumber in publications.json.\n`;
 const paperText = paper => [
   '### ' + (Number.isInteger(paper.number) ? '[' + paper.number + '] ' : '') + paper.title,
   '', paper.authors, paper.venue, '', paper.description,
