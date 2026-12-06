@@ -39,6 +39,10 @@ h1 { margin: 0 0 16px; font-size: clamp(42px, 5.4vw, 76px); line-height: 1.05; l
 section { padding: 42px 0; border-bottom: 1px solid var(--line); }
 h2 { font-size: clamp(28px, 3.2vw, 43px); letter-spacing: -.035em; line-height: 1.18; font-weight: 600; margin: 0 0 26px; }
 .section-intro { margin: -12px 0 24px; color: var(--muted); }
+.statement-copy { max-width: 90ch; color: var(--muted); font-size: clamp(17px, 1.5vw, 19px); line-height: 1.7; }
+.statement-copy p { margin: 0 0 1em; }
+.statement-copy p:first-child { color: var(--ink); font-size: clamp(20px, 1.8vw, 23px); line-height: 1.5; font-weight: 500; }
+.statement-copy p:last-child { margin-bottom: 0; }
 .news-layout { display: grid; grid-template-columns: minmax(220px, 38%) 1fr; gap: clamp(28px, 4vw, 56px); align-items: center; }
 .news-images { display: grid; grid-template-columns: 1fr 27%; gap: 14px; align-items: center; }
 .news-images img { width: 100%; border-radius: 3px; }
