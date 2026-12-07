@@ -28,7 +28,7 @@ main, .footer-inner { width: min(1280px, calc(100% - 96px)); margin-inline: auto
 .skip-link:focus { top: 16px; }
 .profile { display: grid; grid-template-columns: minmax(200px, 29%) 1fr; gap: clamp(32px, 5vw, 72px); padding: 68px 0 48px; align-items: center; }
 .portrait { width: 100%; max-width: 330px; aspect-ratio: 1; }
-.eyebrow { margin: 0 0 10px; color: var(--muted); font-size: var(--font-size-small); letter-spacing: .07em; }
+.eyebrow { margin: 0 0 10px; color: var(--muted); font-size: 1.125rem; font-weight: 700; letter-spacing: .07em; }
 h1 { margin: 0 0 16px; font-size: var(--font-size-name); line-height: 1.05; letter-spacing: -.045em; font-weight: 650; text-transform: lowercase; }
 .topics { margin-bottom: 14px; font-size: var(--font-size-body); color: var(--muted); letter-spacing: -.01em; }
 .profile-bio { max-width: 65ch; margin: 0 0 16px; font-size: var(--font-size-body); line-height: 1.65; color: var(--muted); }
@@ -70,7 +70,8 @@ h2 { font-size: var(--font-size-section); letter-spacing: -.035em; line-height: 
 .paper-links.resource-links { column-gap: .6em; row-gap: 0; }
 .resource-item { display: inline-flex; align-items: center; gap: .6em; white-space: nowrap; }
 .resource-separator { color: var(--muted); }
-.award { font-size: var(--font-size-small); color: var(--accent); font-weight: 600; margin: 9px 0 4px; }
+.awards { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin: 9px 0 8px; }
+.award { display: inline-block; max-width: 100%; padding: 4px 12px; border-radius: 999px; background: var(--accent); color: #fff; font-size: var(--font-size-small); font-weight: 700; line-height: 1.4; }
 .thesis { border-left: 3px solid var(--accent); padding-left: 20px; margin: 24px 0 28px; }
 .thesis h3 { font-size: var(--font-size-title); line-height: 1.3; letter-spacing: -.018em; margin: 0 0 6px; }
 .thesis p { color: var(--muted); margin-bottom: 4px; }

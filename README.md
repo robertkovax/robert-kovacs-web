@@ -17,6 +17,7 @@ Then visit `http://127.0.0.1:4173`. No `npm install` is needed; the project has 
 ## Edit the content
 
 - `content/site.json`: profile, research statement, publication metadata, complete descriptions, external links, and image sources.
+- `content/citations.json`: the last saved Google Scholar citation total and successful refresh time.
 - `assets/styles.css`: typography, desktop and mobile layouts, focus styles, and print styles.
 - `assets/images/`: local optimized images and optional smaller variants. Twenty matching project thumbnails come from Patrick’s homepage and additional papers page; other images come from Robert’s main page or its embedded video posters. The homepage uses direct image sources and loads them immediately for compatibility with local HTML and editor previews; CSS adapts their size for desktop and mobile.
 - `assets/documents/`: local copies of the CV and thesis. `assets/documents/papers/` contains all 23 paper PDFs, named by year and project.
@@ -30,7 +31,7 @@ npm run build
 npm run check
 ```
 
-Commit the regenerated `index.html`, `llms.txt`, `llms-full.txt`, `publications.json`, and `robots.txt` with your source changes. The disposable `dist/` output is ignored. Changes made directly to generated files will be overwritten by the next build.
+Commit the regenerated `index.html`, `llms.txt`, `llms-full.txt`, `publications.json`, `citations.json`, and `robots.txt` with your source changes. The disposable `dist/` output is ignored. Changes made directly to generated files will be overwritten by the next build.
 
 The homepage contains all 23 source publications, LEROSH, the thesis, and both art projects. Papers are organized into two sections: **Large scale fabrication** (AirForce, AirTied, then the four PhD papers) and **Other full papers at ACM CHI and ACM UIST** (the remaining papers, newest year first). Original venue and paper-type labels remain visible, including the TEI paper, IEEE paper, and CHI note. Level-Ups is dated CHI 2015, as listed on Patrick’s additional papers page. The AirForce demo awards appear on separate lines within its paper entry, without a separate news section or award photos.
 
@@ -63,6 +64,16 @@ npm run build
 ```
 
 Upload the contents of `dist/`. Before a public URL is configured, canonical and sitemap URLs are intentionally omitted.
+
+## Google Scholar citation counter
+
+The Scholar link displays the saved all-time total, for example `Google Scholar (2,120)`. Its tooltip gives the last successful refresh date. The number is present in the static HTML and `citations.json`, so visitors do not need JavaScript or a request to Google.
+
+The existing Pages workflow refreshes and republishes the site every day at **07:23 Europe/Berlin**, and on ordinary pushes and manual deployments. Before requesting Scholar, it loads the most recent published `citations.json`, preserving that count across clean CI checkouts. If Scholar is blocked, unavailable, or changes its markup, the previous count and successful refresh date remain intact. A lower total returned by Scholar is accepted; citation counts can decrease after records are corrected. This uses the workflow's existing read-only repository access and Pages deployment permissions.
+
+To refresh the local snapshot manually, run `npm run update:citations`, then `npm run build`. Run `npm test` to check parsing, invalid responses, and preservation of the saved count. The scheduled job becomes active when `.github/workflows/pages.yml` is published on `main`.
+
+GitHub may delay scheduled jobs, and automatically disables scheduled workflows in public repositories after 60 days without repository activity. Re-enable the workflow in Actions if this occurs; the existing counter stays visible. See the [GitHub schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
 
 ## Search and AI readability
 

@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 7 * * *'
+      timezone: Europe/Berlin
 
 permissions:
   contents: read
@@ -21,9 +24,16 @@ jobs:
         with:
           node-version: '22'
           package-manager-cache: false
+      - name: Test citation parsing and fallback handling
+        run: npm test
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v6
+      - name: Refresh the Google Scholar citation total
+        timeout-minutes: 2
+        run: npm run update:citations
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
       - name: Generate the static site
         run: npm run build
         env:

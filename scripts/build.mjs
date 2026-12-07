@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { validateCitationSnapshot } from './citations.mjs';
 
 export async function build(options = {}) {
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -13,6 +14,10 @@ const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': 
 const linkTarget = href => href.startsWith('#') || /^mailto:/i.test(href) ? '' : ' target="_blank" rel="noopener"';
 const link = (href, label, attrs = '') => `<a href="${escape(href)}"${linkTarget(href)}${attrs ? ' ' + attrs : ''}>${escape(label)}</a>`;
 const person = data.person;
+const scholarUrl = person.profiles.find(profile => profile.label === 'scholar').url;
+const citationSnapshot = validateCitationSnapshot(JSON.parse(await fs.readFile(path.join(root, 'content/citations.json'), 'utf8')), scholarUrl);
+const citationCount = new Intl.NumberFormat('en-US').format(citationSnapshot.total);
+const citationDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'Europe/Berlin' }).format(new Date(citationSnapshot.updatedAt));
 const bio = escape(person.bio)
   .replace('Freie Universität Berlin', link(person.affiliationUrl, 'Freie Universität Berlin'))
   .replace('Hasso Plattner Institute', link('https://hpi.de/baudisch/', 'Hasso Plattner Institute'))
@@ -61,7 +66,7 @@ function renderPaper(paper, project = false) {
     ${paper.authors ? `<p class="authors">${authors(paper.authors)}</p>` : ''}
     <p class="venue">${escape(paper.venue)}</p>
     ${paragraphs(description)}${exhibitions}
-    ${paper.award ? `<p class="award">${escape(paper.award).replace(/\n/g, '<br>')}</p>` : ''}
+    ${paper.award ? `<div class="awards">${paper.award.split(/\n+/).map(award => `<span class="award">${escape(award)}</span>`).join('\n')}</div>` : ''}
     <nav class="paper-links resource-links" aria-label="${escape(paper.title)} resources">${links.map(([url, label], index) => `<span class="resource-item">${link(url, label)}${index < links.length - 1 ? ' <span class="resource-separator" aria-hidden="true">·</span>' : ''}</span>`).join(' ')}</nav>
   </div>
 </article>`;
@@ -75,7 +80,11 @@ const schema = {
     { '@type': 'Thesis', name: data.thesis.title, author: { '@id': absolute('#robert-kovacs') }, url: data.thesis.doi, encoding: { '@type': 'MediaObject', contentUrl: absolute(thesis), encodingFormat: 'application/pdf' } }
   ]
 };
-const profiles = person.profiles.map(p => link(p.label === 'CV' ? cv : p.url, ({ CV: 'CV (PDF)', scholar: 'Google Scholar', acm_dl: 'ACM DL', linkedin: 'LinkedIn', orcid: 'ORCID', github: 'GitHub' })[p.label]));
+const profiles = person.profiles.map(p => {
+  const label = ({ CV: 'CV (PDF)', scholar: `Google Scholar (${citationCount})`, acm_dl: 'ACM DL', linkedin: 'LinkedIn', orcid: 'ORCID', github: 'GitHub' })[p.label];
+  const attrs = p.label === 'scholar' ? `title="${escape(citationCount + ' citations; last successful refresh ' + citationDate)}" aria-label="${escape('Google Scholar (' + citationCount + ' citations)')}"` : '';
+  return link(p.label === 'CV' ? cv : p.url, label, attrs);
+});
 const description = 'Robert Kovacs, postdoctoral researcher at Freie Universität Berlin. Research in human-computer interaction, robotics, personal fabrication, and haptics.';
 const html = `<!doctype html>
 <html lang="en">
@@ -101,6 +110,7 @@ const html = `<!doctype html>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" type="text/plain" title="AI-readable overview" href="llms.txt">
   <link rel="alternate" type="application/json" title="Publication data" href="publications.json">
+  <link rel="alternate" type="application/json" title="Google Scholar citation total" href="citations.json">
   <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>
 </head>
 <body>
@@ -152,13 +162,14 @@ const paperText = paper => [
   ...(paper.patents || []).map(p => p.label + ': ' + p.url), ''
 ].join('\n');
 const fullText = overview
+  + `\n## Citation total\n\nGoogle Scholar: ${citationCount} citations. Last successful refresh: ${citationDate}. Source: ${scholarUrl}\n`
   + '\n## Large scale fabrication\n\n' + largeScalePapers.map(paperText).join('\n')
   + '\n## Other full papers at ACM CHI and ACM UIST\n\n' + otherPapers.map(paperText).join('\n')
   + '\n## Robotics R&D\n\n' + paperText(data.projects[0])
   + '\n## Art projects\n\n' + data.projects.slice(1).map(paperText).join('\n');
 const publicationData = { name: person.name, source: data.source, imported: data.imported, publications };
 
-const files = { 'index.html': html, 'llms.txt': overview, 'llms-full.txt': fullText.trimEnd() + '\n', 'publications.json': JSON.stringify(publicationData, null, 2) + '\n', 'robots.txt': 'User-agent: *\nAllow: /\n' + (siteUrl ? '\nSitemap: ' + absolute('sitemap.xml') + '\n' : '') };
+const files = { 'index.html': html, 'llms.txt': overview, 'llms-full.txt': fullText.trimEnd() + '\n', 'publications.json': JSON.stringify(publicationData, null, 2) + '\n', 'citations.json': JSON.stringify(citationSnapshot, null, 2) + '\n', 'robots.txt': 'User-agent: *\nAllow: /\n' + (siteUrl ? '\nSitemap: ' + absolute('sitemap.xml') + '\n' : '') };
 if (siteUrl) files['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${escape(siteUrl)}</loc></url></urlset>\n`;
 // Clear only this generator's named output when switching back to an unconfigured URL.
 if (!siteUrl) {

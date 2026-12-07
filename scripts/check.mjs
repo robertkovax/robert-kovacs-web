@@ -7,6 +7,10 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const html = await fs.readFile(path.join(root, 'index.html'), 'utf8');
 const data = JSON.parse(await fs.readFile(path.join(root, 'content/site.json'), 'utf8'));
 const text = await fs.readFile(path.join(root, 'llms-full.txt'), 'utf8');
+const citations = JSON.parse(await fs.readFile(path.join(root, 'citations.json'), 'utf8'));
+assert.deepEqual(citations, JSON.parse(await fs.readFile(path.join(root, 'content/citations.json'), 'utf8')), 'Published citation data differs from the saved snapshot');
+assert(html.includes('>Google Scholar (' + new Intl.NumberFormat('en-US').format(citations.total) + ')</a>'), 'Scholar link should show the saved citation total');
+assert.equal(await fs.readFile(path.join(root, 'dist/citations.json'), 'utf8'), await fs.readFile(path.join(root, 'citations.json'), 'utf8'), 'Deployed citation data differs from local citation data');
 const publicUrl = globalThis.process?.env?.SITE_URL || data.siteUrl;
 assert.equal(/rel="canonical"/.test(html), Boolean(publicUrl), 'Canonical URL should match publishing configuration');
 if (publicUrl) {

@@ -7,7 +7,9 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "start": "node scripts/serve.mjs",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "test": "node --test",
+    "update:citations": "node scripts/update-citations.mjs"
   },
   "engines": { "node": ">=22" }
 }
