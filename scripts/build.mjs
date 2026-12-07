@@ -16,6 +16,8 @@ export async function build(options = {}) {
     ['site','academia','industry','citations'].map(async name => JSON.parse(await fs.readFile(path.join(root, 'content', name + '.json'), 'utf8')))
   );
   const plan = createSitePlan(data, options.defaultPage ?? data.defaultPage);
+  const analytics = data.analytics?.measurementId ? data.analytics : null;
+  if (analytics && (!/^G-[A-Z0-9]+$/.test(analytics.measurementId) || !Array.isArray(analytics.hosts) || !analytics.hosts.length)) throw new Error('Analytics requires a GA4 measurement ID and production hosts.');
   const views = { academia, industry };
   const person = data.person;
   const configuredUrl = options.siteUrl ?? (process.env.SITE_URL || data.siteUrl);
@@ -125,6 +127,7 @@ export async function build(options = {}) {
   <link rel="alternate" type="text/plain" title="AI-readable overview" href="llms.txt">
   <link rel="alternate" type="application/json" title="Publication data" href="publications.json">
   ${data.showCitationCount ? `<link rel="alternate" type="application/json" title="Google Scholar citation total" href="${local('citations.json')}">` : ''}
+  ${analytics ? `<script defer src="${local('assets/analytics.js')}" data-measurement-id="${escape(analytics.measurementId)}" data-hosts="${escape(analytics.hosts.join(','))}"></script>` : ''}
   <script type="application/ld+json">${JSON.stringify(schema).replace(/</g,'\\u003c')}</script>
 </head><body class="audience-${route.audience}">
 <a class="skip-link" href="#research">Skip to publications</a>
@@ -146,7 +149,11 @@ export async function build(options = {}) {
   ${paperSections}
   ${projectSections}
 </main>
-<footer class="site-footer"><div class="footer-inner"><p>© 2026 Robert Kovacs</p><nav class="footer-links" aria-label="Footer">${link(route.path+'llms.txt','Text overview')}${link('#top','Back to top')}</nav></div></footer>
+<footer class="site-footer"><div class="footer-inner"><p>© 2026 Robert Kovacs</p><nav class="footer-links" aria-label="Footer">${link(route.path+'llms.txt','Text overview')}${link('#top','Back to top')}${analytics ? '<button type="button" class="analytics-settings" id="analytics-settings" hidden>Analytics settings</button>' : ''}</nav></div></footer>
+${analytics ? `<aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" aria-describedby="analytics-consent-description" hidden>
+  <div class="analytics-consent-copy"><h2 id="analytics-consent-title">Site analytics</h2><p id="analytics-consent-description">Allow Google Analytics to measure visits and interactions? Google receives usage data and stores analytics cookies on your device. You can change your choice anytime in Analytics settings.</p>${link('https://policies.google.com/technologies/partner-sites','How Google uses this data')}</div>
+  <div class="analytics-consent-actions"><button type="button" id="analytics-reject">Reject</button><button type="button" id="analytics-accept">Accept analytics</button></div>
+</aside>` : ''}
 </body></html>
 `.replace(/[\t ]+$/gm,'');
 

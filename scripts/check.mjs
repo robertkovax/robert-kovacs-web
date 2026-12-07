@@ -79,7 +79,15 @@ for (const route of plan.routes) {
   }
   const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   assert.equal(schema['@graph'].filter(item => item['@type'] === 'ScholarlyArticle').length,23,'Structured publication coverage in '+file);
-  assert(!/<script(?! type="application\/ld\+json")/.test(html),'Pages must work without runtime JavaScript');
+  const runtimeScripts = [...html.matchAll(/<script\b(?! type="application\/ld\+json")[^>]*>/g)].map(match => match[0]);
+  assert.equal(runtimeScripts.length,data.analytics?.measurementId ? 1 : 0,'Only optional analytics JavaScript should run in '+file);
+  if (data.analytics?.measurementId) {
+    assert(runtimeScripts[0].includes('defer src="../assets/analytics.js"'),'Analytics should use the local deferred consent script');
+    assert(runtimeScripts[0].includes('data-measurement-id="'+data.analytics.measurementId+'"'),'Incorrect GA4 measurement ID');
+    assert(!html.includes('src="https://www.googletagmanager.com/'),'Google tags must wait for analytics consent');
+    assert(/id="analytics-consent"[^>]*hidden/.test(html),'Consent controls should remain hidden when JavaScript is unavailable');
+    assert(html.includes('id="analytics-settings" hidden'),'Analytics preferences should be accessible from the footer');
+  }
   assert(!/freight\.cargo|static\.cargo/.test(html),'Images should be local');
   assert(!/assets\/images\/airforce-(?:demo|award)/.test(html),'Standalone award photos should stay removed');
   const airforce = papers.find(paper => paper.id === 'airforce');
@@ -155,6 +163,7 @@ for (const name of ['llms.txt','llms-full.txt','publications.json']) {
 }
 assert.deepEqual(JSON.parse(await fs.readFile(path.join(root,'citations.json'),'utf8')),JSON.parse(await fs.readFile(path.join(root,'content/citations.json'),'utf8')),'Citation background data should be preserved');
 assert.equal(await fs.readFile(path.join(root,'citations.json'),'utf8'),await fs.readFile(path.join(root,'dist/citations.json'),'utf8'),'Citation deployment parity');
+if (data.analytics?.measurementId) assert.equal(await fs.readFile(path.join(root,'assets/analytics.js'),'utf8'),await fs.readFile(path.join(root,'dist/assets/analytics.js'),'utf8'),'Analytics script deployment parity');
 if (siteUrl) {
   const sitemap = await fs.readFile(path.join(root,'sitemap.xml'),'utf8');
   assert(sitemap.includes('<loc>'+new URL(plan.redirectPath,siteUrl).href+'</loc>'),'Sitemap needs the default content page');

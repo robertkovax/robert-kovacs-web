@@ -2,6 +2,10 @@
   "source": "https://robertkovax.com/",
   "imported": "2026-12-06",
   "siteUrl": "",
+  "analytics": {
+    "measurementId": "G-RFFDLFHQHZ",
+    "hosts": ["robertkovax.com", "www.robertkovax.com"]
+  },
   "person": {
     "name": "Robert Kovacs",
     "honorific": "Dr.-Ing.",
