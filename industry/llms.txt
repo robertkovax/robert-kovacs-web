@@ -1,0 +1,32 @@
+# Robert Kovacs
+
+> Robert Kovacs works across robotics, personal fabrication, haptics, and human-computer interaction, with experience at Microsoft Research, Interactive-Scape, and nFrontier.
+
+## Contact and background
+
+I am a postdoctoral researcher at Freie Universität Berlin and completed my PhD at the Hasso Plattner Institute’s HCI Lab, advised by Patrick Baudisch. My industry experience includes Microsoft Research (intern), Interactive-Scape GmbH, and nFrontier GmbH.
+
+- Email: mail@robertkovacs.de
+- Affiliation: https://www.mi.fu-berlin.de/inf/groups/ag-si/members/kovacs.html
+- [CV](../assets/documents/cv-robert-kovacs-2026.pdf)
+- [scholar](https://scholar.google.de/citations?user=_fbToAsAAAAJ&hl=en)
+- [acm_dl](https://dl.acm.org/author_page.cfm?id=99658696163)
+- [linkedin](https://www.linkedin.com/in/robertkovax/)
+- [orcid](https://orcid.org/0000-0002-9427-2861)
+- [github](https://github.com/robertkovax)
+- PhD Thesis: [Human-Scale Personal Fabrication](../assets/documents/human-scale-personal-fabrication.pdf); [DOI](https://doi.org/10.25932/publishup-55539).
+
+## Research statement
+
+In my research, I create the technology for human-scale, load-bearing animatronic structures.
+
+I started by developing tools for building static structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses (full paper at CHI '17). We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied, full paper at UIST '23).
+
+With TrussFormer (full paper at UIST '18) and now AirForce (full paper at CHI '26), I introduced actuation, resulting in animated animatronic structures. With Trusscillator (full paper at UIST '21), I started to explore dynamic systems, something I am currently continuing towards the more general form of large-scale mass-spring-damper systems. This will form the basis for upcoming research in large-scale humanoid robotics.
+
+## Resources
+
+- [Complete page content](../industry/llms-full.txt): Project summaries, authors, venues, awards, and links.
+- [Publications JSON](../industry/publications.json): Publication metadata, including complete original descriptions.
+
+This page is the industry version. Source publication content was imported from https://robertkovax.com/ on 2026-12-06. Paper numbers descend from 23 to 1 in page order.

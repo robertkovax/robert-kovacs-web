@@ -745,5 +745,7 @@
       },
       "video": "https://vimeo.com/54940034"
     }
-  ]
+  ],
+  "defaultPage": "academia",
+  "showCitationCount": true
 }

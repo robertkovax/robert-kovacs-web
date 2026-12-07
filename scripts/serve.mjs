@@ -9,8 +9,17 @@ const server = http.createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
     if (pathname.split('/').some(part => part.startsWith('.')) || pathname.includes('\\')) throw new Error('Invalid path');
-    const requested = path.resolve(root, '.' + pathname, pathname.endsWith('/') ? 'index.html' : '');
-    if (!requested.startsWith(root)) throw new Error('Invalid path');
+    let requested = path.resolve(root, '.' + pathname);
+    const relative = path.relative(root, requested);
+    if (relative === '..' || relative.startsWith('..' + path.sep) || path.isAbsolute(relative)) throw new Error('Invalid path');
+    if ((await fs.stat(requested)).isDirectory()) {
+      if (!pathname.endsWith('/')) {
+        res.writeHead(308, { Location: pathname + '/' });
+        res.end();
+        return;
+      }
+      requested = path.join(requested, 'index.html');
+    }
     const content = await fs.readFile(requested);
     res.writeHead(200, { 'Content-Type': types[path.extname(requested)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
     res.end(content);

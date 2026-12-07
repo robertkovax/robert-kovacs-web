@@ -1,0 +1,61 @@
+{
+  "label": "Academia",
+  "artProjectIds": ["ad-infinitum"],
+  "title": "Robert Kovacs — Human-Scale Robotics and Fabrication",
+  "description": "Robert Kovacs is a postdoctoral researcher at Freie Universität Berlin creating technology for human-scale animatronic and robotic structures.",
+  "bio": "I am currently a postdoc at Freie Universität Berlin with Volker Roth. I completed my PhD on Human-Scale Personal Fabrication at the Hasso Plattner Institute with Patrick Baudisch. I interned at Microsoft Research and worked on fabrication and robotics at Interactive-Scape (including LEROSH) and nFrontier.",
+  "bioLinks": [
+    {
+      "label": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/publication/haptic-pivot-on-demand-handhelds-in-vr/"
+    },
+    {
+      "label": "Freie Universität Berlin",
+      "url": "https://www.mi.fu-berlin.de/inf/groups/ag-si/members/kovacs.html"
+    },
+    {
+      "label": "Hasso Plattner Institute",
+      "url": "https://hpi.de/baudisch/"
+    },
+    {
+      "label": "Patrick Baudisch",
+      "url": "https://patrickbaudisch.com/"
+    },
+    {
+      "label": "Volker Roth",
+      "url": "https://www.mi.fu-berlin.de/inf/groups/ag-si/members/volkerroth.html"
+    },
+    {
+      "label": "Human-Scale Personal Fabrication",
+      "url": "assets/documents/human-scale-personal-fabrication.pdf"
+    },
+    {
+      "label": "Interactive-Scape",
+      "url": "https://www.interactive-scape.com/"
+    },
+    {
+      "label": "LEROSH",
+      "url": "https://lerosh.de/en/learning-robot-grinding-technology-for-the-craft/"
+    },
+    {
+      "label": "nFrontier",
+      "url": "https://www.nfrontier.de/"
+    }
+  ],
+  "mission": {
+    "title": "Mission: human-scale robotics",
+    "lead": "I create the technology for human-scale, load-bearing animatronic and robotic structures.",
+    "body": "I started by developing tools for building *static* structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses. We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied). With TrussFormer and now AirForce, I introduced actuation, resulting in animated animatronic structures. With Trusscillator, I started to explore dynamic systems, something I am currently continuing towards the more general form of large-scale mass-spring-damper systems.",
+    "outlook": "The combination of all of these projects forms the basis for my current research on large-scale humanoid robotics.",
+    "image": {
+      "local": "assets/images/robert-kovacs-humanoid.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Robert Kovacs working with a humanoid robot in a robotics laboratory."
+    }
+  },
+  "paperSummaries": {
+    "5dof-laser-cutting": "A maker-accessible 5DOF laser cutter and software toolchain for fabricating 3D objects with hidden joints, stronger connections, and cut-in-place mechanisms.",
+    "packer": "PÅCKER helps users split large laser-cut objects into compact components for storage and transport. It automatically chooses split planes and connectors for easy reassembly."
+  }
+}

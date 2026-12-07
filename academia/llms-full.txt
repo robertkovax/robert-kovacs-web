@@ -1,0 +1,341 @@
+# Robert Kovacs
+
+> Robert Kovacs is a postdoctoral researcher at Freie Universität Berlin creating technology for human-scale animatronic and robotic structures.
+
+## Contact and background
+
+I am currently a postdoc at Freie Universität Berlin with Volker Roth. I completed my PhD on Human-Scale Personal Fabrication at the Hasso Plattner Institute with Patrick Baudisch. I interned at Microsoft Research and worked on fabrication and robotics at Interactive-Scape (including LEROSH) and nFrontier.
+
+- Email: mail@robertkovacs.de
+- Affiliation: https://www.mi.fu-berlin.de/inf/groups/ag-si/members/kovacs.html
+- [CV](../assets/documents/cv-robert-kovacs-2026.pdf)
+- [scholar](https://scholar.google.de/citations?user=_fbToAsAAAAJ&hl=en)
+- [acm_dl](https://dl.acm.org/author_page.cfm?id=99658696163)
+- [linkedin](https://www.linkedin.com/in/robertkovax/)
+- [orcid](https://orcid.org/0000-0002-9427-2861)
+- [github](https://github.com/robertkovax)
+- PhD Thesis: [Human-Scale Personal Fabrication](../assets/documents/human-scale-personal-fabrication.pdf); [DOI](https://doi.org/10.25932/publishup-55539).
+
+## Mission: human-scale robotics
+
+I create the technology for human-scale, load-bearing animatronic and robotic structures. I started by developing tools for building static structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses. We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied). With TrussFormer and now AirForce, I introduced actuation, resulting in animated animatronic structures. With Trusscillator, I started to explore dynamic systems, something I am currently continuing towards the more general form of large-scale mass-spring-damper systems. The combination of all of these projects forms the basis for my current research on large-scale humanoid robotics.
+
+## Resources
+
+- [Complete page content](../academia/llms-full.txt): Project summaries, authors, venues, awards, and links.
+- [Publications JSON](../academia/publications.json): Publication metadata, including complete original descriptions.
+
+This page is the academia version. Source publication content was imported from https://robertkovax.com/ on 2026-12-06. Paper numbers descend from 23 to 1 in page order.
+
+## Citation total
+
+Google Scholar: 2,120 citations. Last successful refresh: 7 December 2026.
+
+## Fullpapers at ACM CHI and ACM UIST
+
+### [23] The Future of 5DOF Laser Cutting Is Personal
+
+Antonius Naumann, Chiao Fang, Lukas Rambold, Martin Taraz, Tom Haas, Jonas Baron, Katharina Posegga, Edgar Bennemann, Corvin Kögler, Leonard Hinrich del Federico, Julian Arnold, Gustav Ahlgrimm, Shohei Katakura, Muhammad Abdullah, Robert Kovacs, Patrick Baudisch
+ACM UIST ’26 (full paper)
+
+A maker-accessible 5DOF laser cutter and software toolchain for fabricating 3D objects with hidden joints, stronger connections, and cut-in-place mechanisms.
+
+Award: Best Demo Honorable Mention Award
+PDF: ../assets/documents/papers/2026-5dof-laser-cutting.pdf
+Project: https://hpi.de/baudisch/projects/the-future-of-5dof-laser-cutting-is-personal.html
+Publication: https://dl.acm.org/doi/10.1145/3830398.3830674
+Video: https://www.youtube.com/watch?v=bcIeLUIujQk
+
+### [22] PÅCKER: Making Large Laser-Cut Objects Easy-to-Store and Transport
+
+Shohei Katakura, Chiao Fang, Lukas Rambold, Martin Taraz, Lino Hellige, Robert Kovacs, Muhammad Abdullah, Patrick Baudisch
+ACM UIST ’26(full paper)
+
+PÅCKER helps users split large laser-cut objects into compact components for storage and transport. It automatically chooses split planes and connectors for easy reassembly.
+
+PDF: ../assets/documents/papers/2026-packer.pdf
+Project: https://hpi.de/baudisch/projects/packer.html
+Publication: https://dl.acm.org/doi/10.1145/3830398.3830605
+Video: https://www.youtube.com/watch?v=EMKwC1vIGPE
+
+### [21] AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube
+
+Lukas Rambold, Robert Kovacs, Min Deng, Antonius Naumann, Konrad Gerlach, Horatio Montero Hamkins, Helena Lendowski, Chiao Fang, Shohei Katakura, Conrad Lempert, Muhammad Abdullah, Patrick Baudisch
+ACM CHI ’26 (full paper)
+
+AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100% material reuse. The system introduces three integrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output.
+
+Award: Best Demo Award at UIST ’26
+Best Demo Award ACM SIGGRAPH ASIA 2026
+PDF: ../assets/documents/papers/2026-airforce.pdf
+Project: https://hpi.de/baudisch/projects/airforce.html
+Publication: https://dl.acm.org/doi/10.1145/3772318.3791706
+Video: https://youtu.be/NCLVuk_jzOQ
+
+### [20] AirTied: Automatic Personal Fabrication of Truss Structures
+
+Lukas Rambold, Robert Kovacs, Conrad Lempert, Muhammad Abdullah, Helena Lendowski, Lukas Fritzsche, Martin Taraz, and Patrick Baudisch
+ACM UIST ’23 (full paper)
+
+AirTied is a device that fabricates truss structures in a fully automatic fashion. AirTied achieves this by unrolling a 20cm-wide inflatable plastic tube and tying nodes into it. AirTied creates nodes by holding onto a segment of tube, stacking additional tube segments on top of it, tying them up, and releasing the result. The resulting structures are material-efficient and light as well as sturdy, as we demonstrate by creating a 6m-tower. Unlike the prior art, AirTied requires no scaffolding and no building blocks, bringing automated truss construction into the reach of personal fabrication.
+
+PDF: ../assets/documents/papers/2023-airtied.pdf
+Project: https://hpi.de/baudisch/projects/airtied.html
+Publication: https://dl.acm.org/doi/10.1145/3586183.3606820
+Video: https://www.youtube.com/watch?v=old54MtTius
+
+### [19] Kerfmeter: Automatic Kerf Calibration for Laser Cutting
+
+Shohei Katakura, Martin Taraz, Muhammad Abdullah, Paul Methfessel, Lukas Rambold, Robert Kovacs, and Patrick Baudisch
+ACM CHI ‘23 (full paper)
+
+Kerfmeter is a hardware + software device that automatically determines how much material the laser cutter burns off, also known as kerf. Its knowledge about kerf allows Kerfmeter to make the joints of laser cut 3D models fit together with just the right tension, i.e., loose enough to allow for comfortable assembly, yet tight enough to hold parts together without glue—all this without user interaction.
+
+PDF: ../assets/documents/papers/2023-kerfmeter.pdf
+Project: https://hpi.de/baudisch/projects/kerfmeter.html
+Publication: https://dl.acm.org/doi/10.1145/3544548.3580914
+Video: https://www.youtube.com/watch?v=OzHA5NxhfuA
+
+### [18] Trusscillator: a System for Fabricating Human-Scale Human-Powered Oscillating Devices
+
+Robert Kovacs, Lukas Rambold, Lukas Fritzsche, Dominik Meier, Jotaro Shigeyama, Shohei Katakura, Ran Zhang, Patrick Baudisch
+ACM UIST ’21 (full paper)
+
+Trusscillator is an end-to-end system that allows non-engineers to create human-scale human-powered devices that perform oscillatory movements, such as playground equipment, workout devices, and interactive kinetic installations.
+
+Award: Best Demo Honorable Mention Award
+PDF: ../assets/documents/papers/2021-trusscillator.pdf
+Project: https://hpi.de/baudisch/projects/trusscillator-a-system-for-fabricating-human-scale-human-powered-devices.html
+Publication: https://dl.acm.org/doi/10.1145/3472749.3474807
+Video: https://www.youtube.com/watch?v=g3xVaJlhXsQ
+
+### [17] Fastforce: Real-Time Reinforcement of Laser-Cut Structures
+
+Muhammad Abdullah, Martin Taraz, Yannis Kommana, Shohei Katakura, Robert Kovacs, Jotaro Shigeyama, Thijs Roumen, and Patrick Baudisch
+ACM CHI ‘21 (full paper)
+
+fastForce is a software tool that detects structural flaws in laser cut 3D models and fixes them by introducing additional plates into the model. It fixes structural issues in real-time, while users stay focused on editing their models and without ever becoming aware of any structural issues.
+
+PDF: ../assets/documents/papers/2021-fastforce.pdf
+Project: https://hpi.de/baudisch/projects/fastforce.html
+Publication: https://dl.acm.org/doi/10.1145/3411764.3445466
+Video: https://www.youtube.com/watch?v=oMBZPJQuwBQ
+
+### [16] Haptic PIVOT: On-Demand Handhelds in VR
+
+Robert Kovacs, Eyal Ofek, Mar Gonzalez Franco, Alexa Fay Siu, Sebastian Marwecki, Christian Holz, Mike Sinclair
+ACM UIST ’20 (full paper)
+
+PIVOT is a wrist-worn haptic device that renders virtual objects into the user’s hand on demand. Its simple design comprises a single actuated joint that pivots a haptic handle into and out of the user’s hand, rendering the haptic sensations of grasping, catching, or throwing an object – anywhere in space.
+
+PDF: ../assets/documents/papers/2020-pivot.pdf
+Project: https://www.microsoft.com/en-us/research/publication/haptic-pivot-on-demand-handhelds-in-vr/
+Publication: https://dl.acm.org/doi/10.1145/3379337.3415854
+Video: https://www.youtube.com/watch?v=kj3RdeJUJos
+US Patent US11003247B1: https://patents.google.com/patent/US11003247B1/en
+
+### [15] Virtual Reality Without Vision: A Haptic and Auditory White Cane to Navigate Complex Virtual Worlds
+
+Alexa F. Siu, Mike Sinclair, Robert Kovacs, Eyal Ofek, Christian Holz, Ed Cutrell
+ACM CHI ‘20 (full paper)
+
+How might virtual reality (VR) aid a blind person in familiarization with an unexplored space? Exploring the design of immersive VR experiences accessible to blind people with the goal of facilitating orientation and mobility training.
+
+Award: Best Paper Honorable Mention
+PDF: ../assets/documents/papers/2020-vr-without-vision.pdf
+Project: https://www.microsoft.com/en-us/research/publication/virtual-reality-without-vision-a-haptic-and-auditory-white-cane-to-navigate-complex-virtual-worlds/
+Publication: https://dl.acm.org/doi/10.1145/3313831.3376353
+Video: https://www.youtube.com/watch?v=rIuJuRvnOEw
+
+### [14] Kyub: a 3D Editor for Modeling Laser-Cut Objects
+
+Patrick Baudisch , Arthur Silber, Yannis Kommana, Milan Gruner, Ludwig Wall, Kevin Reuss, Lukas Heilman, Robert Kovacs, Daniel Rechlitz, and Thijs Roumen
+ACM CHI ‘19 (full paper)
+
+Kyub is an interactive editing system for laser cutting. Unlike earlier systems, kyub affords constructing closed box structures by stacking cubic shaped primitives –boxels. This interaction provides the strong affordance and ease of use of a voxel-based editor, while building with boxels ensures the structural stability.
+
+PDF: ../assets/documents/papers/2019-kyub.pdf
+Project: https://hpi.de/baudisch/projects/kyub-a-3d-editor-for-modeling-sturdy-laser-cut-objects.html
+Publication: https://dl.acm.org/doi/10.1145/3290605.3300796
+Video: https://www.youtube.com/watch?v=7QXbwj9nT9Y
+
+### [13] TrussFormer: 3D Printing Large Kinetic Structures
+
+Robert Kovacs, Alexandra Ion, Pedro Lopes, Tim Oesterreich, Johannes Filter, Philip Otto, Tobias Arndt, Nico Ring, Melvin Witte, Anton Synytsia, and Patrick Baudisch
+ACM UIST ’18 (full paper)
+
+TrussFormer is an integrated end-to-end system that allows users to 3D print large-scale kinetic structures, i.e., structures that involve motion and are subject to inertial forces.
+
+Award: Best Visual Communication Award (CHI’19)
+PDF: ../assets/documents/papers/2018-trussformer.pdf
+Project: https://hpi.de/baudisch/projects/trussformer-3d-printing-large-kinetic-structures.html
+Publication: https://dl.acm.org/doi/10.1145/3242587.3242607
+Video: https://www.youtube.com/watch?v=uqOLVrR7FTo
+
+### [12] Metamaterial Textures
+
+Alexandra Ion, Robert Kovacs, Oliver S. Schneider, Pedro Lopes, and Patrick Baudisch
+ACM CHI ‘18 (full paper)
+
+Metamaterial textures are 3D printed surface geometries that can perform a controlled transition between two or more textures. Metamaterial textures are integrated into 3D printed objects and allow designing how the object interacts with the environment and the user’s tactile sense.
+
+PDF: ../assets/documents/papers/2018-metamaterial-textures.pdf
+Project: https://hpi.de/baudisch/projects/metamaterial-textures.html
+Publication: https://dl.acm.org/doi/10.1145/3173574.3173910
+Video: https://www.youtube.com/watch?v=-yF4iqbU4qk
+
+### [11] DualPanto: a Haptic Device That Enables Blind Users to Continuously Interact with Virtual Worlds
+
+Oliver Schneider, Jotaro Shigeyama, Robert Kovacs, Thijs Jan Roumen, Sebastian Marwecki, Nico Boeckhoff, Daniel Amadeus Gloeckner, Jonas Bounama, Patrick Baudisch
+ACM UIST ‘18 (full paper)
+
+DualPanto is a haptic device that enables blind users to continuously track the absolute position of moving objects in spatial virtual environments, as is the case in sports or shooter games.
+
+PDF: ../assets/documents/papers/2018-dualpanto.pdf
+Project: https://hpi.de/baudisch/projects/dualpanto.html
+Publication: https://dl.acm.org/doi/10.1145/3242587.3242604
+Video: https://www.youtube.com/watch?v=J09lE9Xz_Vg
+US11510817B2: https://patents.google.com/patent/US20200345553A1/en
+
+### [10] TrussFab: Fabricating Sturdy Large-Scale Structures on Desktop 3D Printers
+
+Robert Kovacs, Anna Seufert, Ludwig Wall, Hsiang-Ting Chen, Florian Meinel, Willi Müller, Si-jing You, Maximilian Brehm, Jonathan Striebel, Yannis Kommana, Alexander Popiak, Thomas Bläsius, and Patrick Baudisch
+ACM CHI ’17 (full paper)
+
+TrussFab is an integrated end-to-end system that allows users to fabricate large scale structures that are sturdy enough to carry human weight. TrussFab achieves the large scale by complementing 3D print with plastic bottles.
+
+PDF: ../assets/documents/papers/2017-trussfab.pdf
+Project: https://hpi.de/baudisch/projects/trussfab.html
+Publication: https://dl.acm.org/doi/10.1145/3025453.3026016
+Video: https://www.youtube.com/watch?v=aoSzOL9k990
+
+### [9] Digital Mechanical Metamaterials
+
+Alexandra Ion, Ludwig Wall, Robert Kovacs, and Patrick Baudisch
+ACM CHI ‘17 (full paper)
+
+In this paper, we explore how to embody mechanical computation into 3D printed objects, i.e., without electronic sensors, actuators, or controllers typically used for this purpose.
+
+PDF: ../assets/documents/papers/2017-digital-mechanical-metamaterials.pdf
+Project: https://hpi.de/baudisch/projects/digital-mechanical-metamaterials.html
+Publication: https://dl.acm.org/doi/10.1145/3025453.3025624
+Video: https://www.youtube.com/watch?v=Jx5-Kb4_VKU
+
+### [8] Metamaterial Mechanisms
+
+Alexandra Ion, Johannes Frohnhofen, Ludwig Wall, Robert Kovacs, Mirela Alistar, Jack Lindsay, Pedro Lopes, Hsiang-Ting Chen, and Patrick Baudisch
+ACM UIST ‘16 (full paper)
+
+So far, metamaterials were understood as materials—we want to think of them as machines. We demonstrate metamaterial objects that perform a mechanical function.
+
+Award: Best Paper Honorable Mention
+PDF: ../assets/documents/papers/2016-metamaterial-mechanisms.pdf
+Project: https://hpi.de/baudisch/projects/metamaterial-mechanisms.html
+Publication: https://dl.acm.org/doi/10.1145/2984511.2984540
+Video: https://www.youtube.com/watch?v=lsTiWYSfPck
+
+### [7] Linespace: a Sense Making Platform for the Blind
+
+Saiganesh Swaminathan, Thijs Roumen, Robert Kovacs, David Stangl, Stefanie Mueller, Patrick Baudisch
+ACM CHI ‘16 (full paper)
+
+Linespace is a tactile display system for blind users. The foundation of our system is a large 140x100cm display area, on which the system creates raised tactile lines with the help of a 3D printer. The foot switch allows users to enter text and issue commands by talking to the computer.
+
+PDF: ../assets/documents/papers/2016-linespace.pdf
+Project: https://hpi.de/baudisch/projects/linespace.html
+Publication: https://dl.acm.org/doi/10.1145/2858036.2858245
+Video: https://www.youtube.com/watch?v=3S65lRE5rg8
+
+### [6] Protopiper: Physically Sketching Room-Sized Objects at Actual Scale
+
+Harshit Agrawal, Udayan Umapathi, Robert Kovacs, Johannes Frohnhofen, Hsiang-Ting Chen, Stefanie Mueller, Patrick Baudisch
+ACM UIST ‘15 (full paper)
+
+Protopiper is a computer aided, hand-held fabrication device that allows users to sketch room-sized objects at actual scale. The key idea behind protopiper is that it forms adhesive tape into tubes as its main building material, rather than extruded plastic or photopolymer line.
+
+Award: Best Demo Honorable Mention Award
+PDF: ../assets/documents/papers/2015-protopiper.pdf
+Project: https://hpi.de/baudisch/projects/protopiper.html
+Publication: https://dl.acm.org/doi/10.1145/2807442.2807505
+Video: https://www.youtube.com/watch?v=beRA4sIjxa8
+
+### [5] Patching Physical Objects
+
+Alexander Teibrich, Stefanie Mueller, François Guimbretière, Robert Kovacs, Stefan Neubert, and Patrick Baudisch
+ACM UIST ‘15 (full paper)
+
+Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.
+
+PDF: ../assets/documents/papers/2015-patching.pdf
+Project: https://hpi.de/baudisch/projects/patching-physical-objects.html
+Publication: https://dl.acm.org/doi/10.1145/2807442.2807467
+Video: https://www.youtube.com/watch?v=dO6FaZ38vF8
+
+### [4] TurkDeck: Physical Virtual Reality Based on People
+
+Lung-Pan Cheng, Thijs Roumen, Hannes Rantzsch, Sven Köhler, Patrick Schmidt, Robert Kovacs, Johannes Jasper, Jonas Kemper, and Patrick Baudisch
+ACM UIST ‘15 (full paper)
+
+TurkDeck is an immersive virtual reality system that reproduces not only what users see and hear, but also what users feel. TurkDeck creates these physical representations on the fly by making a group of human workers present and operate the props only when and where the user can actually reach them.
+
+PDF: ../assets/documents/papers/2015-turkdeck.pdf
+Project: https://hpi.de/baudisch/projects/turkdeck.html
+Publication: https://dl.acm.org/doi/10.1145/2807442.2807463
+Video: https://www.youtube.com/watch?v=8ZaC_kyF6wo
+
+## Other publications
+
+### [3] FormFab: Continuous Interactive Fabrication
+
+Stefanie Mueller, Anna Seufert, Huaishu Peng, Robert Kovacs, Kevin Reuss, François Guimbretière, Patrick Baudisch
+ACM TEI ‘19 (full paper)
+
+FormFab is an interactive fabrication system that can change a workpiece’s shape continuously while the user is interacting. This enables users to explore different sizes of a shape with a single interaction rather than in multiple turns. We accomplish this using a process called formative fabrication, which rather than adding or subtracting, reshapes the existing material. In our system, users interactively control a pneumatic air pump that applies either pressure or vacuum to a compliant thermoplastic sheet, thereby pushing the material outwards or pulling it inwards.
+
+PDF: ../assets/documents/papers/2019-formfab.pdf
+Project: https://hpi.de/baudisch/projects/formfab-towards-shape-exploration-in-interactive-fabrication.html
+Publication: https://dl.acm.org/doi/10.1145/3294109.3295620
+Video: https://www.youtube.com/watch?v=DsYxWn8pMG0
+
+### [2] Level-Ups: Motorized Stilts that Simulate Stair Steps in Virtual Reality
+
+Dominik Schmidt, Robert Kovacs, Vikram Mehta, Udayan Umapathi, Sven Köhler, Lung-Pan Cheng, Patrick Baudisch
+ACM CHI ‘15 (note paper)
+
+“Level-Ups” are computer-controlled stilts that allow virtual reality users to experience elevation in real-walking environment.
+
+PDF: ../assets/documents/papers/2015-level-ups.pdf
+Project: https://hpi.de/baudisch/projects/level-ups.html
+Publication: https://dl.acm.org/doi/10.1145/2702123.2702253
+Video: https://www.youtube.com/watch?v=K2Mjy8aIcQo
+
+### [1] PLC Guard: A Practical Defense Against Attacks on Cyber-Physical Systems
+
+Jan-Ole Malchow, Daniel Marzin, Johannes Klick, Robert Kovacs, and Volker Roth
+IEEE CNS ‘15 (journal article)
+
+Adversaries can then analyze and modify the code and load it back onto the PLC in order to perform sabotage. This process can be performed online or it can be automated by means of malware that infects engineering workstations, similar to Stuxnet.
+
+PDF: ../assets/documents/papers/2015-plc-guard.pdf
+
+Publication: https://ieeexplore.ieee.org/abstract/document/7346843
+Video: https://www.youtube.com/watch?v=2XbrghRCWts
+
+## Art
+
+### ad infinitum: a parasite that lives off human energy
+
+Pedro Lopez, Robert Kovacs, Alexandra Ion, David Lindlbauer, and Patrick Baudisch
+Ars Electronica
+
+Ad infinitum is a parasitical entity which lives untethered and off the grid. This parasite reverses the dominant role that mankind has with respect to technologies: the parasite shifts humans from “users” to “used”.
+Exhibited at:
+- World Economic Forum, San Francisco, CA, U.S. 2018
+- Ars Electronica, Linz, Austria 2017
+- Science Gallery, Dublin, Ireland 2017
+- Natural History Museum, Bern, Switzerland 2016.
+
+
+Project: https://hpi.de/baudisch/projects/ad-infinitum.html
+
+Video: https://www.youtube.com/watch?v=Dge_-Oki8a4

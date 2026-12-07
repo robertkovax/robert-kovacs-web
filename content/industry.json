@@ -1,0 +1,43 @@
+{
+  "label": "Industry",
+  "title": "Robert Kovacs — HCI, Robotics, Fabrication & Haptics",
+  "description": "Robert Kovacs works across robotics, personal fabrication, haptics, and human-computer interaction, with experience at Microsoft Research, Interactive-Scape, and nFrontier.",
+  "bio": "I am a postdoctoral researcher at Freie Universität Berlin and completed my PhD at the Hasso Plattner Institute’s HCI Lab, advised by Patrick Baudisch. My industry experience includes Microsoft Research (intern), Interactive-Scape GmbH, and nFrontier GmbH.",
+  "bioLinks": [
+    {
+      "label": "Freie Universität Berlin",
+      "url": "https://www.mi.fu-berlin.de/inf/groups/ag-si/members/kovacs.html"
+    },
+    {
+      "label": "Hasso Plattner Institute",
+      "url": "https://hpi.de/baudisch/"
+    },
+    {
+      "label": "Patrick Baudisch",
+      "url": "https://patrickbaudisch.com/"
+    },
+    {
+      "label": "Interactive-Scape GmbH",
+      "url": "https://www.interactive-scape.com/"
+    },
+    {
+      "label": "nFrontier GmbH",
+      "url": "https://www.nfrontier.de/"
+    }
+  ],
+  "researchStatement": {
+    "title": "Research statement",
+    "image": {
+      "local": "assets/images/robert-kovacs-humanoid.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Robert Kovacs working with a humanoid robot in a robotics laboratory."
+    },
+    "paragraphs": [
+      "In my research, I create the technology for human-scale, load-bearing animatronic structures.",
+      "I started by developing tools for building *static* structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses (full paper at CHI '17). We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied, full paper at UIST '23).",
+      "With TrussFormer (full paper at UIST '18) and now AirForce (full paper at CHI '26), I introduced actuation, resulting in animated animatronic structures. With Trusscillator (full paper at UIST '21), I started to explore dynamic systems, something I am currently continuing towards the more general form of large-scale mass-spring-damper systems. This will form the basis for upcoming research in large-scale humanoid robotics."
+    ]
+  },
+  "paperSummaries": {}
+}

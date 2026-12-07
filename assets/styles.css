@@ -33,6 +33,9 @@ h1 { margin: 0 0 16px; font-size: var(--font-size-name); line-height: 1.05; lett
 .topics { margin-bottom: 14px; font-size: var(--font-size-body); color: var(--muted); letter-spacing: -.01em; }
 .profile-bio { max-width: 65ch; margin: 0 0 16px; font-size: var(--font-size-body); line-height: 1.65; color: var(--muted); }
 .profile-bio a { color: var(--ink); text-decoration-thickness: 1px; }
+.profile-academia .profile-bio { max-width: none; }
+.profile-thesis { margin: 0 0 12px; color: var(--muted); font-size: var(--font-size-small); }
+.profile-thesis a { color: var(--ink); }
 .profile-links { display: flex; flex-wrap: wrap; gap: 5px 20px; align-items: center; font-size: var(--font-size-small); }
 .profile-links a { min-height: 36px; display: inline-flex; align-items: center; }
 .email { margin: 15px 0 0; font-size: var(--font-size-body); color: var(--muted); }
@@ -48,6 +51,8 @@ h2 { font-size: var(--font-size-section); letter-spacing: -.035em; line-height: 
 .statement-copy p { margin: 0 0 1em; }
 .statement-copy p:first-child { color: var(--ink); font-size: 1.125rem; font-weight: 600; }
 .statement-copy p:last-child { margin-bottom: 0; }
+.mission-copy { margin: 0; font-size: var(--font-size-body); line-height: 1.7; color: var(--muted); }
+.mission-lead { color: var(--ink); font-weight: 650; }
 .paper { display: grid; grid-template-columns: minmax(220px, 38%) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: start; padding: 28px 0; border-top: 1px solid var(--line); scroll-margin-top: 26px; }
 .paper:last-child { padding-bottom: 0; }
 .paper-image { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; background: #fff; border-radius: 3px; overflow: hidden; }
