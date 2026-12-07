@@ -16,7 +16,7 @@ I am currently a postdoc at Freie Universität Berlin with Volker Roth. I comple
 - [github](https://github.com/robertkovax)
 - PhD Thesis: [Human-Scale Personal Fabrication](../assets/documents/human-scale-personal-fabrication.pdf); [DOI](https://doi.org/10.25932/publishup-55539).
 
-## Mission: human-scale robotics
+## mission
 
 I create the technology for human-scale, load-bearing animatronic and robotic structures. I started by developing tools for building static structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses. We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied). With TrussFormer and now AirForce, I introduced actuation, resulting in animated animatronic structures. With Trusscillator, I started to explore dynamic systems, something I am currently continuing towards the more general form of large-scale mass-spring-damper systems. The combination of all of these projects forms the basis for my current research on large-scale humanoid robotics.
 
@@ -25,4 +25,4 @@ I create the technology for human-scale, load-bearing animatronic and robotic st
 - [Complete page content](../academia/llms-full.txt): Project summaries, authors, venues, awards, and links.
 - [Publications JSON](../academia/publications.json): Publication metadata, including complete original descriptions.
 
-This page is the academia version. Source publication content was imported from https://robertkovax.com/ on 2026-12-06. Paper numbers descend from 23 to 1 in page order.
+This page is the academia version. Source publication content was imported from https://robertkovax.com/ on 2026-12-06. CHI/UIST full papers are numbered from 20 to 1; other publications are numbered separately from 3 to 1.

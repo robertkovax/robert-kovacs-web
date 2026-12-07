@@ -35,7 +35,8 @@ test('distinguishes CHI/UIST full papers from the CHI note and other venues', ()
   const {groups,publications} = publicationGroups(data,'academia');
   assert.deepEqual(groups.map(group => group.papers.length),[20,3]);
   assert.equal(new Set(publications.map(paper => paper.id)).size,23);
-  assert.deepEqual(publications.map(paper => paper.number),Array.from({length:23},(_,index)=>23-index));
+  assert.deepEqual(groups[0].papers.map(paper => paper.number),Array.from({length:20},(_,index)=>20-index));
+  assert.deepEqual(groups[1].papers.map(paper => paper.number),[3,2,1]);
 });
 
 test('academic summaries do not overwrite full descriptions or the industry version', () => {

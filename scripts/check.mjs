@@ -51,7 +51,9 @@ for (const route of plan.routes) {
   const papers = articles.filter(article => paperIds.has(article.id));
   assert.equal(papers.length,23,'Missing publication in '+file);
   assert.equal(new Set(papers.map(paper => paper.id)).size,23,'Duplicate publication in '+file);
-  assert.deepEqual(papers.map(paper => Number(paper.html.match(/class="paper-number">\[(\d+)\]/)?.[1])),Array.from({length:23},(_,index)=>23-index),'Paper numbers should descend continuously in '+file);
+  const expectedNumbers = academic ? [...Array.from({length:20},(_,index)=>20-index),3,2,1] : Array.from({length:23},(_,index)=>23-index);
+  assert.deepEqual(papers.map(paper => Number(paper.html.match(/class="paper-number">\[(\d+)\]/)?.[1])),expectedNumbers,'Incorrect publication numbering in '+file);
+  assert.deepEqual(exported.publications.map(paper => paper.number),expectedNumbers,'JSON numbering differs from '+file);
   assert.deepEqual(exported.publications.map(paper => paper.id),papers.map(paper => paper.id),'JSON order differs from '+file);
   assert.equal(exported.audience,route.audience,'Incorrect exported audience');
   for (const paper of exported.publications) {
@@ -110,12 +112,13 @@ for (const route of plan.routes) {
     assert(/class="profile-links"[^>]*>[\s\S]*href="mailto:[^"]+"[^>]*>email<\/a>[\s\S]*?<\/nav>/.test(header),'Email should be in the professional links row');
     const mission = html.match(/<section id="mission"[\s\S]*?<\/section>/)[0];
     assert.equal((mission.match(/<p\b/g) || []).length,1,'Mission should be one paragraph');
-    assert(/<h2\b[^>]*>Mission[^<]*robotics<\/h2>/i.test(mission),'Mission title should mention robotics');
+    assert(mission.includes('<h2 id="mission-title">mission</h2>'),'Mission title should be mission');
     assert(!/<img\b/.test(mission),'Academic mission should be text only');
     for (const name of ['TrussFab','AirTied','TrussFormer','AirForce','Trusscillator']) assert(mission.includes('href="#'+name.toLowerCase()+'"'),'Mission project link is missing: '+name);
-    for (const id of ['5dof-laser-cutting','packer']) {
+    for (const id of Object.keys(view.paperSummaries)) {
       const paper = papers.find(paper => paper.id === id);
-      assert(paper.html.includes(view.paperSummaries[id]),'Academic abstract should use its short summary: '+id);
+      const visibleText = view.paperSummaries[id].replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
+      assert(paper.html.includes(visibleText),'Academic abstract should use its short summary: '+id);
       assert(view.paperSummaries[id].length < 230,'Academic summary is too long: '+id);
     }
   } else {

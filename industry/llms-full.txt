@@ -40,7 +40,7 @@ Google Scholar: 2,120 citations. Last successful refresh: 7 December 2026.
 ### [23] AirForce: Personal Fabrication of Large-Scale, Load-Bearing Animatronics Structures from a Single Tube
 
 Lukas Rambold, Robert Kovacs, Min Deng, Antonius Naumann, Konrad Gerlach, Horatio Montero Hamkins, Helena Lendowski, Chiao Fang, Shohei Katakura, Conrad Lempert, Muhammad Abdullah, Patrick Baudisch
-ACM CHI ’26 (full paper)
+full paper ACM CHI ’26
 
 AirForce is a fabrication system that enables users to create large, load-bearing animated structures from a single continuous tube. It replaces traditional truss elements with folded tube segments and integrates pneumatic actuators into the same tube, enabling full structures to be built, animated, unfolded, and refolded with 100% material reuse. The system introduces three integrated variants of pneumatic actuators: Buckling actuators for long push motions, Muscle actuators for pulling, Telescoping actuators for high-force output.
 
@@ -54,7 +54,7 @@ Video: https://youtu.be/NCLVuk_jzOQ
 ### [22] AirTied: Automatic Personal Fabrication of Truss Structures
 
 Lukas Rambold, Robert Kovacs, Conrad Lempert, Muhammad Abdullah, Helena Lendowski, Lukas Fritzsche, Martin Taraz, and Patrick Baudisch
-ACM UIST ’23 (full paper)
+full paper ACM UIST ’23
 
 AirTied is a device that fabricates truss structures in a fully automatic fashion. AirTied achieves this by unrolling a 20cm-wide inflatable plastic tube and tying nodes into it. AirTied creates nodes by holding onto a segment of tube, stacking additional tube segments on top of it, tying them up, and releasing the result. The resulting structures are material-efficient and light as well as sturdy, as we demonstrate by creating a 6m-tower. Unlike the prior art, AirTied requires no scaffolding and no building blocks, bringing automated truss construction into the reach of personal fabrication.
 
@@ -66,7 +66,7 @@ Video: https://www.youtube.com/watch?v=old54MtTius
 ### [21] Trusscillator: a System for Fabricating Human-Scale Human-Powered Oscillating Devices
 
 Robert Kovacs, Lukas Rambold, Lukas Fritzsche, Dominik Meier, Jotaro Shigeyama, Shohei Katakura, Ran Zhang, Patrick Baudisch
-ACM UIST ’21 (full paper)
+full paper ACM UIST ’21
 
 Trusscillator is an end-to-end system that allows non-engineers to create human-scale human-powered devices that perform oscillatory movements, such as playground equipment, workout devices, and interactive kinetic installations.
 
@@ -79,7 +79,7 @@ Video: https://www.youtube.com/watch?v=g3xVaJlhXsQ
 ### [20] TrussFormer: 3D Printing Large Kinetic Structures
 
 Robert Kovacs, Alexandra Ion, Pedro Lopes, Tim Oesterreich, Johannes Filter, Philip Otto, Tobias Arndt, Nico Ring, Melvin Witte, Anton Synytsia, and Patrick Baudisch
-ACM UIST ’18 (full paper)
+full paper ACM UIST ’18
 
 TrussFormer is an integrated end-to-end system that allows users to 3D print large-scale kinetic structures, i.e., structures that involve motion and are subject to inertial forces.
 
@@ -92,7 +92,7 @@ Video: https://www.youtube.com/watch?v=uqOLVrR7FTo
 ### [19] TrussFab: Fabricating Sturdy Large-Scale Structures on Desktop 3D Printers
 
 Robert Kovacs, Anna Seufert, Ludwig Wall, Hsiang-Ting Chen, Florian Meinel, Willi Müller, Si-jing You, Maximilian Brehm, Jonathan Striebel, Yannis Kommana, Alexander Popiak, Thomas Bläsius, and Patrick Baudisch
-ACM CHI ’17 (full paper)
+full paper ACM CHI ’17
 
 TrussFab is an integrated end-to-end system that allows users to fabricate large scale structures that are sturdy enough to carry human weight. TrussFab achieves the large scale by complementing 3D print with plastic bottles.
 
@@ -104,7 +104,7 @@ Video: https://www.youtube.com/watch?v=aoSzOL9k990
 ### [18] Protopiper: Physically Sketching Room-Sized Objects at Actual Scale
 
 Harshit Agrawal, Udayan Umapathi, Robert Kovacs, Johannes Frohnhofen, Hsiang-Ting Chen, Stefanie Mueller, Patrick Baudisch
-ACM UIST ‘15 (full paper)
+full paper ACM UIST ‘15
 
 Protopiper is a computer aided, hand-held fabrication device that allows users to sketch room-sized objects at actual scale. The key idea behind protopiper is that it forms adhesive tape into tubes as its main building material, rather than extruded plastic or photopolymer line.
 
@@ -119,7 +119,7 @@ Video: https://www.youtube.com/watch?v=beRA4sIjxa8
 ### [17] The Future of 5DOF Laser Cutting Is Personal
 
 Antonius Naumann, Chiao Fang, Lukas Rambold, Martin Taraz, Tom Haas, Jonas Baron, Katharina Posegga, Edgar Bennemann, Corvin Kögler, Leonard Hinrich del Federico, Julian Arnold, Gustav Ahlgrimm, Shohei Katakura, Muhammad Abdullah, Robert Kovacs, Patrick Baudisch
-ACM UIST ’26 (full paper)
+full paper ACM UIST ’26
 
 There has been a recent advent of diode-based laser cutters and a significant uptake among makers. In this paper, we reason that this new technology will also lower the bar for making laser cutters capable of tilting their heads, creating the opportunity to bring 5DOF laser cutting to makers. We anticipate this evolution and present a prototype of a diode-based 5DOF laser cutter built on technology available to makers today. Using this prototype, we explore how to embed 5DOF cutting into makers’ existing software ecosystem to ease adoption. We tackle this by starting from a popular toolchain and then, step-by-step, extending every program, file format, and workflow to 5DOF: We present a 5DOF variant of SVG, we extend Adobe Illustrator with a plugin, and we present a converter for 3D models. We then use our prototype and toolchain to explore what future makers might fabricate using such machines, including hidden joints that provide models with a clean look, load-bearing joints that take 5.8x times higher loads, and cut-in-place mechanisms.
 
@@ -132,7 +132,7 @@ Video: https://www.youtube.com/watch?v=bcIeLUIujQk
 ### [16] PÅCKER: Making Large Laser-Cut Objects Easy-to-Store and Transport
 
 Shohei Katakura, Chiao Fang, Lukas Rambold, Martin Taraz, Lino Hellige, Robert Kovacs, Muhammad Abdullah, Patrick Baudisch
-ACM UIST ’26(full paper)
+full paper ACM UIST ’26
 
 PÅCKER is a software tool that makes large, laser-cut 3D objects efficient to pack and ship. Inspired by modern flat-pack furniture, PÅCKER achieves this by decomposing 3D models into multiple 3D components. Components are pre-assembled at the vendor’s site, shipped efficiently (since components tend to be convex, they pack well), and post-assembled IKEA-style at the receiver’s site. PÅCKER users decompose models using our custom split tool, which requires them to specify only where to split the model; the tool then automatically selects the most suitable split plane and connector type.
 
@@ -144,7 +144,7 @@ Video: https://www.youtube.com/watch?v=EMKwC1vIGPE
 ### [15] Kerfmeter: Automatic Kerf Calibration for Laser Cutting
 
 Shohei Katakura, Martin Taraz, Muhammad Abdullah, Paul Methfessel, Lukas Rambold, Robert Kovacs, and Patrick Baudisch
-ACM CHI ‘23 (full paper)
+full paper ACM CHI ‘23
 
 Kerfmeter is a hardware + software device that automatically determines how much material the laser cutter burns off, also known as kerf. Its knowledge about kerf allows Kerfmeter to make the joints of laser cut 3D models fit together with just the right tension, i.e., loose enough to allow for comfortable assembly, yet tight enough to hold parts together without glue—all this without user interaction.
 
@@ -156,7 +156,7 @@ Video: https://www.youtube.com/watch?v=OzHA5NxhfuA
 ### [14] Fastforce: Real-Time Reinforcement of Laser-Cut Structures
 
 Muhammad Abdullah, Martin Taraz, Yannis Kommana, Shohei Katakura, Robert Kovacs, Jotaro Shigeyama, Thijs Roumen, and Patrick Baudisch
-ACM CHI ‘21 (full paper)
+full paper ACM CHI ‘21
 
 fastForce is a software tool that detects structural flaws in laser cut 3D models and fixes them by introducing additional plates into the model. It fixes structural issues in real-time, while users stay focused on editing their models and without ever becoming aware of any structural issues.
 
@@ -168,7 +168,7 @@ Video: https://www.youtube.com/watch?v=oMBZPJQuwBQ
 ### [13] Haptic PIVOT: On-Demand Handhelds in VR
 
 Robert Kovacs, Eyal Ofek, Mar Gonzalez Franco, Alexa Fay Siu, Sebastian Marwecki, Christian Holz, Mike Sinclair
-ACM UIST ’20 (full paper)
+full paper ACM UIST ’20
 
 PIVOT is a wrist-worn haptic device that renders virtual objects into the user’s hand on demand. Its simple design comprises a single actuated joint that pivots a haptic handle into and out of the user’s hand, rendering the haptic sensations of grasping, catching, or throwing an object – anywhere in space.
 
@@ -181,7 +181,7 @@ US Patent US11003247B1: https://patents.google.com/patent/US11003247B1/en
 ### [12] Virtual Reality Without Vision: A Haptic and Auditory White Cane to Navigate Complex Virtual Worlds
 
 Alexa F. Siu, Mike Sinclair, Robert Kovacs, Eyal Ofek, Christian Holz, Ed Cutrell
-ACM CHI ‘20 (full paper)
+full paper ACM CHI ‘20
 
 How might virtual reality (VR) aid a blind person in familiarization with an unexplored space? Exploring the design of immersive VR experiences accessible to blind people with the goal of facilitating orientation and mobility training.
 
@@ -194,7 +194,7 @@ Video: https://www.youtube.com/watch?v=rIuJuRvnOEw
 ### [11] Kyub: a 3D Editor for Modeling Laser-Cut Objects
 
 Patrick Baudisch , Arthur Silber, Yannis Kommana, Milan Gruner, Ludwig Wall, Kevin Reuss, Lukas Heilman, Robert Kovacs, Daniel Rechlitz, and Thijs Roumen
-ACM CHI ‘19 (full paper)
+full paper ACM CHI ‘19
 
 Kyub is an interactive editing system for laser cutting. Unlike earlier systems, kyub affords constructing closed box structures by stacking cubic shaped primitives –boxels. This interaction provides the strong affordance and ease of use of a voxel-based editor, while building with boxels ensures the structural stability.
 
@@ -206,7 +206,7 @@ Video: https://www.youtube.com/watch?v=7QXbwj9nT9Y
 ### [10] FormFab: Continuous Interactive Fabrication
 
 Stefanie Mueller, Anna Seufert, Huaishu Peng, Robert Kovacs, Kevin Reuss, François Guimbretière, Patrick Baudisch
-ACM TEI ‘19 (full paper)
+full paper ACM TEI ‘19
 
 FormFab is an interactive fabrication system that can change a workpiece’s shape continuously while the user is interacting. This enables users to explore different sizes of a shape with a single interaction rather than in multiple turns. We accomplish this using a process called formative fabrication, which rather than adding or subtracting, reshapes the existing material. In our system, users interactively control a pneumatic air pump that applies either pressure or vacuum to a compliant thermoplastic sheet, thereby pushing the material outwards or pulling it inwards.
 
@@ -218,7 +218,7 @@ Video: https://www.youtube.com/watch?v=DsYxWn8pMG0
 ### [9] Metamaterial Textures
 
 Alexandra Ion, Robert Kovacs, Oliver S. Schneider, Pedro Lopes, and Patrick Baudisch
-ACM CHI ‘18 (full paper)
+full paper ACM CHI ‘18
 
 Metamaterial textures are 3D printed surface geometries that can perform a controlled transition between two or more textures. Metamaterial textures are integrated into 3D printed objects and allow designing how the object interacts with the environment and the user’s tactile sense.
 
@@ -230,7 +230,7 @@ Video: https://www.youtube.com/watch?v=-yF4iqbU4qk
 ### [8] DualPanto: a Haptic Device That Enables Blind Users to Continuously Interact with Virtual Worlds
 
 Oliver Schneider, Jotaro Shigeyama, Robert Kovacs, Thijs Jan Roumen, Sebastian Marwecki, Nico Boeckhoff, Daniel Amadeus Gloeckner, Jonas Bounama, Patrick Baudisch
-ACM UIST ‘18 (full paper)
+full paper ACM UIST ‘18
 
 DualPanto is a haptic device that enables blind users to continuously track the absolute position of moving objects in spatial virtual environments, as is the case in sports or shooter games.
 
@@ -243,7 +243,7 @@ US11510817B2: https://patents.google.com/patent/US20200345553A1/en
 ### [7] Digital Mechanical Metamaterials
 
 Alexandra Ion, Ludwig Wall, Robert Kovacs, and Patrick Baudisch
-ACM CHI ‘17 (full paper)
+full paper ACM CHI ‘17
 
 In this paper, we explore how to embody mechanical computation into 3D printed objects, i.e., without electronic sensors, actuators, or controllers typically used for this purpose.
 
@@ -255,7 +255,7 @@ Video: https://www.youtube.com/watch?v=Jx5-Kb4_VKU
 ### [6] Metamaterial Mechanisms
 
 Alexandra Ion, Johannes Frohnhofen, Ludwig Wall, Robert Kovacs, Mirela Alistar, Jack Lindsay, Pedro Lopes, Hsiang-Ting Chen, and Patrick Baudisch
-ACM UIST ‘16 (full paper)
+full paper ACM UIST ‘16
 
 So far, metamaterials were understood as materials—we want to think of them as machines. We demonstrate metamaterial objects that perform a mechanical function.
 
@@ -268,7 +268,7 @@ Video: https://www.youtube.com/watch?v=lsTiWYSfPck
 ### [5] Linespace: a Sense Making Platform for the Blind
 
 Saiganesh Swaminathan, Thijs Roumen, Robert Kovacs, David Stangl, Stefanie Mueller, Patrick Baudisch
-ACM CHI ‘16 (full paper)
+full paper ACM CHI ‘16
 
 Linespace is a tactile display system for blind users. The foundation of our system is a large 140x100cm display area, on which the system creates raised tactile lines with the help of a 3D printer. The foot switch allows users to enter text and issue commands by talking to the computer.
 
@@ -280,7 +280,7 @@ Video: https://www.youtube.com/watch?v=3S65lRE5rg8
 ### [4] Patching Physical Objects
 
 Alexander Teibrich, Stefanie Mueller, François Guimbretière, Robert Kovacs, Stefan Neubert, and Patrick Baudisch
-ACM UIST ‘15 (full paper)
+full paper ACM UIST ‘15
 
 Personal fabrication is currently a one-way process: once an object has been fabricated with a 3D printer, it cannot be changed anymore. In this paper, we propose a different approach: instead of re-printing the entire object from scratch, we suggest patching the existing object to reflect the next design iteration.
 
@@ -292,7 +292,7 @@ Video: https://www.youtube.com/watch?v=dO6FaZ38vF8
 ### [3] Level-Ups: Motorized Stilts that Simulate Stair Steps in Virtual Reality
 
 Dominik Schmidt, Robert Kovacs, Vikram Mehta, Udayan Umapathi, Sven Köhler, Lung-Pan Cheng, Patrick Baudisch
-ACM CHI ‘15 (note paper)
+note paper ACM CHI ‘15
 
 “Level-Ups” are computer-controlled stilts that allow virtual reality users to experience elevation in real-walking environment.
 
@@ -304,7 +304,7 @@ Video: https://www.youtube.com/watch?v=K2Mjy8aIcQo
 ### [2] TurkDeck: Physical Virtual Reality Based on People
 
 Lung-Pan Cheng, Thijs Roumen, Hannes Rantzsch, Sven Köhler, Patrick Schmidt, Robert Kovacs, Johannes Jasper, Jonas Kemper, and Patrick Baudisch
-ACM UIST ‘15 (full paper)
+full paper ACM UIST ‘15
 
 TurkDeck is an immersive virtual reality system that reproduces not only what users see and hear, but also what users feel. TurkDeck creates these physical representations on the fly by making a group of human workers present and operate the props only when and where the user can actually reach them.
 
@@ -316,7 +316,7 @@ Video: https://www.youtube.com/watch?v=8ZaC_kyF6wo
 ### [1] PLC Guard: A Practical Defense Against Attacks on Cyber-Physical Systems
 
 Jan-Ole Malchow, Daniel Marzin, Johannes Klick, Robert Kovacs, and Volker Roth
-IEEE CNS ‘15 (journal article)
+journal article IEEE CNS ‘15
 
 Adversaries can then analyze and modify the code and load it back onto the PLC in order to perform sabotage. This process can be performed online or it can be automated by means of malware that infects engineering workstations, similar to Stuxnet.
 

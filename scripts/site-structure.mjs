@@ -1,5 +1,5 @@
 const chronological = (a, b) => b.year - a.year || b.number - a.number;
-export const isChiUistFullPaper = paper => /\bACM (?:CHI|UIST)\b/.test(paper.venue) && /\(full paper\)/i.test(paper.venue);
+export const isChiUistFullPaper = paper => /\bACM (?:CHI|UIST)\b/.test(paper.venue) && /\bfull paper\b/i.test(paper.venue);
 
 export function createSitePlan(data, defaultPage = data.defaultPage || 'academia') {
   if (!['academia', 'industry'].includes(defaultPage)) throw new Error('defaultPage must be academia or industry.');
@@ -48,8 +48,8 @@ export function publicationGroups(data, audience, summaries = {}) {
     ];
   } else throw new Error('Unknown audience: ' + audience);
   let index = 0;
-  groups = groups.map(group => ({...group,papers:group.papers.map(paper => ({
-    ...paper, sourceNumber:paper.number, number:data.publications.length - index++, ...(summaries[paper.id] ? {summary:summaries[paper.id]} : {})
+  groups = groups.map(group => ({...group,papers:group.papers.map((paper,groupIndex) => ({
+    ...paper, sourceNumber:paper.number, number:audience === 'academia' ? group.papers.length - groupIndex : data.publications.length - index++, ...(summaries[paper.id] ? {summary:summaries[paper.id]} : {})
   }))}));
   return {groups,publications:groups.flatMap(group => group.papers)};
 }

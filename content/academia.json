@@ -43,7 +43,7 @@
     }
   ],
   "mission": {
-    "title": "Mission: human-scale robotics",
+    "title": "mission",
     "lead": "I create the technology for human-scale, load-bearing animatronic and robotic structures.",
     "body": "I started by developing tools for building *static* structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses. We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied). With TrussFormer and now AirForce, I introduced actuation, resulting in animated animatronic structures. With Trusscillator, I started to explore dynamic systems, something I am currently continuing towards the more general form of large-scale mass-spring-damper systems.",
     "outlook": "The combination of all of these projects forms the basis for my current research on large-scale humanoid robotics.",
@@ -56,6 +56,18 @@
   },
   "paperSummaries": {
     "5dof-laser-cutting": "A maker-accessible 5DOF laser cutter and software toolchain for fabricating 3D objects with hidden joints, stronger connections, and cut-in-place mechanisms.",
-    "packer": "PÅCKER helps users split large laser-cut objects into compact components for storage and transport. It automatically chooses split planes and connectors for easy reassembly."
+    "packer": "PÅCKER helps users split large laser-cut objects into compact components for storage and transport. It automatically chooses split planes and connectors for easy reassembly.",
+    "airforce": "AirForce creates large, load-bearing animated structures from a single tube with integrated pneumatic actuators. Structures can be unfolded and refolded with full material reuse.",
+    "airtied": "AirTied automatically fabricates lightweight, sturdy truss structures by folding and tying an inflatable tube, including a six-meter tower built without scaffolding or separate building blocks.",
+    "kerfmeter": "Kerfmeter automatically measures the material removed during laser cutting and calibrates joints for easy assembly and a secure, glue-free fit.",
+    "fastforce": "fastForce detects and reinforces structural weak points in laser-cut 3D models in real time, automatically adding plates while users focus on their designs.",
+    "pivot": "PIVOT is a wrist-worn haptic device that pivots a handle into the hand on demand, simulating grasping, catching, and throwing virtual objects.",
+    "kyub": "Kyub is a 3D editor for laser-cut objects. Users stack cubic building blocks to model closed box structures with the ease of voxel editing and built-in structural stability.",
+    "metamaterial-textures": "Metamaterial textures are 3D-printed surfaces that switch between textures, allowing designers to control how objects interact with their surroundings and the user's sense of touch.",
+    "protopiper": "Protopiper is a handheld fabrication device for sketching room-sized objects at actual scale. It forms adhesive tape into tubes that serve as lightweight building material.",
+    "patching": "Patching lets users revise existing 3D-printed objects by modifying them to match the next design iteration, avoiding the need to reprint the entire object.",
+    "linespace": "Linespace is a large tactile display for blind users. A 3D printer draws raised lines on a 140 × 100 cm surface, while speech input supports text and commands.",
+    "turkdeck": "TurkDeck creates physical sensations in immersive VR by coordinating human workers who present and operate props only where and when users can reach them.",
+    "formfab": "FormFab lets users interactively reshape thermoplastic sheets with pressure and vacuum, exploring different forms continuously by reshaping existing material."
   }
 }
