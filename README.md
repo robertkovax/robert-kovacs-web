@@ -25,9 +25,9 @@ Rebuild after editing source files; direct edits to generated HTML will be overw
 
 ## Analytics
 
-Both content pages use the GA4 property configured in `content/site.json` under `analytics`. Google Analytics loads only after a visitor accepts analytics. The Accept/Reject banner remembers the choice for 180 days on the same origin; the footer's **Analytics settings** button lets visitors change it. Withdrawing consent clears Analytics cookies and reloads the page to stop the loaded Google tag. The site remains usable without JavaScript.
+Both content pages use the GA4 property configured in `content/site.json` under `analytics`. Analytics starts automatically on the configured production hostnames, without a consent banner. Local and file previews send no Analytics events.
 
-Tracking is restricted to the configured production hostnames, so local and file previews send no Analytics events. Advertising consent stays denied, and Google signals and advertising personalization are disabled in the tag configuration. Remove the `analytics` configuration to omit the banner and script entirely.
+Advertising consent defaults to denied, and Google signals and advertising personalization are disabled in the tag configuration. No custom events or User-ID are added. GA4's automatic events and any enhanced measurement enabled in the existing web stream are controlled through Google Analytics. Remove the `analytics` configuration to omit the script entirely.
 
 ## License and content rights
 

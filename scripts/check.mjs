@@ -82,12 +82,11 @@ for (const route of plan.routes) {
   const runtimeScripts = [...html.matchAll(/<script\b(?! type="application\/ld\+json")[^>]*>/g)].map(match => match[0]);
   assert.equal(runtimeScripts.length,data.analytics?.measurementId ? 1 : 0,'Only optional analytics JavaScript should run in '+file);
   if (data.analytics?.measurementId) {
-    assert(runtimeScripts[0].includes('defer src="../assets/analytics.js"'),'Analytics should use the local deferred consent script');
+    assert(runtimeScripts[0].includes('defer src="../assets/analytics.js"'),'Analytics should use the local deferred script');
     assert(runtimeScripts[0].includes('data-measurement-id="'+data.analytics.measurementId+'"'),'Incorrect GA4 measurement ID');
-    assert(!html.includes('src="https://www.googletagmanager.com/'),'Google tags must wait for analytics consent');
-    assert(/id="analytics-consent"[^>]*hidden/.test(html),'Consent controls should remain hidden when JavaScript is unavailable');
-    assert(html.includes('id="analytics-settings" hidden'),'Analytics preferences should be accessible from the footer');
+    assert(runtimeScripts[0].includes('data-hosts="'+data.analytics.hosts.join(',')+'"'),'Incorrect production analytics hosts');
   }
+  assert(!/analytics-consent|analytics-settings/.test(html),'The analytics banner and settings button should stay removed');
   assert(!/freight\.cargo|static\.cargo/.test(html),'Images should be local');
   assert(!/assets\/images\/airforce-(?:demo|award)/.test(html),'Standalone award photos should stay removed');
   const airforce = papers.find(paper => paper.id === 'airforce');

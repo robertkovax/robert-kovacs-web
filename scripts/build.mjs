@@ -47,7 +47,7 @@ export async function build(options = {}) {
       const expression = replacements.length ? new RegExp('('+[...byLabel.keys()].sort((a,b)=>b.length-a.length).map(escapePattern).join('|')+')','g') : null;
       return (expression ? value.split(expression) : [value]).map(part => byLabel.has(part) ? link(byLabel.get(part),part) : escape(part).replace(/\*([^*]+)\*/g,'<em>$1</em>')).join('');
     };
-    const missionLinks = projectNames.map(name => ({label:name,url:'#'+name.toLowerCase()}));
+    const missionLinks = [...projectNames.map(name => ({label:name,url:'#'+name.toLowerCase()})),...(view.mission?.links || [])];
     const {groups,publications} = publicationGroups(data,route.audience,view.paperSummaries);
     const statementText = academic
       ? [view.mission.lead,view.mission.body,view.mission.outlook].join(' ').replace(/\*([^*]+)\*/g,'$1')
@@ -89,7 +89,7 @@ export async function build(options = {}) {
     const mission = academic ? `<section id="mission" aria-labelledby="mission-title">
     <span id="research-statement" aria-hidden="true"></span>
     <h2 id="mission-title">${escape(view.mission.title)}</h2>
-    <p class="mission-copy"><strong class="mission-lead">${escape(view.mission.lead)}</strong> ${inline(view.mission.body,missionLinks)} ${escape(view.mission.outlook)}</p>
+    <p class="mission-copy"><strong class="mission-lead">${escape(view.mission.lead)}</strong> ${inline(view.mission.body,missionLinks)} ${inline(view.mission.outlook,missionLinks)}</p>
   </section>` : `<section id="research-statement" aria-labelledby="research-statement-title"><h2 id="research-statement-title">${escape(view.researchStatement.title)}</h2><div class="statement-layout"><figure class="statement-photo">${image(view.researchStatement.image,view.researchStatement.image.alt)}</figure><div class="statement-copy">${view.researchStatement.paragraphs.map(paragraph => `<p>${inline(paragraph,missionLinks)}</p>`).join('\n')}</div></div></section>`;
     const sectionNav = academic ? '' : `<nav class="section-nav" aria-label="On this page">${[['#research-statement','Research statement'],['#research','Large scale fabrication'],['#other-papers','Other papers'],['#robotics','Robotics R&D'],['#art','Art projects']].map(([href,label]) => link(href,label)).join('\n')}</nav>`;
     const paperSections = groups.map(group => `<section id="${group.id}" aria-labelledby="${group.id}-title"><h2 id="${group.id}-title">${escape(group.title)}</h2>${academic && group.id === 'other-publications' ? '<span id="other-papers" aria-hidden="true"></span>' : ''}${group.papers.map((paper,index) => (!academic && group.id === 'research' && index === 2 ? thesisBlock : '')+renderPaper(paper)).join('\n')}</section>`).join('\n');
@@ -149,11 +149,7 @@ export async function build(options = {}) {
   ${paperSections}
   ${projectSections}
 </main>
-<footer class="site-footer"><div class="footer-inner"><p>© 2026 Robert Kovacs</p><nav class="footer-links" aria-label="Footer">${link(route.path+'llms.txt','Text overview')}${link('#top','Back to top')}${analytics ? '<button type="button" class="analytics-settings" id="analytics-settings" hidden>Analytics settings</button>' : ''}</nav></div></footer>
-${analytics ? `<aside class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" aria-describedby="analytics-consent-description" hidden>
-  <div class="analytics-consent-copy"><h2 id="analytics-consent-title">Site analytics</h2><p id="analytics-consent-description">Allow Google Analytics to measure visits and interactions? Google receives usage data and stores analytics cookies on your device. You can change your choice anytime in Analytics settings.</p>${link('https://policies.google.com/technologies/partner-sites','How Google uses this data')}</div>
-  <div class="analytics-consent-actions"><button type="button" id="analytics-reject">Reject</button><button type="button" id="analytics-accept">Accept analytics</button></div>
-</aside>` : ''}
+<footer class="site-footer"><div class="footer-inner"><p>© 2026 Robert Kovacs</p><nav class="footer-links" aria-label="Footer">${link(route.path+'llms.txt','Text overview')}${link('#top','Back to top')}</nav></div></footer>
 </body></html>
 `.replace(/[\t ]+$/gm,'');
 

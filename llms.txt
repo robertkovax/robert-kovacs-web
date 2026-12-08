@@ -18,7 +18,7 @@ I am currently a postdoc at Freie Universität Berlin with Volker Roth. I comple
 
 ## mission
 
-I create the technology for human-scale, load-bearing animatronic and robotic structures. I started by developing tools for building static structures. My end-to-end software system TrussFab allows non-experts to turn 3D sketches into load-bearing trusses. We recently extended this approach to inflatable single-tube structures, which allows for fully automated construction (AirTied). With TrussFormer and now AirForce, I introduced actuation, resulting in animated animatronic structures. With Trusscillator, I started to explore dynamic systems, something I am currently continuing towards the more general form of large-scale mass-spring-damper systems. The combination of all of these projects forms the basis for my current research on large-scale humanoid robotics.
+I research human-scale, load-bearing animatronic structures and their role in robotics. I started by developing tools for building static structures. I developed an end-to-end software system called TrussFab that allows non-experts to turn 3D sketches into large load-bearing truss structures. With TrussFormer, I then introduced actuation, resulting in animated animatronic structures, and with Trusscillator, I extended this line of work into dynamic systems. Together with my colleague Lukas Rambold, we are now extending my approach to inflatable single-tube structures, which has allowed us to automate the construction of truss structures (AirTied) and to transition into soft robotics (AirForce), thereby forming the basis for my current research on large-scale humanoid robotics.
 
 ## Resources
 

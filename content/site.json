@@ -333,9 +333,8 @@
       "publication": "https://dl.acm.org/doi/10.1145/3313831.3376353",
       "patents": [],
       "image": {
-        "url": "https://freight.cargo.site/t/original/i/ea76af654dc0754aedcbd5f92aefcf6651466099ed2b284ddac98bdef156da3c/cane1.png",
-        "width": 1004,
-        "height": 652,
+        "width": 987,
+        "height": 555,
         "local": "assets/images/vr-without-vision.jpg",
         "smallLocal": "assets/images/vr-without-vision-640.jpg",
         "smallWidth": 640
