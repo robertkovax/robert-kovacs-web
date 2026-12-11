@@ -12,9 +12,13 @@ const thesis = 'assets/documents/human-scale-personal-fabrication.pdf';
 const projectNames = ['TrussFab','AirTied','TrussFormer','AirForce','Trusscillator'];
 
 export async function build(options = {}) {
-  const [data, academia, industry, savedCitations] = await Promise.all(
-    ['site','academia','industry','citations'].map(async name => JSON.parse(await fs.readFile(path.join(root, 'content', name + '.json'), 'utf8')))
+  const [data, academia, industry, savedCitations, authorDirectory] = await Promise.all(
+    ['site','academia','industry','citations','author-links'].map(async name => JSON.parse(await fs.readFile(path.join(root, 'content', name + '.json'), 'utf8')))
   );
+  const authorLinks = authorDirectory.authors.flatMap(author => [author.name,...(author.aliases || [])].map(label => ({label,url:author.url})));
+  const authorUrls = new Map(authorLinks.map(author => [author.label,author.url]));
+  const authorNames = value => value.split(/,\s*(?:and\s+)?/).map(name => name.replace(/^and /,'').trim());
+  const publicationAuthorLinks = paper => authorNames(paper.authors).filter(name => authorUrls.has(name)).map(name => ({name,url:authorUrls.get(name)}));
   const plan = createSitePlan(data, options.defaultPage ?? data.defaultPage);
   const analytics = data.analytics?.measurementId ? data.analytics : null;
   if (analytics && (!/^G-[A-Z0-9]+$/.test(analytics.measurementId) || !Array.isArray(analytics.hosts) || !analytics.hosts.length)) throw new Error('Analytics requires a GA4 measurement ID and production hosts.');
@@ -52,7 +56,7 @@ export async function build(options = {}) {
     const statementText = academic
       ? [view.mission.lead,view.mission.body,view.mission.outlook].join(' ').replace(/\*([^*]+)\*/g,'$1')
       : view.researchStatement.paragraphs.join('\n\n').replace(/\*([^*]+)\*/g,'$1');
-    const authors = value => escape(value).replace(/Robert Kovacs/g,'<strong>Robert Kovacs</strong>');
+    const authors = value => inline(value,authorLinks).replace(/Robert Kovacs/g,'<strong>Robert Kovacs</strong>');
 
     function renderPaper(paper, project=false) {
       const destination = paper.project || paper.publication || paper.video;
@@ -105,7 +109,7 @@ export async function build(options = {}) {
     const schema = {'@context':'https://schema.org','@graph':[
       {'@type':'Person','@id':personId,name:person.name,...(!academic ? {honorificPrefix:person.honorific} : {}),alternateName:'Róbert Kovács',description:statementText,...(siteUrl ? {url:canonical} : {}),image:resource(person.portrait.local),email:'mailto:'+person.email,jobTitle:person.role,worksFor:{'@type':'CollegeOrUniversity',name:person.affiliation,url:'https://www.fu-berlin.de/'},alumniOf:{'@type':'CollegeOrUniversity',name:'Hasso Plattner Institute'},knowsAbout:['Human-computer interaction','Robotics','Personal fabrication','Haptics'],sameAs:person.profiles.filter(profile => profile.label !== 'CV').map(profile => profile.url)},
       {'@type':'ProfilePage','@id':pageAbsolute('#website'),...(siteUrl ? {url:canonical} : {}),name:view.title,inLanguage:'en',mainEntity:{'@id':personId},hasPart:publications.map(paper => ({'@id':pageAbsolute('#'+paper.id)}))},
-      ...publications.map(paper => ({'@type':'ScholarlyArticle','@id':pageAbsolute('#'+paper.id),headline:paper.title,name:paper.title,datePublished:String(paper.year),author:paper.authors.split(/,\s*(?:and\s+)?/).map(name => ({'@type':'Person',name:name.replace(/^and /,'').trim()})),abstract:paper.description,url:paper.publication || paper.project,isPartOf:{'@type':'CreativeWork',name:paper.venue},encoding:{'@type':'MediaObject',contentUrl:resource(paper.pdf),encodingFormat:'application/pdf'},...(paper.publication?.includes('/doi/') ? {identifier:{'@type':'PropertyValue',propertyID:'DOI',value:paper.publication.split('/doi/')[1]}} : {}),...(paper.award ? {award:paper.award} : {})})),
+      ...publications.map(paper => ({'@type':'ScholarlyArticle','@id':pageAbsolute('#'+paper.id),headline:paper.title,name:paper.title,datePublished:String(paper.year),author:authorNames(paper.authors).map(name => ({'@type':'Person',name,...(authorUrls.has(name) ? {url:authorUrls.get(name)} : {})})),abstract:paper.description,url:paper.publication || paper.project,isPartOf:{'@type':'CreativeWork',name:paper.venue},encoding:{'@type':'MediaObject',contentUrl:resource(paper.pdf),encodingFormat:'application/pdf'},...(paper.publication?.includes('/doi/') ? {identifier:{'@type':'PropertyValue',propertyID:'DOI',value:paper.publication.split('/doi/')[1]}} : {}),...(paper.award ? {award:paper.award} : {})})),
       {'@type':'Thesis',name:data.thesis.title,author:{'@id':personId},url:data.thesis.doi,encoding:{'@type':'MediaObject',contentUrl:resource(thesis),encodingFormat:'application/pdf'}}
     ]};
     const html = `<!doctype html>
@@ -157,7 +161,7 @@ export async function build(options = {}) {
     const overview = `# ${person.name}\n\n> ${view.description}\n\n## Contact and background\n\n${view.bio}\n\n- Email: ${person.email}\n- Affiliation: ${person.affiliationUrl}\n${person.profiles.map(profile => '- ['+profile.label+']('+(profile.label === 'CV' ? resource(view.cv || cv) : profile.url)+')').join('\n')}\n- PhD Thesis: [${data.thesis.title}](${resource(thesis)}); [DOI](${data.thesis.doi}).\n\n## ${academic ? view.mission.title : view.researchStatement.title}\n\n${statementText}\n\n## Resources\n\n- [Complete page content](${resource(route.path+'llms-full.txt')}): Project summaries, authors, venues, awards, and links.\n- [Publications JSON](${resource(route.path+'publications.json')}): Publication metadata, including complete original descriptions.\n\nThis page is the ${route.audience} version. Source publication content was imported from ${data.source} on ${data.imported}. ${numberingText}\n`;
     const paperText = paper => ['### '+(Number.isInteger(paper.number) ? '['+paper.number+'] ' : '')+paper.title,'',paper.authors,paper.venue,'',paper.summary || paper.description,paper.award ? '\nAward: '+paper.award : '',paper.pdf ? 'PDF: '+resource(paper.pdf) : '',paper.project ? 'Project: '+paper.project : '',paper.publication ? 'Publication: '+paper.publication : '',paper.video ? 'Video: '+paper.video : '',...(paper.patents || []).map(patent => patent.label+': '+patent.url),''].join('\n');
     const fullText = overview+(data.showCitationCount ? `\n## Citation total\n\nGoogle Scholar: ${citationCount} citations. Last successful refresh: ${citationDate}.\n` : '')+groups.map(group => '\n## '+group.title+'\n\n'+group.papers.map(paperText).join('\n')).join('')+(academic ? (academicArt.length ? '\n## Art\n\n'+academicArt.map(paperText).join('\n') : '') : '\n## Robotics R&D\n\n'+paperText(data.projects[0])+'\n## Art projects\n\n'+data.projects.slice(1).map(paperText).join('\n'));
-    const exported = publications.map(paper => ({...paper,pdf:local(paper.pdf),image:{...paper.image,local:local(paper.image.local),...(paper.image.smallLocal ? {smallLocal:local(paper.image.smallLocal)} : {})}}));
+    const exported = publications.map(paper => ({...paper,authorLinks:publicationAuthorLinks(paper),pdf:local(paper.pdf),image:{...paper.image,local:local(paper.image.local),...(paper.image.smallLocal ? {smallLocal:local(paper.image.smallLocal)} : {})}}));
     files[route.path+'index.html'] = html;
     files[route.path+'llms.txt'] = overview;
     files[route.path+'llms-full.txt'] = fullText.trimEnd()+'\n';
@@ -166,7 +170,7 @@ export async function build(options = {}) {
       const rootText = text => text.replace(/\]\(\.\.\//g,'](').replace(/^(PDF: )\.\.\//gm,'$1');
       files['llms.txt'] = rootText(overview);
       files['llms-full.txt'] = rootText(fullText).trimEnd()+'\n';
-      files['publications.json'] = JSON.stringify({name:person.name,audience:route.audience,source:data.source,imported:data.imported,publications},null,2)+'\n';
+      files['publications.json'] = JSON.stringify({name:person.name,audience:route.audience,source:data.source,imported:data.imported,publications:publications.map(paper => ({...paper,authorLinks:publicationAuthorLinks(paper)}))},null,2)+'\n';
     }
     pages.push({route,html,schema,publications});
   }

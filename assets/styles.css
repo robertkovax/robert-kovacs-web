@@ -67,6 +67,7 @@ h2 { font-size: var(--font-size-section); letter-spacing: -.035em; line-height: 
 .paper h3 a { text-decoration: none; }
 .paper-number { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; margin-right: .4em; }
 .authors { color: var(--muted); font-size: var(--font-size-small); line-height: 1.6; margin-bottom: 8px; }
+.authors a { text-decoration-thickness: 1px; }
 .authors strong { color: var(--ink); font-weight: 650; }
 .venue { font-size: var(--font-size-small); font-weight: 600; margin-bottom: 10px; }
 .abstract { margin-bottom: 12px; color: #474747; font-size: var(--font-size-body); line-height: 1.65; }

@@ -31,7 +31,61 @@
       "video": "https://www.youtube.com/watch?v=bcIeLUIujQk",
       "pdfSource": "https://patrickbaudisch.com/publications/2026-Naumann-UIST26-Personal5DOFLaserCutting.pdf",
       "sourceNumber": 24,
-      "summary": "A maker-accessible 5DOF laser cutter and software toolchain for fabricating 3D objects with hidden joints, stronger connections, and cut-in-place mechanisms."
+      "summary": "A maker-accessible 5DOF laser cutter and software toolchain for fabricating 3D objects with hidden joints, stronger connections, and cut-in-place mechanisms.",
+      "authorLinks": [
+        {
+          "name": "Antonius Naumann",
+          "url": "https://antonius.dev/"
+        },
+        {
+          "name": "Chiao Fang",
+          "url": "https://www.chiaofang.tw/"
+        },
+        {
+          "name": "Lukas Rambold",
+          "url": "https://rambold.io/"
+        },
+        {
+          "name": "Martin Taraz",
+          "url": "https://martintaraz.de/"
+        },
+        {
+          "name": "Tom Haas",
+          "url": "https://www.linkedin.com/in/haas-tom/?locale=en"
+        },
+        {
+          "name": "Jonas Baron",
+          "url": "https://www.linkedin.com/in/jonas-baron-0958312b1/"
+        },
+        {
+          "name": "Katharina Posegga",
+          "url": "https://www.linkedin.com/in/katharina-posegga-686ba52b5/?locale=en"
+        },
+        {
+          "name": "Edgar Bennemann",
+          "url": "https://www.linkedin.com/in/edgar-bennemann-47b0b4240/"
+        },
+        {
+          "name": "Julian Arnold",
+          "url": "https://www.linkedin.com/in/julianaarnold"
+        },
+        {
+          "name": "Gustav Ahlgrimm",
+          "url": "https://gustavahlgrimm.de/"
+        },
+        {
+          "name": "Shohei Katakura",
+          "url": "https://katakurashohei.me/"
+        },
+        {
+          "name": "Muhammad Abdullah",
+          "url": "https://www.muhammad-abdullah.com/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "packer",
@@ -60,7 +114,37 @@
       "publication": "https://dl.acm.org/doi/10.1145/3830398.3830605",
       "pdfSource": "https://patrickbaudisch.com/publications/2026-Katakura-UIST26-PACKER.pdf",
       "sourceNumber": 23,
-      "summary": "PÅCKER helps users split large laser-cut objects into compact components for storage and transport. It automatically chooses split planes and connectors for easy reassembly."
+      "summary": "PÅCKER helps users split large laser-cut objects into compact components for storage and transport. It automatically chooses split planes and connectors for easy reassembly.",
+      "authorLinks": [
+        {
+          "name": "Shohei Katakura",
+          "url": "https://katakurashohei.me/"
+        },
+        {
+          "name": "Chiao Fang",
+          "url": "https://www.chiaofang.tw/"
+        },
+        {
+          "name": "Lukas Rambold",
+          "url": "https://rambold.io/"
+        },
+        {
+          "name": "Martin Taraz",
+          "url": "https://martintaraz.de/"
+        },
+        {
+          "name": "Lino Hellige",
+          "url": "https://www.linkedin.com/in/lino-hellige-5103ab3a7/"
+        },
+        {
+          "name": "Muhammad Abdullah",
+          "url": "https://www.muhammad-abdullah.com/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "airforce",
@@ -89,7 +173,53 @@
       "pdf": "../assets/documents/papers/2026-airforce.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2026-Rambold-CHI26-AirForce.pdf",
       "sourceNumber": 22,
-      "summary": "AirForce creates large, load-bearing animated structures from a single tube with integrated pneumatic actuators. Structures can be unfolded and refolded with full material reuse."
+      "summary": "AirForce creates large, load-bearing animated structures from a single tube with integrated pneumatic actuators. Structures can be unfolded and refolded with full material reuse.",
+      "authorLinks": [
+        {
+          "name": "Lukas Rambold",
+          "url": "https://rambold.io/"
+        },
+        {
+          "name": "Min Deng",
+          "url": "https://www.linkedin.com/in/min-deng-675063212?originalSubdomain=de"
+        },
+        {
+          "name": "Antonius Naumann",
+          "url": "https://antonius.dev/"
+        },
+        {
+          "name": "Konrad Gerlach",
+          "url": "https://www.linkedin.com/in/konrad-gerlach-15203b228/"
+        },
+        {
+          "name": "Horatio Montero Hamkins",
+          "url": "https://horatio.hamkins.org/"
+        },
+        {
+          "name": "Helena Lendowski",
+          "url": "https://www.linkedin.com/in/helena-lendowski/?locale=en"
+        },
+        {
+          "name": "Chiao Fang",
+          "url": "https://www.chiaofang.tw/"
+        },
+        {
+          "name": "Shohei Katakura",
+          "url": "https://katakurashohei.me/"
+        },
+        {
+          "name": "Conrad Lempert",
+          "url": "https://conradlempert.de/"
+        },
+        {
+          "name": "Muhammad Abdullah",
+          "url": "https://www.muhammad-abdullah.com/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "airtied",
@@ -118,7 +248,37 @@
       "pdf": "../assets/documents/papers/2023-airtied.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2023-Rambold-UIST23-AirTied.pdf",
       "sourceNumber": 20,
-      "summary": "AirTied automatically fabricates lightweight, sturdy truss structures by folding and tying an inflatable tube, including a six-meter tower built without scaffolding or separate building blocks."
+      "summary": "AirTied automatically fabricates lightweight, sturdy truss structures by folding and tying an inflatable tube, including a six-meter tower built without scaffolding or separate building blocks.",
+      "authorLinks": [
+        {
+          "name": "Lukas Rambold",
+          "url": "https://rambold.io/"
+        },
+        {
+          "name": "Conrad Lempert",
+          "url": "https://conradlempert.de/"
+        },
+        {
+          "name": "Muhammad Abdullah",
+          "url": "https://www.muhammad-abdullah.com/"
+        },
+        {
+          "name": "Helena Lendowski",
+          "url": "https://www.linkedin.com/in/helena-lendowski/?locale=en"
+        },
+        {
+          "name": "Lukas Fritzsche",
+          "url": "https://www.linkedin.com/in/lukas-fritzsche-61a467222/"
+        },
+        {
+          "name": "Martin Taraz",
+          "url": "https://martintaraz.de/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "kerfmeter",
@@ -147,7 +307,33 @@
       "pdf": "../assets/documents/papers/2023-kerfmeter.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2023-Katakura-CHI23-Kerfmeter.pdf",
       "sourceNumber": 10,
-      "summary": "Kerfmeter automatically measures the material removed during laser cutting and calibrates joints for easy assembly and a secure, glue-free fit."
+      "summary": "Kerfmeter automatically measures the material removed during laser cutting and calibrates joints for easy assembly and a secure, glue-free fit.",
+      "authorLinks": [
+        {
+          "name": "Shohei Katakura",
+          "url": "https://katakurashohei.me/"
+        },
+        {
+          "name": "Martin Taraz",
+          "url": "https://martintaraz.de/"
+        },
+        {
+          "name": "Muhammad Abdullah",
+          "url": "https://www.muhammad-abdullah.com/"
+        },
+        {
+          "name": "Paul Methfessel",
+          "url": "https://paulmethfessel.com/"
+        },
+        {
+          "name": "Lukas Rambold",
+          "url": "https://rambold.io/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "trusscillator",
@@ -175,7 +361,33 @@
       "projectSource": "https://patrickbaudisch.com/",
       "pdf": "../assets/documents/papers/2021-trusscillator.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2021-Kovacs-UIST21-Trusscillator.pdf",
-      "sourceNumber": 19
+      "sourceNumber": 19,
+      "authorLinks": [
+        {
+          "name": "Lukas Rambold",
+          "url": "https://rambold.io/"
+        },
+        {
+          "name": "Lukas Fritzsche",
+          "url": "https://www.linkedin.com/in/lukas-fritzsche-61a467222/"
+        },
+        {
+          "name": "Jotaro Shigeyama",
+          "url": "https://jotaros.github.io/"
+        },
+        {
+          "name": "Shohei Katakura",
+          "url": "https://katakurashohei.me/"
+        },
+        {
+          "name": "Ran Zhang",
+          "url": "https://ran-zhang.com/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "fastforce",
@@ -204,7 +416,33 @@
       "pdf": "../assets/documents/papers/2021-fastforce.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2021-Abdullah-CHI21-FastForce.pdf",
       "sourceNumber": 9,
-      "summary": "fastForce detects and reinforces structural weak points in laser-cut 3D models in real time, automatically adding plates while users focus on their designs."
+      "summary": "fastForce detects and reinforces structural weak points in laser-cut 3D models in real time, automatically adding plates while users focus on their designs.",
+      "authorLinks": [
+        {
+          "name": "Muhammad Abdullah",
+          "url": "https://www.muhammad-abdullah.com/"
+        },
+        {
+          "name": "Martin Taraz",
+          "url": "https://martintaraz.de/"
+        },
+        {
+          "name": "Shohei Katakura",
+          "url": "https://katakurashohei.me/"
+        },
+        {
+          "name": "Jotaro Shigeyama",
+          "url": "https://jotaros.github.io/"
+        },
+        {
+          "name": "Thijs Roumen",
+          "url": "https://thijsroumen.eu/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "pivot",
@@ -235,7 +473,29 @@
       "pdf": "../assets/documents/papers/2020-pivot.pdf",
       "pdfSource": "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/10/PIVOT-on-demand-VR-controller-UIST-2020.pdf",
       "sourceNumber": 15,
-      "summary": "PIVOT is a wrist-worn haptic device that pivots a handle into the hand on demand, simulating grasping, catching, and throwing virtual objects."
+      "summary": "PIVOT is a wrist-worn haptic device that pivots a handle into the hand on demand, simulating grasping, catching, and throwing virtual objects.",
+      "authorLinks": [
+        {
+          "name": "Eyal Ofek",
+          "url": "https://eyalofek.org/"
+        },
+        {
+          "name": "Mar Gonzalez Franco",
+          "url": "https://margonzalezfranco.github.io/"
+        },
+        {
+          "name": "Alexa Fay Siu",
+          "url": "https://alexasiu.com/"
+        },
+        {
+          "name": "Sebastian Marwecki",
+          "url": "https://www.linkedin.com/in/sebastianmarwecki"
+        },
+        {
+          "name": "Christian Holz",
+          "url": "https://www.christianholz.net/"
+        }
+      ]
     },
     {
       "id": "vr-without-vision",
@@ -259,7 +519,25 @@
       "pdf": "../assets/documents/papers/2020-vr-without-vision.pdf",
       "video": "https://www.youtube.com/watch?v=rIuJuRvnOEw",
       "pdfSource": "https://www.microsoft.com/en-us/research/wp-content/uploads/2020/02/Siu-VR_without_vision-CHI2020.pdf",
-      "sourceNumber": 14
+      "sourceNumber": 14,
+      "authorLinks": [
+        {
+          "name": "Alexa F. Siu",
+          "url": "https://alexasiu.com/"
+        },
+        {
+          "name": "Eyal Ofek",
+          "url": "https://eyalofek.org/"
+        },
+        {
+          "name": "Christian Holz",
+          "url": "https://www.christianholz.net/"
+        },
+        {
+          "name": "Ed Cutrell",
+          "url": "https://cutrell.org/"
+        }
+      ]
     },
     {
       "id": "kyub",
@@ -288,7 +566,21 @@
       "video": "https://www.youtube.com/watch?v=7QXbwj9nT9Y",
       "pdfSource": "https://patrickbaudisch.com/publications/2019-Baudisch-CHI19-Kyub.pdf",
       "sourceNumber": 8,
-      "summary": "Kyub is a 3D editor for laser-cut objects. Users stack cubic building blocks to model closed box structures with the ease of voxel editing and built-in structural stability."
+      "summary": "Kyub is a 3D editor for laser-cut objects. Users stack cubic building blocks to model closed box structures with the ease of voxel editing and built-in structural stability.",
+      "authorLinks": [
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        },
+        {
+          "name": "Ludwig Wall",
+          "url": "https://ludwigwall.com/"
+        },
+        {
+          "name": "Thijs Roumen",
+          "url": "https://thijsroumen.eu/"
+        }
+      ]
     },
     {
       "id": "trussformer",
@@ -316,7 +608,21 @@
       "projectSource": "https://patrickbaudisch.com/",
       "pdf": "../assets/documents/papers/2018-trussformer.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2018-Kovacs-UIST18-TrussFormer.pdf",
-      "sourceNumber": 18
+      "sourceNumber": 18,
+      "authorLinks": [
+        {
+          "name": "Alexandra Ion",
+          "url": "https://alexandraion.com/"
+        },
+        {
+          "name": "Pedro Lopes",
+          "url": "https://plopes.org/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "metamaterial-textures",
@@ -345,7 +651,25 @@
       "video": "https://www.youtube.com/watch?v=-yF4iqbU4qk",
       "pdfSource": "https://patrickbaudisch.com/publications/2018-Ion-CHI18-MetamaterialTextures.pdf",
       "sourceNumber": 13,
-      "summary": "Metamaterial textures are 3D-printed surfaces that switch between textures, allowing designers to control how objects interact with their surroundings and the user's sense of touch."
+      "summary": "Metamaterial textures are 3D-printed surfaces that switch between textures, allowing designers to control how objects interact with their surroundings and the user's sense of touch.",
+      "authorLinks": [
+        {
+          "name": "Alexandra Ion",
+          "url": "https://alexandraion.com/"
+        },
+        {
+          "name": "Oliver S. Schneider",
+          "url": "http://oliverschneider.ca/"
+        },
+        {
+          "name": "Pedro Lopes",
+          "url": "https://plopes.org/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "dualpanto",
@@ -378,7 +702,29 @@
       "pdf": "../assets/documents/papers/2018-dualpanto.pdf",
       "video": "https://www.youtube.com/watch?v=J09lE9Xz_Vg",
       "pdfSource": "https://patrickbaudisch.com/publications/2018-Schneider-UIST18-DualPanto.pdf",
-      "sourceNumber": 5
+      "sourceNumber": 5,
+      "authorLinks": [
+        {
+          "name": "Oliver Schneider",
+          "url": "http://oliverschneider.ca/"
+        },
+        {
+          "name": "Jotaro Shigeyama",
+          "url": "https://jotaros.github.io/"
+        },
+        {
+          "name": "Thijs Jan Roumen",
+          "url": "https://thijsroumen.eu/"
+        },
+        {
+          "name": "Sebastian Marwecki",
+          "url": "https://www.linkedin.com/in/sebastianmarwecki"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "trussfab",
@@ -406,7 +752,21 @@
       "projectSource": "https://patrickbaudisch.com/",
       "pdf": "../assets/documents/papers/2017-trussfab.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2017-Kovacs-CHI17-TrussFab.pdf",
-      "sourceNumber": 17
+      "sourceNumber": 17,
+      "authorLinks": [
+        {
+          "name": "Ludwig Wall",
+          "url": "https://ludwigwall.com/"
+        },
+        {
+          "name": "Hsiang-Ting Chen",
+          "url": "http://ht-timchen.com/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "digital-mechanical-metamaterials",
@@ -434,7 +794,21 @@
       "pdf": "../assets/documents/papers/2017-digital-mechanical-metamaterials.pdf",
       "video": "https://www.youtube.com/watch?v=Jx5-Kb4_VKU",
       "pdfSource": "https://patrickbaudisch.com/publications/2017-Ion-CHI17-DigitalMechanicalMetamaterials.pdf",
-      "sourceNumber": 12
+      "sourceNumber": 12,
+      "authorLinks": [
+        {
+          "name": "Alexandra Ion",
+          "url": "https://alexandraion.com/"
+        },
+        {
+          "name": "Ludwig Wall",
+          "url": "https://ludwigwall.com/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "metamaterial-mechanisms",
@@ -462,7 +836,41 @@
       "pdf": "../assets/documents/papers/2016-metamaterial-mechanisms.pdf",
       "video": "https://www.youtube.com/watch?v=lsTiWYSfPck",
       "pdfSource": "https://patrickbaudisch.com/publications/2016-Ion-UIST16-MetamaterialMechanisms.pdf",
-      "sourceNumber": 11
+      "sourceNumber": 11,
+      "authorLinks": [
+        {
+          "name": "Alexandra Ion",
+          "url": "https://alexandraion.com/"
+        },
+        {
+          "name": "Johannes Frohnhofen",
+          "url": "https://scholar.google.com/citations?user=QWtTokcAAAAJ&hl=en"
+        },
+        {
+          "name": "Ludwig Wall",
+          "url": "https://ludwigwall.com/"
+        },
+        {
+          "name": "Mirela Alistar",
+          "url": "http://www.personallab.org/"
+        },
+        {
+          "name": "Jack Lindsay",
+          "url": "https://jacklindsay.net/"
+        },
+        {
+          "name": "Pedro Lopes",
+          "url": "https://plopes.org/"
+        },
+        {
+          "name": "Hsiang-Ting Chen",
+          "url": "http://ht-timchen.com/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "linespace",
@@ -491,7 +899,25 @@
       "video": "https://www.youtube.com/watch?v=3S65lRE5rg8",
       "pdfSource": "https://patrickbaudisch.com/publications/2016-Swaminathan-CHI16-Linespace.pdf",
       "sourceNumber": 4,
-      "summary": "Linespace is a large tactile display for blind users. A 3D printer draws raised lines on a 140 × 100 cm surface, while speech input supports text and commands."
+      "summary": "Linespace is a large tactile display for blind users. A 3D printer draws raised lines on a 140 × 100 cm surface, while speech input supports text and commands.",
+      "authorLinks": [
+        {
+          "name": "Saiganesh Swaminathan",
+          "url": "https://prof-sai.org/"
+        },
+        {
+          "name": "Thijs Roumen",
+          "url": "https://thijsroumen.eu/"
+        },
+        {
+          "name": "Stefanie Mueller",
+          "url": "https://hcie.csail.mit.edu/stefanie-mueller.html"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "protopiper",
@@ -520,7 +946,33 @@
       "pdf": "../assets/documents/papers/2015-protopiper.pdf",
       "pdfSource": "https://patrickbaudisch.com/publications/2015-Agrawal-UIST15-Protopiper.pdf",
       "sourceNumber": 16,
-      "summary": "Protopiper is a handheld fabrication device for sketching room-sized objects at actual scale. It forms adhesive tape into tubes that serve as lightweight building material."
+      "summary": "Protopiper is a handheld fabrication device for sketching room-sized objects at actual scale. It forms adhesive tape into tubes that serve as lightweight building material.",
+      "authorLinks": [
+        {
+          "name": "Harshit Agrawal",
+          "url": "https://harshitagrawal.com/"
+        },
+        {
+          "name": "Udayan Umapathi",
+          "url": "https://www.linkedin.com/in/udayanu/"
+        },
+        {
+          "name": "Johannes Frohnhofen",
+          "url": "https://scholar.google.com/citations?user=QWtTokcAAAAJ&hl=en"
+        },
+        {
+          "name": "Hsiang-Ting Chen",
+          "url": "http://ht-timchen.com/"
+        },
+        {
+          "name": "Stefanie Mueller",
+          "url": "https://hcie.csail.mit.edu/stefanie-mueller.html"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "patching",
@@ -549,7 +1001,17 @@
       "video": "https://www.youtube.com/watch?v=dO6FaZ38vF8",
       "pdfSource": "https://patrickbaudisch.com/publications/2015-Teibrich-UIST15-PatchingPhysicalObjects.pdf",
       "sourceNumber": 6,
-      "summary": "Patching lets users revise existing 3D-printed objects by modifying them to match the next design iteration, avoiding the need to reprint the entire object."
+      "summary": "Patching lets users revise existing 3D-printed objects by modifying them to match the next design iteration, avoiding the need to reprint the entire object.",
+      "authorLinks": [
+        {
+          "name": "Stefanie Mueller",
+          "url": "https://hcie.csail.mit.edu/stefanie-mueller.html"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "turkdeck",
@@ -578,7 +1040,29 @@
       "video": "https://www.youtube.com/watch?v=8ZaC_kyF6wo",
       "pdfSource": "https://patrickbaudisch.com/publications/2015-Cheng-UIST15-TurkDeck.pdf",
       "sourceNumber": 2,
-      "summary": "TurkDeck creates physical sensations in immersive VR by coordinating human workers who present and operate props only where and when users can reach them."
+      "summary": "TurkDeck creates physical sensations in immersive VR by coordinating human workers who present and operate props only where and when users can reach them.",
+      "authorLinks": [
+        {
+          "name": "Lung-Pan Cheng",
+          "url": "https://www.lungpancheng.tw/"
+        },
+        {
+          "name": "Thijs Roumen",
+          "url": "https://thijsroumen.eu/"
+        },
+        {
+          "name": "Hannes Rantzsch",
+          "url": "https://hannesrantzsch.de/"
+        },
+        {
+          "name": "Sven Köhler",
+          "url": "https://svenkoehler.de/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "formfab",
@@ -604,7 +1088,21 @@
       "video": "https://www.youtube.com/watch?v=DsYxWn8pMG0",
       "pdfSource": "https://hpi.de/oldsite/fileadmin/user_upload/fachgebiete/baudisch/projects/FormFab/2019-tei-formfab-paper.pdf",
       "sourceNumber": 7,
-      "summary": "FormFab lets users interactively reshape thermoplastic sheets with pressure and vacuum, exploring different forms continuously by reshaping existing material."
+      "summary": "FormFab lets users interactively reshape thermoplastic sheets with pressure and vacuum, exploring different forms continuously by reshaping existing material.",
+      "authorLinks": [
+        {
+          "name": "Stefanie Mueller",
+          "url": "https://hcie.csail.mit.edu/stefanie-mueller.html"
+        },
+        {
+          "name": "Huaishu Peng",
+          "url": "https://www.huaishu.me/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "level-ups",
@@ -632,7 +1130,29 @@
       "pdf": "../assets/documents/papers/2015-level-ups.pdf",
       "video": "https://www.youtube.com/watch?v=K2Mjy8aIcQo",
       "pdfSource": "https://patrickbaudisch.com/publications/2015-Schmidt-CHI15-LevelUps.pdf",
-      "sourceNumber": 3
+      "sourceNumber": 3,
+      "authorLinks": [
+        {
+          "name": "Dominik Schmidt",
+          "url": "http://www.dominikschmidt.net/"
+        },
+        {
+          "name": "Udayan Umapathi",
+          "url": "https://www.linkedin.com/in/udayanu/"
+        },
+        {
+          "name": "Sven Köhler",
+          "url": "https://svenkoehler.de/"
+        },
+        {
+          "name": "Lung-Pan Cheng",
+          "url": "https://www.lungpancheng.tw/"
+        },
+        {
+          "name": "Patrick Baudisch",
+          "url": "https://patrickbaudisch.com/"
+        }
+      ]
     },
     {
       "id": "plc-guard",
@@ -657,7 +1177,13 @@
       },
       "pdf": "../assets/documents/papers/2015-plc-guard.pdf",
       "pdfSource": "https://www.inf.fu-berlin.de/groups/ag-si/pub/plc_guard_paper.pdf",
-      "sourceNumber": 1
+      "sourceNumber": 1,
+      "authorLinks": [
+        {
+          "name": "Volker Roth",
+          "url": "https://www.volkerroth.com/"
+        }
+      ]
     }
   ]
 }

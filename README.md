@@ -23,6 +23,8 @@ The root page redirects to `/academia/`. The alternate version is available dire
 
 Rebuild after editing source files; direct edits to generated HTML will be overwritten. For GitHub Pages, use the included workflow and select **GitHub Actions** in **Settings → Pages**. For other hosting, set `SITE_URL` when building and upload `dist/`.
 
+Coauthor profile links are maintained in `content/author-links.json`, including aliases for name variants. The links come from [Patrick Baudisch’s website](https://patrickbaudisch.com/) and additional profiles supplied by Robert Kovacs. See [COAUTHORS.md](COAUTHORS.md) for the complete list of coauthors with and without available links.
+
 ## Analytics
 
 Both content pages use the GA4 property configured in `content/site.json` under `analytics`. Analytics starts automatically on the configured production hostnames, without a consent banner. Local and file previews send no Analytics events.

@@ -1,0 +1,257 @@
+{
+  "source": "https://patrickbaudisch.com/",
+  "reviewed": "2026-12-11",
+  "authors": [
+    {
+      "name": "Alexa Fay Siu",
+      "url": "https://alexasiu.com/",
+      "aliases": [
+        "Alexa F. Siu"
+      ],
+      "source": "user-provided"
+    },
+    {
+      "name": "Alexandra Ion",
+      "url": "https://alexandraion.com/",
+      "sourceLabel": "A. Ion"
+    },
+    {
+      "name": "Antonius Naumann",
+      "url": "https://antonius.dev/",
+      "sourceLabel": "A. Naumann"
+    },
+    {
+      "name": "Chiao Fang",
+      "url": "https://www.chiaofang.tw/",
+      "sourceLabel": "C. Fang"
+    },
+    {
+      "name": "Christian Holz",
+      "url": "https://www.christianholz.net/",
+      "sourceLabel": "C. Holz"
+    },
+    {
+      "name": "Conrad Lempert",
+      "url": "https://conradlempert.de/",
+      "sourceLabel": "C. Lempert"
+    },
+    {
+      "name": "Dominik Schmidt",
+      "url": "http://www.dominikschmidt.net/",
+      "sourceLabel": "D. Schmidt"
+    },
+    {
+      "name": "Ed Cutrell",
+      "url": "https://cutrell.org/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Edgar Bennemann",
+      "url": "https://www.linkedin.com/in/edgar-bennemann-47b0b4240/",
+      "sourceLabel": "E. Bennemann"
+    },
+    {
+      "name": "Eyal Ofek",
+      "url": "https://eyalofek.org/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Gustav Ahlgrimm",
+      "url": "https://gustavahlgrimm.de/",
+      "sourceLabel": "G. Ahlgrimm"
+    },
+    {
+      "name": "Hannes Rantzsch",
+      "url": "https://hannesrantzsch.de/",
+      "sourceLabel": "H. Rantzsch"
+    },
+    {
+      "name": "Harshit Agrawal",
+      "url": "https://harshitagrawal.com/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Helena Lendowski",
+      "url": "https://www.linkedin.com/in/helena-lendowski/?locale=en",
+      "sourceLabel": "H. Lendowski"
+    },
+    {
+      "name": "Horatio Montero Hamkins",
+      "url": "https://horatio.hamkins.org/",
+      "sourceLabel": "H. Hamkins"
+    },
+    {
+      "name": "Hsiang-Ting Chen",
+      "url": "http://ht-timchen.com/",
+      "sourceLabel": "H.-T. Chen"
+    },
+    {
+      "name": "Huaishu Peng",
+      "url": "https://www.huaishu.me/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Jack Lindsay",
+      "url": "https://jacklindsay.net/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Johannes Frohnhofen",
+      "url": "https://scholar.google.com/citations?user=QWtTokcAAAAJ&hl=en",
+      "sourceLabel": "J. Frohnhofen"
+    },
+    {
+      "name": "Jonas Baron",
+      "url": "https://www.linkedin.com/in/jonas-baron-0958312b1/",
+      "sourceLabel": "J. Baron"
+    },
+    {
+      "name": "Jotaro Shigeyama",
+      "url": "https://jotaros.github.io/",
+      "sourceLabel": "J. Shigeyama"
+    },
+    {
+      "name": "Julian Arnold",
+      "url": "https://www.linkedin.com/in/julianaarnold",
+      "sourceLabel": "J. Arnold"
+    },
+    {
+      "name": "Katharina Posegga",
+      "url": "https://www.linkedin.com/in/katharina-posegga-686ba52b5/?locale=en",
+      "sourceLabel": "K. Posegga"
+    },
+    {
+      "name": "Konrad Gerlach",
+      "url": "https://www.linkedin.com/in/konrad-gerlach-15203b228/",
+      "sourceLabel": "K. Gerlach"
+    },
+    {
+      "name": "Lino Hellige",
+      "url": "https://www.linkedin.com/in/lino-hellige-5103ab3a7/",
+      "sourceLabel": "L. Hellige"
+    },
+    {
+      "name": "Ludwig Wall",
+      "url": "https://ludwigwall.com/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Lukas Fritzsche",
+      "url": "https://www.linkedin.com/in/lukas-fritzsche-61a467222/",
+      "sourceLabel": "L. Fritzsche"
+    },
+    {
+      "name": "Lukas Rambold",
+      "url": "https://rambold.io/",
+      "sourceLabel": "L. Rambold"
+    },
+    {
+      "name": "Lung-Pan Cheng",
+      "url": "https://www.lungpancheng.tw/",
+      "sourceLabel": "L.-P. Cheng"
+    },
+    {
+      "name": "Mar Gonzalez Franco",
+      "url": "https://margonzalezfranco.github.io/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Martin Taraz",
+      "url": "https://martintaraz.de/",
+      "sourceLabel": "M. Taraz"
+    },
+    {
+      "name": "Min Deng",
+      "url": "https://www.linkedin.com/in/min-deng-675063212?originalSubdomain=de",
+      "sourceLabel": "M. Deng"
+    },
+    {
+      "name": "Mirela Alistar",
+      "url": "http://www.personallab.org/",
+      "sourceLabel": "M. Alistar"
+    },
+    {
+      "name": "Muhammad Abdullah",
+      "url": "https://www.muhammad-abdullah.com/",
+      "sourceLabel": "M. Abdullah"
+    },
+    {
+      "name": "Oliver Schneider",
+      "url": "http://oliverschneider.ca/",
+      "sourceLabel": "O. Schneider",
+      "aliases": [
+        "Oliver S. Schneider"
+      ]
+    },
+    {
+      "name": "Patrick Baudisch",
+      "url": "https://patrickbaudisch.com/"
+    },
+    {
+      "name": "Paul Methfessel",
+      "url": "https://paulmethfessel.com/",
+      "sourceLabel": "P. Methfessel"
+    },
+    {
+      "name": "Pedro Lopes",
+      "url": "https://plopes.org/",
+      "sourceLabel": "P. Lopes",
+      "aliases": [
+        "Pedro Lopez"
+      ]
+    },
+    {
+      "name": "Ran Zhang",
+      "url": "https://ran-zhang.com/",
+      "sourceLabel": "R. Zhang"
+    },
+    {
+      "name": "Saiganesh Swaminathan",
+      "url": "https://prof-sai.org/",
+      "sourceLabel": "S. Swaminathan"
+    },
+    {
+      "name": "Sebastian Marwecki",
+      "url": "https://www.linkedin.com/in/sebastianmarwecki",
+      "sourceLabel": "S. Marwecki"
+    },
+    {
+      "name": "Shohei Katakura",
+      "url": "https://katakurashohei.me/",
+      "sourceLabel": "S. Katakura"
+    },
+    {
+      "name": "Stefanie Mueller",
+      "url": "https://hcie.csail.mit.edu/stefanie-mueller.html",
+      "sourceLabel": "S. Mueller"
+    },
+    {
+      "name": "Sven Köhler",
+      "url": "https://svenkoehler.de/",
+      "sourceLabel": "S. Köhler"
+    },
+    {
+      "name": "Thijs Roumen",
+      "url": "https://thijsroumen.eu/",
+      "sourceLabel": "T. Roumen",
+      "aliases": [
+        "Thijs Jan Roumen"
+      ]
+    },
+    {
+      "name": "Tom Haas",
+      "url": "https://www.linkedin.com/in/haas-tom/?locale=en",
+      "sourceLabel": "T. Haas"
+    },
+    {
+      "name": "Udayan Umapathi",
+      "url": "https://www.linkedin.com/in/udayanu/",
+      "source": "user-provided"
+    },
+    {
+      "name": "Volker Roth",
+      "url": "https://www.volkerroth.com/",
+      "source": "user-provided"
+    }
+  ]
+}
